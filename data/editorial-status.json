@@ -1,9 +1,14 @@
 {
-  "ranAt": "2026-11-29T10:50:40.801Z",
+  "ranAt": "2026-11-29T19:29:40.785Z",
   "editionDate": "2026-11-29",
-  "hourUtc": 10,
-  "outcome": "skipped",
-  "reason": "fora da janela (10h < 11h UTC)",
-  "providers": [],
-  "attempts": []
+  "hourUtc": 19,
+  "outcome": "generated",
+  "reason": "\"Precipitações intensas e acidentes de trânsito marcam o dia\" (3 parágrafos)",
+  "providers": [
+    "groq",
+    "cerebras"
+  ],
+  "attempts": [
+    "groq: ok"
+  ]
 }
