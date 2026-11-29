@@ -1,9 +1,9 @@
 {
   "date": "2026-11-28",
-  "generatedAt": "2026-11-28T20:29:10.764Z",
+  "generatedAt": "2026-11-29T01:33:55.051Z",
   "home": [
     {
-      "clusterId": "e16f4c7af0c4e49e",
+      "clusterId": "78ec5f8733248f98",
       "slug": "ca84f9b098a0c045",
       "titulo": "Terremoto de magnitude 5 atinge costa de Los Angeles",
       "resumo": "Um terremoto de magnitude 5 ocorreu na manhã de sábado, 28, na região de Manhattan Beach, litoral da Califórnia. O tremor foi registrado a 12 km de profundidade, considerado superficial. Não há relatos de feridos ou danos estruturais, segundo autoridades locais e bombeiros. O Serviço Geológico dos Estados Unidos (USGS) confirmou o evento às 9h30, horário local.",
@@ -17,163 +17,175 @@
         },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/terremoto-de-magnitude-atinge-a-costa-dos-eua-perto-de-los-angeles/"
+          "url": "https://www.cnnbrasil.com.br/internacional/apos-terremoto-los-angeles-registra-pelo-menos-40-tremores-secundarios/"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/mundo/terremoto-de-magnitude-5-atinge-los-angeles/"
         }
       ],
-      "updatedAt": "2026-11-28T18:19:26.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/taKwVDLchlMVRSxPqdckKJm_BE0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/A/vyRKl9RJyBUtbPJQt12Q/captura-de-tela-2026-11-28-150523.png"
+      "updatedAt": "2026-11-28T23:36:48.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/_uZZLwuNAVEekzwnmjZbNQ02wBE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/G/VUgldfTiWTwkwzABpToQ/2026-11-28t222305z-450719489-rc29xoagfoi9-rtrmadp-3-california-earthquake.jpg"
     },
     {
-      "clusterId": "c63fa0ce6d25ec63",
-      "slug": "cd255c574a4f67c0",
-      "titulo": "Helicóptero da Força Aérea peruana cai, matando oito militares",
-      "resumo": "Um helicóptero da Força Aérea peruana caiu, resultando na morte de oito militares, incluindo o copiloto Bruno Rivas Zegarra, que havia participado do transporte do papa Leão XIV em novembro. O acidente ocorreu em voo de rotina no território peruano. O Ministério da Defesa confirmou a perda dos militares envolvidos.",
-      "porQueImporta": "O incidente destaca riscos de operações aéreas militares e a perda de pessoal em missões de apoio a figuras públicas.",
+      "clusterId": "906ba90ce65ef336",
+      "slug": "8df8e81984666686",
+      "titulo": "Fumaça de queimadas provoca intoxicações em Santarém",
+      "resumo": "A fumaça das queimadas no oeste do Pará levou 169 pessoas a buscar atendimento em Santarém, com uma criança internada em estado grave na UTI pediátrica. A prefeitura decretou emergência em saúde pública por 180 dias. O índice de qualidade do ar atingiu 163 pontos, considerado insalubre. Outros municípios da região também registraram poluição do ar.",
+      "porQueImporta": "A situação representa risco à saúde pública e pode afetar comunidades indígenas e populações locais.",
+      "categoria": "Incêndio florestal",
+      "categoriaSlug": "incendio-florestal",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/fumaca-de-queimadas-provoca-169-casos-de-intoxicacao-em-santarem-no-para-crianca-foi-internada-em-estado-grave-na-uti.ghtml"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-saude/fumaca-de-queimadas-leva-172-pessoas-a-buscar-atendimento-no-para/"
+        }
+      ],
+      "updatedAt": "2026-11-29T00:27:01.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/SzIi6peVJzLxxi4MHXU12VwhV48=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/v/Wl1rYBRIGYT4KV8XDfoQ/captura-de-tela-2026-11-28-204659.png"
+    },
+    {
+      "clusterId": "b993272c1a5761c9",
+      "slug": "6e7fab3f2dcb5b1b",
+      "titulo": "Amazonas pede ao STF que Pará intensifique combate às queimadas",
+      "resumo": "O governo do Amazonas acionou o Supremo Tribunal Federal para exigir que o Pará apresente medidas emergenciais de fiscalização e combate às queimadas em até 48 horas. A ação foi motivada pelo aumento de 281% na concentração de poluentes em Manaus e pela nuvem de fumaça que afeta os municípios amazonenses. O Pará deve apresentar um plano de ação para conter os incêndios florestais que estão deteriorando a qualidade do ar.",
+      "porQueImporta": "A ação visa proteger a saúde pública e o meio ambiente na região amazônica.",
+      "categoria": "Incêndio florestal",
+      "categoriaSlug": "incendio-florestal",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/amazonas-aciona-stf-e-cobra-medidas-do-para-contra-queimadas-que-espalham-fumaca-pelo-estado.ghtml"
+        },
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-justica/amazonas-pede-ao-stf-que-para-intensifique-combate-as-queimadas/"
+        }
+      ],
+      "updatedAt": "2026-11-29T00:21:05.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/Rp4dSY3vpXRvZORNmjwPty0mfHI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/U/A9TYJ3TXaE7gZhyyPU7w/captura-de-tela-2026-11-28-205019.png"
+    },
+    {
+      "clusterId": "2bdd508978ecb184",
+      "slug": "5e13d87ff6e73ad2",
+      "titulo": "Aeronave da Delta Air Lines interrompe pouso durante terremoto em Los Angeles",
+      "resumo": "Um avião da Delta Air Lines tentou pousar no aeroporto de Los Angeles quando ocorreu um terremoto de magnitude 5. A aeronave interrompeu a descida e voltou a subir antes de pousar com segurança. O tremor aconteceu cerca de 30 minutos antes do pouso. As autoridades confirmaram que não houve feridos nem danos significativos.",
+      "porQueImporta": "O incidente demonstra a necessidade de protocolos de segurança em aeroportos diante de eventos sísmicos repentinos.",
       "categoria": "Acidente aéreo",
       "categoriaSlug": "acidente-aereo",
       "sources": [
         {
-          "name": "G1",
-          "url": "https://g1.globo.com/mundo/noticia/2026/11/28/copiloto-de-helicoptero-que-transportou-papa-leao-xiv-morre-em-acidente-aereo-no-peru.ghtml"
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-internacional/aviao-interrompe-pouso-no-momento-de-terremoto-nos-eua-assista/"
         }
       ],
-      "updatedAt": "2026-11-28T20:24:05.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/_VBqvNCiwuXw16QFSR2jIF7_xOo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/i/93StWfQnA0ydtdhdHdfA/927963981-29382145564782370-7780580953192752564-n.jpg"
+      "updatedAt": "2026-11-29T01:12:59.000Z"
     },
     {
-      "clusterId": "98d98c3ec3ad7c3c",
-      "slug": "1498a1ae164c8275",
-      "titulo": "Alerta de chuva forte e tempestades em São Paulo, Minas e Rio",
-      "resumo": "O Inmet emitiu alerta laranja de perigo para tempestades, prevendo chuvas de 30 a 60 mm/h ou 50 a 100 mm/dia em todo o domingo. Em São Paulo, alerta para tempestades já estava em vigor no sábado, com previsão de chuva moderada a forte, raios, rajadas de vento e granizo isolado. Seis alertas foram emitidos na madrugada.",
-      "porQueImporta": "A previsão de chuvas intensas pode causar inundações e transtornos nas áreas afetadas.",
+      "clusterId": "b4572ad76555aa6d",
+      "slug": "b8e10de5f9918062",
+      "titulo": "Chuva de 110 mm causa alagamentos em Poços de Caldas",
+      "resumo": "Uma chuva de aproximadamente 110 milímetros provocou alagamentos em diversos pontos de Poços de Caldas, MG, na noite de sábado. A prefeitura mobilizou equipes municipais para vistorias, limpeza e atendimento nas áreas afetadas, buscando minimizar os impactos do temporal. As equipes também atuaram nos locais onde houve registros de alagamentos.",
+      "porQueImporta": "O evento pode comprometer a mobilidade urbana e a infraestrutura local, exigindo ações imediatas das autoridades.",
+      "categoria": "Enchente",
+      "categoriaSlug": "enchente",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/11/28/chuva-de-110-mm-causa-alagamentos-em-pocos-de-caldas-mg.ghtml"
+        }
+      ],
+      "updatedAt": "2026-11-29T00:55:17.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/XB8N_tSVBEKSxcOYx9i-cRhFSck=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/W/n6JlgJRZ6jy5D1JuwQbQ/motnagem.jpg"
+    },
+    {
+      "clusterId": "3ade408b5e6a6340",
+      "slug": "141e0d935c3de89e",
+      "titulo": "Terremoto de magnitude 4,7 faz estúdio de TV tremer em Los Angeles",
+      "resumo": "Um terremoto de magnitude 4,7 atingiu Los Angeles na manhã de sábado, 28 de novembro, fazendo o estúdio de uma emissora tremer. O apresentador Jacob Soboroff estava ao vivo quando o tremor ocorreu e interrompeu a transmissão. O evento causou vibrações perceptíveis no local, mas não houve relatos de danos estruturais graves.",
+      "porQueImporta": "Ilustra a vulnerabilidade de instalações de mídia a eventos sísmicos, mesmo em áreas de baixa frequência de terremotos.",
+      "categoria": "Geral",
+      "categoriaSlug": "geral",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/entretenimento/terremoto-tv-interrompe-ao-vivo"
+        }
+      ],
+      "updatedAt": "2026-11-29T00:13:56.000Z",
+      "imageUrl": "https://images.metroimg.com/2026/11/terremoto-faz-estudio-de-tv-tremer-e-ancora-interrompe-transmissao-ao-vivo.jpg"
+    },
+    {
+      "clusterId": "d4dcbba2de53ae0e",
+      "slug": "6b30c4c57bff757b",
+      "titulo": "Voluntários ajudam na reconstrução de Tupanciretã após temporal",
+      "resumo": "Pouco mais de uma semana depois do temporal que devastou Tupanciretã, voluntários de diversas organizações estão distribuindo doações, recuperando estruturas danificadas e avaliando as casas atingidas. A Defesa Civil do Rio Grande do Sul pediu reforço para os trabalhos de recuperação, já que mais de 8 mil residências foram afetadas.",
+      "porQueImporta": "A ação de voluntários contribui para a rápida recuperação da comunidade afetada pelo desastre.",
       "categoria": "Tempestade",
       "categoriaSlug": "tempestade",
       "sources": [
         {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sao-paulo-esta-sob-alerta-para-tempestades-neste-sabado-28/"
+          "name": "G1",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/apos-temporal-que-devastou-tupancireta-voluntarios-ajudam-na-reconstrucao-de-casas-e-hospital-no-rs.ghtml"
         }
       ],
-      "updatedAt": "2026-11-28T19:50:51.000Z"
+      "updatedAt": "2026-11-29T00:02:00.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/Dc0v3qovJLCoN_WBBqPykd212cY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/s/al1cpNT36nsM04xFLyDw/captura-de-tela-2026-11-28-210016.png"
     },
     {
-      "clusterId": "c7a54fe619fb1623",
-      "slug": "c4bca8549e02f178",
-      "titulo": "Defesa Civil emite alerta de chuva forte em Campo Grande",
-      "resumo": "A Defesa Civil emitiu alerta amarelo para Campo Grande, válido de sábado às 13h até segunda-feira às 22h59. O aviso, emitido pelo Inmet, prevê chuvas entre 20 e 30 mm/h, podendo chegar a 50 mm ao longo do dia. Moradores devem ficar atentos a possibilidade de chuva forte e ventos intensos.",
-      "porQueImporta": "O alerta indica risco de inundações e perturbações nas atividades diárias da cidade.",
-      "categoria": "Tempestade",
-      "categoriaSlug": "tempestade",
+      "clusterId": "478a12e0e0dca4d4",
+      "slug": "ae719335c85dfbc7",
+      "titulo": "Terremoto repete local na Califórnia em cerca de duas horas",
+      "resumo": "Um terremoto atingiu a mesma área da costa sul da Califórnia em aproximadamente duas horas. O primeiro tremor foi seguido por outros tremores secundários na região. As autoridades registraram a ocorrência em ambos os eventos. Não há relatos de danos significativos ainda.",
+      "porQueImporta": "A repetição de terremotos em curto intervalo pode indicar atividade sísmica contínua na região.",
+      "categoria": "Terremoto",
+      "categoriaSlug": "terremoto",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/mundo/segundo-terremoto-atinge-o-mesmo-local-na-california-em-cerca-de-duas-horas"
+        }
+      ],
+      "updatedAt": "2026-11-28T23:26:26.000Z",
+      "imageUrl": "https://images.metroimg.com/2026/11/terremoto-eua.jpg"
+    },
+    {
+      "clusterId": "5e16282cfed3632d",
+      "slug": "ab05178855d1b27b",
+      "titulo": "Criança de 5 anos desaparece após ser arrastada por enxurrada para galeria pluvial em Guararapes",
+      "resumo": "Uma criança de 5 anos desapareceu na tarde de sábado após ser arrastada pela enxurrada para o interior de uma galeria pluvial em Guararapes, SP. Duas outras crianças foram levadas pela correnteza, mas foram encontradas e socorridas com escoriações leves. As equipes do Corpo de Bombeiros foram acionadas por volta das 16h10 na Rua José D’Amico, no bairro Jardim Vila Nova.",
+      "porQueImporta": "O desaparecimento de uma criança em situação de risco aumenta a urgência de ações de busca e reforça a necessidade de monitoramento de enchentes em áreas urbanas.",
+      "categoria": "Enchente",
+      "categoriaSlug": "enchente",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/11/28/defesa-civil-emite-alerta-de-chuva-forte-em-campo-grande-ate-segunda-feira-veja-previsao-em-ms.ghtml"
+          "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/11/28/crianca-desaparece-apos-ser-arrastada-por-enxurrada-para-galeria-pluvial-no-interior-de-sp.ghtml"
         }
       ],
-      "updatedAt": "2026-11-28T19:32:16.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/Os8r7NB-tsYjHmRyXvRR-mTgbx4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/n/BB4Kb6QxSuyxUJCBAskQ/design-sem-nome-2026-03-08t083901.123.jpg"
+      "updatedAt": "2026-11-28T23:20:35.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/gLQ96VU0wglUFeOebIWb51J6ioM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/6/JdBTs9QfilA3U1pQwBbw/g1-29-.jpg"
     },
     {
-      "clusterId": "03902c75f5c7af7f",
-      "slug": "b77a31d100e27a6e",
-      "titulo": "Dois homens morrem em acidente entre carro e caminhão na BR-282",
-      "resumo": "Um acidente na BR-282, entre Pinhalzinho e Saudades, resultou na morte de Alisson Júnior da Rosa, 27 anos, e de José Augusto Beckenkamp, 19 anos. Os dois ficaram presos às ferragens após a colisão com um caminhão de Miraguaí, RS, por volta das 17h30. O motorista do caminhão, 32 anos, não sofreu ferimentos.",
-      "porQueImporta": "O incidente destaca a gravidade dos acidentes de trânsito na região Oeste de Santa Catarina.",
+      "clusterId": "fa32d4d173447d87",
+      "slug": "12401b65bee43227",
+      "titulo": "Motorista de 54 anos é preso por embriaguez após bater em jovem e andar sobre duas rodas",
+      "resumo": "Um homem de 54 anos foi detido por embriaguez ao volante depois de bater na porta traseira de um veículo estacionado em Cascavel, no Paraná. O impacto prendeu um jovem de 18 anos, que ficou ferido. O motorista, que estava sob influência de álcool, acabou andando sobre duas rodas durante a colisão. As imagens de câmeras de segurança foram usadas para registrar o incidente.",
+      "porQueImporta": "O caso destaca a gravidade de dirigir embriagado e os riscos que representa para pedestres e demais usuários da via.",
       "categoria": "Acidente de trânsito",
       "categoriaSlug": "acidente-de-transito",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/11/28/comunicador-estudante-morrem-acidente-no-oeste-sc.ghtml"
+          "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/28/motorista-preso-embriaguez-cascavel-parana-prensa-jovem-ferido.ghtml"
         }
       ],
-      "updatedAt": "2026-11-28T19:32:01.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/GREYVyyqTLpUfzuEl9nPgwg3L2I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/u/eLmQcqTJeLkCHNMERcLA/image-13-.png"
-    },
-    {
-      "clusterId": "cbaf1e68973fda08",
-      "slug": "36404bacdb189c4e",
-      "titulo": "Voo da Azul retorna a Manaus por baixa visibilidade em Porto Urucu",
-      "resumo": "Um voo da Azul Linhas Aéreas, com destino a Porto Urucu, retornou ao Aeroporto Internacional Eduardo Gomes em Manaus. A decisão foi tomada devido à baixa visibilidade na região de destino, considerada fora do controle da companhia. O voo AD 9585 não conseguiu prosseguir por causa das condições meteorológicas em Porto Urucu. A Azul não confirmou se a baixa visibilidade foi causada por chuva, neblina ou fumaça de queimadas.",
-      "porQueImporta": "A ocorrência demonstra a influência de condições meteorológicas adversas na operação aérea e a necessidade de medidas de segurança.",
-      "categoria": "Acidente aéreo",
-      "categoriaSlug": "acidente-aereo",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/28/video-voo-da-azul-retorna-a-manaus-por-baixa-visibilidade-em-porto-urucu.ghtml"
-        }
-      ],
-      "updatedAt": "2026-11-28T19:20:46.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/fQHRlAz92wQXD-U92-pKV99nl2g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/l/rkBB0cTCmuygzGvpH4ZA/voo-da-azul-retorna-a-manaus-por-baixa-visibilidade-em-porto-urucu-foto-reproducao-redes-sociais.jpg"
-    },
-    {
-      "clusterId": "2151cb471bc5a0fa",
-      "slug": "6080ef48a2196ea3",
-      "titulo": "Voluntário morre após descarga elétrica durante reconstrução de casas em Tupanciretã",
-      "resumo": "Um voluntário que ajudava na recuperação de imóveis danificados por supercélula em Tupanciretã, RS, morreu na manhã de sábado (28) após sofrer descarga elétrica enquanto consertava o telhado de uma casa. Ele estava acompanhado de outros voluntários. A Polícia Civil confirma a eletrocitação como causa da morte.",
-      "porQueImporta": "O incidente destaca os riscos de segurança em trabalhos de reconstrução pós-desastre.",
-      "categoria": "Acidente",
-      "categoriaSlug": "acidente",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/11/28/homem-trabalhava-recuperacao-imoveis-supercelula-rs-morre.ghtml"
-        }
-      ],
-      "updatedAt": "2026-11-28T19:18:23.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/OAw6ajzlfz0UFoFyGqnqBQLDhTs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/K/kLBTBpQKaHxB64B9XRug/g1-2026-11-26t105259.136.jpg"
-    },
-    {
-      "clusterId": "2ddb0fe7a9de3df6",
-      "slug": "3d5a5a4d4d45fdd2",
-      "titulo": "Incêndio atinge depósito de veículos da Secretaria Municipal de Saúde em Bauru",
-      "resumo": "Um incêndio atingiu o prédio onde funciona a Unidade de Transporte Público da Secretaria Municipal de Saúde de Bauru, no sábado. As chamas ficaram restritas a uma sala que armazenava pneus e materiais mecânicos. O fogo gerou muita fumaça, assustando os presentes. Nenhum ferido foi registrado.",
-      "porQueImporta": "O incidente pode comprometer a frota de veículos de saúde da cidade.",
-      "categoria": "Incêndio",
-      "categoriaSlug": "incendio",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/11/28/incendio-atinge-sala-com-pneus-e-pecas-em-predio-da-frota-da-secretaria-de-saude-em-bauru.ghtml"
-        }
-      ],
-      "updatedAt": "2026-11-28T19:03:27.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/yj0GsbsIbnv7ShduaNwkEfNMYjM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/Z/wO3eXDRg2WvRvWQBIPzw/novo-projeto-2026-11-28t133243.668.png"
-    },
-    {
-      "clusterId": "99c210decf30c71c",
-      "slug": "7957a7ea1029ef24",
-      "titulo": "Menino de 7 anos atropelado por duas motos após cair de garupa na RJ-158",
-      "resumo": "Um menino de 7 anos caiu da garupa de uma motocicleta na RJ-158, em São Fidélis, e foi atropelado por duas motos que seguiam no mesmo sentido. O acidente ocorreu na manhã de sexta-feira, na Avenida Theodoro Gouveia de Abreu, no bairro São Vicente de Paula. Imagens de câmeras de monitoramento registraram o momento do acidente. O Corpo de Bombeiros foi acionado para atender à ocorrência.",
-      "porQueImporta": "O incidente destaca os riscos de segurança viária para crianças que utilizam garupa em motocicletas.",
-      "categoria": "Acidente de trânsito",
-      "categoriaSlug": "acidente-de-transito",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/28/menino-de-7-anos-e-atropelado-por-duas-motos-apos-cair-de-garupa-na-rj-158-em-sao-fidelis.ghtml"
-        }
-      ],
-      "updatedAt": "2026-11-28T18:38:04.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/dGWGt7xCo7OQHYTw5XRuFuLizW8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/J/olT0vPRrOgIV2nGbbBVw/menino.jpg"
-    },
-    {
-      "clusterId": "16309e5b6234f29d",
-      "slug": "d3940940b8416176",
-      "titulo": "Carro bate em árvore e capota na BR-381 em Ipatinga",
-      "resumo": "Um veículo perdeu o controle direcional e colidiu com uma árvore na BR-381, km 1, em Ipatinga, no bairro Horto, na saída para Coronel Fabriciano. O acidente ocorreu no início da manhã de sábado. O carro tombou na pista e uma pessoa foi socorrida pelo Corpo de Bombeiros e levada à Unidade de Pronto Atendimento.",
-      "porQueImporta": "O acidente pode indicar risco de segurança nas estradas locais.",
-      "categoria": "Acidente de trânsito",
-      "categoriaSlug": "acidente-de-transito",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/11/28/carro-bate-em-arvore-e-capota-na-br-381-em-ipatinga.ghtml"
-        }
-      ],
-      "updatedAt": "2026-11-28T18:15:43.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/2SivzXUH8RyLZYLxaTlyJPTtydE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/p/7oZBWIR0OPUOtRYWyv8A/whatsapp-image-2026-11-28-at-10.24.28.jpeg"
+      "updatedAt": "2026-11-28T23:19:14.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/C168fNOKMPiulDR58gKXyq2Rzes=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/G/dlNwAdRWaWT8PCDfNdEQ/acidente-cascavel-motorista-preso-embriagado.jpg"
     }
   ],
   "categorias": [
@@ -181,6 +193,293 @@
       "slug": "geral",
       "label": "Geral",
       "stories": [
+        {
+          "clusterId": "3ade408b5e6a6340",
+          "slug": "141e0d935c3de89e",
+          "titulo": "Terremoto de magnitude 4,7 faz estúdio de TV tremer em Los Angeles",
+          "resumo": "Um terremoto de magnitude 4,7 atingiu Los Angeles na manhã de sábado, 28 de novembro, fazendo o estúdio de uma emissora tremer. O apresentador Jacob Soboroff estava ao vivo quando o tremor ocorreu e interrompeu a transmissão. O evento causou vibrações perceptíveis no local, mas não houve relatos de danos estruturais graves.",
+          "porQueImporta": "Ilustra a vulnerabilidade de instalações de mídia a eventos sísmicos, mesmo em áreas de baixa frequência de terremotos.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "Metrópoles",
+              "url": "https://www.metropoles.com/entretenimento/terremoto-tv-interrompe-ao-vivo"
+            }
+          ],
+          "updatedAt": "2026-11-29T00:13:56.000Z",
+          "imageUrl": "https://images.metroimg.com/2026/11/terremoto-faz-estudio-de-tv-tremer-e-ancora-interrompe-transmissao-ao-vivo.jpg"
+        },
+        {
+          "clusterId": "b35eca9889b63283",
+          "slug": "ad3bb15d73d5eb44",
+          "titulo": "Motociclista fica ferido após bater contra carro em Araçuaí",
+          "resumo": "Motociclista fica ferido após bater contra carro em Araçuaí Corpo de Bombeiros Um motociclista ficou ferido após uma colisão com um carro na tarde deste sábado (28), na Rua Juca Campos, no bairro São Francisco, em Araçuaí. Ele foi socorrido pelo Corpo de Bombeiros e levado ao hospital. Segundo os bombeiros, o acidente ocorreu por volta das 13h17. Quando a equipe chegou ao local, encontrou o motociclista caído no chão, consciente, mas desorientado. 📲Clique aqui para seguir o canal do g1 Grande Minas no WhatsApp Vítima teve ferimentos em várias partes do corpo O homem apresentava ferimentos…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/mg/grande-minas/noticia/2026/11/28/motociclista-fica-ferido-apos-bater-contra-carro-em-aracuai.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-28T22:26:48.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/2uuizMcji1ZqZANTBlkbs-S85iY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/4/2jlB5BQ86VjTQQU7hpYg/whatsapp-image-2026-11-28-at-17.53.43.jpeg"
+        },
+        {
+          "clusterId": "3129e598706d37b2",
+          "slug": "c26ef294df1a30c5",
+          "titulo": "Incêndio atinge conjunto de quitinetes em Sorriso (MT) e possível ação criminosa é investigada",
+          "resumo": "Um incêndio com suspeita de ação criminosa foi contido na manhã deste sábado (28), em um conjunto de quitinetes na Rua Celeste, no bairro Jardim Bela Vista, em Sorriso, a 420 km de Cuiabá. Não houve registro de vítimas. Segundo o bombeiro militar Thalmir Ferreira, que atendeu à ocorrência, o incêndio pode estar relacionado a um episódio de violência doméstica registrado na noite anterior. A suspeita é de que o homem envolvido tenha retornado ao local no dia seguinte e provocado o fogo. Ainda conforme o militar, foram encontradas manchas de sangue na frente do imóvel. O local foi isolado e a…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/11/28/incendio-atinge-conjunto-de-quitinetes-em-sorriso-mt-e-possivel-acao-criminosa-e-investigada.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-28T22:23:06.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/Ps9_21BrEsX4rbIaPwTiQrfUxz0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/D/4C9Gq3S5KYJjDSEoZIzQ/foto-g1-4-.jpg"
+        },
+        {
+          "clusterId": "39b6a720fbc238aa",
+          "slug": "874a5b04a81d209e",
+          "titulo": "Carro bate contra árvore e deixa criança e idosa gravemente feridas em Indaiatuba",
+          "resumo": "Carro bate contra árvore e deixa criança e idosa gravemente feridas em Indaiatuba Uma criança e uma idosa ficaram gravemente feridas após um carro bater contra uma árvore na tarde deste sábado (28), na marginal do Parque Ecológico, em Indaiatuba (SP). O acidente aconteceu por volta das 16h, na Avenida Engenheiro Roberto Barnabé, na altura do número 4.716, segundo o Corpo de Bombeiros. Havia quatro pessoas no veículo. As duas vítimas em estado grave foram socorridas, e uma delas foi encaminhada ao Hospital Augusto de Oliveira Camargo. Segundo a Guarda Municipal, testemunhas informaram que o…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/carro-bate-contra-arvore-e-deixa-crianca-e-idosa-gravemente-feridas-em-indaiatuba.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-28T22:14:01.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/NZXzVyT2rH1NzXAWp6Fl02bt4m8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/Q/GBh7eSTSSgAL0OOIvCXw/vlcsnap-2026-11-28-19h09m29s833.png"
+        },
+        {
+          "clusterId": "a8012e48546da6c4",
+          "slug": "97bbaa8d36a55e9b",
+          "titulo": "Agricultor fica ferido após acidente na RR-325, em Mucajaí",
+          "resumo": "O veículo foi recolhido e levado ao quartel da PM Arquivo Um agricultor, de 58 anos, ficou ferido após um acidente na tarde deste sábado (28), na RR-325, na zona rural de Mucajaí, no Sul de Roraima. Não há detalhes sobre como ocorreu. A Polícia Militar informou que a ocorrência foi registrada por volta das 16h, em uma curva próxima a uma fazenda, na região do Apiaú.O agricultor foi socorrido por uma equipe do Serviço de Atendimento Móvel de Urgência (Samu) e levado ao Hospital Municipal José Guedes Catão, em Mucajaí. ✅ Clique aqui para seguir o canal do g1 RR no WhatsApp Devido a gravidade…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/rr/roraima/noticia/2026/11/28/agricultor-fica-ferido-apos-acidente-na-rr-325-em-mucajai.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-28T22:13:13.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/C9pT5kIYUcg6uT713cftR6FQvgI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/B/OfJGHpTmGGSLVHpIEAAw/apiau-edeit.jpg"
+        },
+        {
+          "clusterId": "d601f60a4563242d",
+          "slug": "0df610f642aaacfe",
+          "titulo": "Em 3h, chove o esperado para quase 15% do mês em Ribeirão Preto, SP; veja locais afetados",
+          "resumo": "Em 3h, chove o esperado para quase 15% do mês em Ribeirão Preto, SP; veja locais afetados Ribeirão Preto (SP) registrou até 23 milímetros de chuva em um intervalo de três horas na tarde deste sábado (28). O registrado em três horas representa 13,1% da média de chuva prevista para novembro em Ribeirão Preto, que é de 175 milímetros, segundo a Climatempo. Segundo dados do instituto, o volume de chuva variou entre 3 e 23 milímetros, de acordo com a região da cidade. O maior acumulado foi registrado na Vila Mariana. ✅Clique aqui para seguir o canal do g1 Ribeirão e Franca no WhatsApp Alagamentos…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/11/28/em-3h-chove-o-esperado-para-quase-15percent-do-mes-em-ribeirao-preto-sp-veja-locais-afetados.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-28T22:10:38.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/mmCoPC0_DXD24iQqyw_yh_xb5jA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/v/Oriy9CTMWpEhlJmZKVNQ/molduras-g1-rp-41-.png"
+        },
+        {
+          "clusterId": "7affde4978ed95f5",
+          "slug": "dbd408cb3b33a608",
+          "titulo": "Qualidade do ar piora em Manaus mesmo após chuva; Parintins e Barreirinha continuam com índices péssimos",
+          "resumo": "Amazonas sofre com fumaça persistente e qualidade do ar em níveis críticos A qualidade do ar em Manaus piorou ao longo deste sábado (28), mesmo após o registro de chuva na capital. De acordo com o Governo do Amazonas, grande parte da fumaça que encobre Manaus e cidades do interior vem de queimadas no Pará e chega ao estado transportada pelos ventos. À tarde, três bairros da capital apresentaram concentrações de partículas poluentes acima de 110 microgramas por metro cúbico (µg/m³), nível considerado péssimo pelo Sistema Eletrônico de Vigilância Ambiental (Selva), da Universidade do Estado do…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/28/qualidade-do-ar-piora-em-manaus-mesmo-apos-chuva-parintins-e-barreirinha-continuam-com-indices-pessimos.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-28T21:59:48.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/KcMWQaAbNBK8pPvR4rhNjYeD5B4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/6/sLJBdxQIqdIt9eCA9jCg/qualidade-do-ar-piora-em-manaus-mesmo-apos-chuva-foto-g1-am.jpg.jpeg"
+        },
+        {
+          "clusterId": "e270a0de57505a23",
+          "slug": "b2849f6351a6d747",
+          "titulo": "Motorista fica ferido após caminhonete bater em cavalo na LMG-626, em Fruta de Leite",
+          "resumo": "Um motorista de 50 anos ficou ferido depois que a caminhonete que dirigia bateu em um cavalo na madrugada deste sábado (28), na LMG-626, em Fruta de Leite, no Norte de Minas. O homem foi socorrido pelo Samu e levado ao hospital de Salinas. O animal morreu. Segundo a Polícia Militar, o acidente aconteceu na altura do km 100, a cerca de dois quilômetros da saída da cidade. Após serem avisados por moradores, os policiais encontraram a caminhonete já na área urbana, com a parte da frente bastante danificada. 📲Clique aqui para seguir o canal do g1 Grande Minas no WhatsApp O motorista contou à…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/mg/grande-minas/noticia/2026/11/28/motorista-fica-ferido-apos-caminhonete-bater-em-cavalo-na-lmg-626-em-fruta-de-leite.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-28T21:39:12.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/KvQ-aV5bhQMDYQW6CpdC42fgWYQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/A/NzY1qBQKuBbvvYXRdk2w/ocorrencias-horizontal-60-.png"
+        },
+        {
+          "clusterId": "e7f180f45efb6c03",
+          "slug": "e42f80572c2d72ac",
+          "titulo": "Motorista perde o controle e bate de frente contra defensa metálica em rodovia no interior de SP; duas pessoas ficaram feridas",
+          "resumo": "Duas pessoas ficaram feridas após um carro bater contra uma defensa metálica na tarde deste sábado (28), na rodovia SPA-586/270, em Presidente Bernardes (SP). Por causa do acidente, o trânsito precisou operar no sistema \"pare e siga\" pelo acostamento. Conforme o Centro de Controle Operacional (CCO) da concessionária responsável, a Cart, o automóvel trafegava no sentido norte da via, quando, na altura do km 0+118, por motivos a serem investigados, o motorista perdeu o controle da direção. 📲 Participe do canal do g1 Presidente Prudente e Região no WhatsApp Na sequência, o veículo colidiu de…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/28/motorista-perde-o-controle-e-bate-de-frente-contra-defensa-metalica-em-rodovia-no-interior-de-sp-duas-pessoas-ficaram-feridas.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-28T21:30:48.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/oBzc84gv3wVE7RkM-Lc--yZgaSM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/0/vrlfkTR4SgY4eKGhdvTg/pp-1-.png"
+        },
+        {
+          "clusterId": "2d5b16da77c05f79",
+          "slug": "7a294b53ee64c0bc",
+          "titulo": "Operador morre após retroescavadeira cair sobre ele no interior do Ceará",
+          "resumo": "Operador morre após retroescavadeira cair sobre ele no interior do Ceará. Um trabalhador morreu após uma retroescavadeira cair sobre ele, neste sábado (28), no Ceará. O acidente aconteceu na localidade do Sítio Juá, em Monsenhor Tabosa. O operador foi identificado como Gerciano da Silva Araújo, de 36 anos. ✅ Clique e siga o canal do g1 Ceará no WhatsApp O Corpo de Bombeiros e a Perícia Forense foram acionados para a ocorrência. A Guarda Municipal de Monsenhor Tabosa também prestou apoio. LEIA TAMBÉM: Incêndio destrói apartamento no bairro Meireles, em Fortaleza PM é preso suspeito de balear…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/28/operador-morre-apos-retroescavadeira-cair-sobre-ele-no-interior-do-ceara.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-28T21:29:46.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/RfuVuBysodygqZg-zPCtryzXFxI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/4/PgxLKZSCCnVqX6L86NBw/whatsapp-image-2026-11-28-at-18.07.20.jpeg"
+        },
+        {
+          "clusterId": "76cadbb8b55deab0",
+          "slug": "7e52f29befa7ec0d",
+          "titulo": "Bombeiros encontram corpo de motorista de caminhão que caiu no Rio Tietê",
+          "resumo": "Vítima de acidente em Barueri foi localizada e encaminhada ao IML para reconhecimento da família",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/bombeiros-encontram-corpo-de-motorista-de-caminhao-que-caiu-no-rio-tiete/"
+            }
+          ],
+          "updatedAt": "2026-11-28T21:20:06.000Z"
+        },
+        {
+          "clusterId": "19e8a09c07315eb9",
+          "slug": "ef52dd4c7e7eeff4",
+          "titulo": "Bebê cai em buraco de obra e é resgatado com ajuda de retroescavadeira e auxílio de oxigênio em MS",
+          "resumo": "Bebê cai em buraco de 3 metros e recebe oxigênio durante resgate em MS Uma bebê de 1 ano e 7 meses caiu em um buraco aberto para a instalação de pilares de uma construção na tarde deste sábado (28), em Aral Moreira, em Mato Grosso do Sul. O menino foi resgatado por equipes da Polícia Militar e do Corpo de Bombeiros, com o auxílio de uma retroescavadeira. O acidente ocorreu na Rua José Limeira Sobrinho, no bairro Planalto. Segundo um trabalhador da obra, os buracos haviam sido abertos para receber os pilares de uma nova casa que seria construída no terreno. Após a retirada, ele foi levado ao…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/11/28/bebe-cai-em-buraco-de-obra-e-e-resgatado-com-ajuda-de-retroescavadeira-e-auxilio-de-oxigenio-em-ms.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-28T21:18:32.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/e9P09JIG4zh9gJBcQzIAvScW_pQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/D/4tXEp0SEWrRQ681YF12Q/formato-g1-38-.jpg"
+        },
+        {
+          "clusterId": "da4c7bd09d291dbe",
+          "slug": "9bd10bfcf889b3c5",
+          "titulo": "Incêndio atinge empresa de produtos de limpeza em Contagem",
+          "resumo": "Incêndio atinge empresa de produtos de limpeza em Contagem Um incêndio atingiu uma empresa especializada na distribuição de produtos de limpeza, no bairro Jardim Riacho das Pedras, em Contagem, na Região Metropolitana de Belo Horizonte, na tarde deste sábado (28). Ninguém ficou ferido. Segundo o Corpo de Bombeiros, brigadistas de uma empresa vizinha atuaram no combate às chamas e, quando os militares chegaram ao local, o fogo já havia sido praticamente controlado. ✅ Clique aqui para seguir o canal do g1 Minas no WhatsApp De acordo com a corporação, o incêndio começou após um curto-circuito em…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/11/28/incendio-atinge-empresa-contagem.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-28T21:11:04.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/7E3v0nlpssCgxkBkpbLhblGlbIs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/O/XhXg4mRXikimBEqP0jqw/4924703042146340225.jpg"
+        },
+        {
+          "clusterId": "f1080c7fb8c2d09f",
+          "slug": "a392b5e0f8e86150",
+          "titulo": "Três pessoas ficam feridas após batida frontal entre carro e ônibus em Campinas",
+          "resumo": "Acidente entre ônibus e carro deixa três feridos em Campinas Uma batida entre um carro e um ônibus da linha 322 do transporte público deixou três pessoas feridas na tarde deste sábado (28), na Rua Anna Bogon Dressler, na região do Village, em Campinas (SP). De acordo com o Corpo de Bombeiros, a motorista do carro, uma idosa de 65 anos, ficou presa às ferragens do veículo. Ela foi socorrida pelo helicóptero Águia, da Polícia Militar (PM), e encaminhada ao Hospital de Clínicas da Unicamp. Um passageiro de 40 anos foi levado pelo Serviço de Atendimento Móvel de Urgência (Samu) ao Hospital Madre…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/tres-pessoas-ficam-feridas-apos-batida-frontal-entre-carro-e-onibus-em-campinas.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-28T21:07:29.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/-6aT1EVf9zAImoq2Iqpg9weTHCE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/C/qb3nkJSTmG1unWXBJOYA/eptv-cp-bdc-2409-flagra-faixa-exclusiva-12-.png"
+        },
+        {
+          "clusterId": "b1a0b6e27e61e818",
+          "slug": "93fd8f6d415da79f",
+          "titulo": "Advogado viraliza ao almoçar tranquilamente durante temporal em Palmas: 'Era a melhor opção'",
+          "resumo": "Advogado molhou o paletó enquanto almoçava durante temporal O advogado Almiro Júnior, de 33 anos, viralizou na internet por continuar almoçando tranquilamente durante um temporal em um restaurante na região da Avenida JK, em Palmas. Ele continuou sentado à mesa, com o paletó encharcado de água da chuva, enquanto cadeira e mesa voavam ao lado. Almiro contou que havia acabado de sair do escritório em que trabalha, na quinta-feira (26), e estava a caminho de casa com a esposa. Ele afirma que passou em frente ao local e decidiu, de última hora, parar para almoçar. \"Sempre frequento [o…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/to/tocantins/noticia/2026/11/28/advogado-viraliza-ao-almocar-tranquilamente-durante-temporal-em-palmas-era-a-melhor-opcao.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-28T21:03:18.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/ZA9OX9_O8ytOD490TnNOBtZuFgg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/Y/ZBB62SRnS70YCONL2qEw/foto-e-montagem-vertical-5-.png"
+        },
+        {
+          "clusterId": "ae1bdd988bc94552",
+          "slug": "44af4c956f97ef23",
+          "titulo": "'A Amazônia não queima sozinha': ator Mateus Solano cobra ação contra queimadas durante passagem por Manaus",
+          "resumo": "'A Amazônia não queima sozinha': ator Mateus Solano cobra ação contra queimadas durante pa O ator Mateus Solano publicou um vídeo nas redes sociais alertando para o avanço das queimadas na Amazônia e apontando responsabilidade humana por trás da destruição da floresta. Gravada em frente ao Teatro Amazonas, no Centro de Manaus, na sexta-feira (27). A manifestação ocorreu após a passagem do artista pela capital amazonense para apresentar o espetáculo \"O Figurante\". Na gravação, Solano afirmou que \"a Amazônia não queima sozinha\" e destacou que parte dos focos de fogo tem origem criminosa e…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/28/a-amazonia-nao-queima-sozinha-ator-mateus-solano-cobra-acao-contra-queimadas-durante-passagem-por-manaus.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-28T21:00:24.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/fwe6ymd32MBoHmfRcw6TFGhOtEU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/t/fNHLMbTmaWAk2XNaeZDw/design-sem-nome-2026-11-28t165535.752.png"
+        },
+        {
+          "clusterId": "d570b60ff72c12fa",
+          "slug": "c3e27e0be60afaec",
+          "titulo": "Inmet emite alerta de muita chuva em partes de São Paulo, Minas e Rio",
+          "resumo": "Alerta laranja de perigo para tempestades entre 30 a 60 mm/h ou 50 a 100 mm/dia vale para todo o domingo (29)",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/nacional/sudeste/inmet-emite-alerta-de-muita-chuva-em-partes-de-sao-paulo-minas-e-rio/"
+            }
+          ],
+          "updatedAt": "2026-11-28T19:50:51.000Z"
+        },
         {
           "clusterId": "1d7ab9b383e02392",
           "slug": "1c599d6b66055e2b",
@@ -196,91 +495,6 @@
             }
           ],
           "updatedAt": "2026-11-28T17:41:13.000Z"
-        },
-        {
-          "clusterId": "8d8d428e8667eae0",
-          "slug": "67ed7cdcddcf2337",
-          "titulo": "Nível do Rio Carangola sobe e se aproxima do estágio de alerta em Porciúncula",
-          "resumo": "Nivel do Rio Carangola acende alerta na Defesa Civil de Porciúncula. Prefeitura de Porciúncula O nível do Rio Carangola subiu em Porciúncula, no Noroeste Fluminense, e se aproximou do estágio de alerta nesta sexta-feira (27). Por volta das 6h40, o rio estava abaixo do estágio de atenção. Durante a manhã, a régua limnimétrica chegou a registrar 3,20 metros. A Defesa Civil monitora a situação e orienta os moradores a acompanhar a evolução do nível da água. 📱 Siga o canal do g1 Norte Fluminense no WhatsApp. Agora no g1 Segundo o secretário municipal de Defesa Civil, Edmaldo Ferreira, foram…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/28/nivel-do-rio-carangola-sobe-e-se-aproxima-do-estagio-de-alerta-em-porciuncula.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-28T17:32:11.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/_KW1LJw7BluAyaZtRs_ROM4juzY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/I/oGAVhHQyqA934QXyWVNA/transbordo.jpg"
-        },
-        {
-          "clusterId": "e66fd160be79f1da",
-          "slug": "685b8c487c623008",
-          "titulo": "Fogo que começou em geladeiras destrói cobertura de bar em Uberlândia",
-          "resumo": "Fogo teria iniciado nas geladeiras Corpo de Bombeiros/Divulgação t Um bar pegou fogo, na manhã deste sábado (28), na Avenida Belarmino Cotta Pacheco, em Uberlândia, no Triângulo Mineiro. Segundo o Corpo de Bombeiros, as chamas começaram em geladeiras e se espalharam para a cobertura de palha localizada sobre a área do balcão. Não foi divulgada a causa do incêndio. Ninguém ficou ferido. ✅ Clique aqui para seguir o canal do g1 Triângulo no WhatsApp De acordo com o Corpo de Bombeiros, a cobertura de palha foi completamente destruída pelas chamas. Para acessar o interior do imóvel e combater o…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/11/28/fogo-que-comecou-em-geladeiras-destroi-cobertura-de-bar-em-uberlandia.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-28T16:52:59.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/DG059Tkx7XpcCdKYhENeEFjcq_8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/5/GDtElKRKaqFdrBiJ9wpg/jl-midia-18-.png"
-        },
-        {
-          "clusterId": "664f0f95282bfae2",
-          "slug": "8e477fc710dac079",
-          "titulo": "Preso em grota, homem identifica drone dos bombeiros e ajuda no próprio resgate em MG",
-          "resumo": "Um homem de 38 anos ajudou o Corpo de Bombeiros a localizá-lo após identificar o drone com câmera térmica usado nas buscas por ele. A vítima havia caído em uma grota de aproximadamente seis metros de profundidade, na zona rural de Bom Despacho, no Centro-Oeste de Minas. O acidente aconteceu na noite de sexta-feira (27). Segundo os bombeiros, o homem fazia uma trilha que costumava percorrer na região quando caiu em uma grota com área alagada. Devido às características do terreno, ele não conseguiu sair sozinho. Mesmo preso no local, o homem conseguiu ligar para o Corpo de Bombeiros e pedir…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mg/centro-oeste/noticia/2026/11/28/preso-em-grota-homem-identifica-drone-dos-bombeiros-e-ajuda-no-proprio-resgate-em-mg.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-28T16:48:43.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/Z-5Cu37l7VZVtCY_OgQbmxc9nbU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/n/9ArAjfTPKdR0OPf5vqhg/grota-02.jpg"
-        },
-        {
-          "clusterId": "e4c5e34376d8655e",
-          "slug": "a993b898fd033362",
-          "titulo": "Motorista morre após carro bater contra pilar de viaduto em rodovia de Americana",
-          "resumo": "Um motorista morreu após bater o carro que conduzia no pilar de um viaduto na Rodovia Luiz de Queiroz (SP-304), em Americana (SP), na madrugada deste sábado (28). Segundo o Departamento de Estradas de Rodagem (DER), o acidente aconteceu por volta de 1h10, na altura do Km 125. Participe do canal do g1 Campinas no WhatsApp Até a última atualização desta reportagem, a vítima não havia sido identificada. Apesar do acidente, o trânsito não precisou ser interditado e não houve registros de congestionamento. As causas da colisão ainda serão investigadas. Agora no g1 VÍDEOS: Tudo sobre Campinas e…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/motorista-morre-apos-carro-bater-contra-pilar-de-viaduto-em-rodovia-de-americana.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-28T16:33:43.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/vzVtWMfj7ltyV1hVbBINziki3J0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/6/TXVgaERUKSapS6Yo5Nyw/divulgacao-2-.jpeg"
-        },
-        {
-          "clusterId": "a12a4985fcae3e6d",
-          "slug": "3f96880b866e90c5",
-          "titulo": "VÍDEO: embarcações emitem sinais sonoros para evitar acidentes em meio à fumaça que encobre o Rio Amazonas",
-          "resumo": "Fumaça no Rio Amazonas: barcos usam sinais sonoros contra acidentes A fumaça provocada pelas queimadas tem prejudicado a visibilidade no Rio Amazonas, na região de Parintins, no interior do estado. Para evitar acidentes, embarcações, principalmente as de grande porte, passaram a emitir sinais sonoros durante a navegação para alertar sobre a presença de outros barcos. (veja vídeo acima). O fenômeno ocorre enquanto o Amazonas enfrenta uma piora na qualidade do ar e cobra do Supremo Tribunal Federal (STF) ações mais rigorosas de combate às queimadas no Pará, apontadas pelo governo estadual como…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/28/video-embarcacoes-emitem-sinais-sonoros-para-evitar-acidentes-em-meio-a-fumaca-que-encobre-o-rio-amazonas.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-28T16:28:27.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/ud--cVBclVTDbbbRn6u9ll08vpw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/q/OaDixLTByzDkE4AMMaAg/embarcacao-parintins.jpg"
         },
         {
           "clusterId": "2744f4d763a0e2b5",
@@ -340,89 +554,154 @@
       "label": "Acidente de trânsito",
       "stories": [
         {
-          "clusterId": "03902c75f5c7af7f",
-          "slug": "b77a31d100e27a6e",
-          "titulo": "Dois homens morrem em acidente entre carro e caminhão na BR-282",
-          "resumo": "Um acidente na BR-282, entre Pinhalzinho e Saudades, resultou na morte de Alisson Júnior da Rosa, 27 anos, e de José Augusto Beckenkamp, 19 anos. Os dois ficaram presos às ferragens após a colisão com um caminhão de Miraguaí, RS, por volta das 17h30. O motorista do caminhão, 32 anos, não sofreu ferimentos.",
-          "porQueImporta": "O incidente destaca a gravidade dos acidentes de trânsito na região Oeste de Santa Catarina.",
+          "clusterId": "fa32d4d173447d87",
+          "slug": "12401b65bee43227",
+          "titulo": "Motorista de 54 anos é preso por embriaguez após bater em jovem e andar sobre duas rodas",
+          "resumo": "Um homem de 54 anos foi detido por embriaguez ao volante depois de bater na porta traseira de um veículo estacionado em Cascavel, no Paraná. O impacto prendeu um jovem de 18 anos, que ficou ferido. O motorista, que estava sob influência de álcool, acabou andando sobre duas rodas durante a colisão. As imagens de câmeras de segurança foram usadas para registrar o incidente.",
+          "porQueImporta": "O caso destaca a gravidade de dirigir embriagado e os riscos que representa para pedestres e demais usuários da via.",
           "categoria": "Acidente de trânsito",
           "categoriaSlug": "acidente-de-transito",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/11/28/comunicador-estudante-morrem-acidente-no-oeste-sc.ghtml"
+              "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/11/28/motorista-preso-embriaguez-cascavel-parana-prensa-jovem-ferido.ghtml"
             }
           ],
-          "updatedAt": "2026-11-28T19:32:01.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/GREYVyyqTLpUfzuEl9nPgwg3L2I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/u/eLmQcqTJeLkCHNMERcLA/image-13-.png"
+          "updatedAt": "2026-11-28T23:19:14.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/C168fNOKMPiulDR58gKXyq2Rzes=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/G/dlNwAdRWaWT8PCDfNdEQ/acidente-cascavel-motorista-preso-embriagado.jpg"
         },
         {
-          "clusterId": "99c210decf30c71c",
-          "slug": "7957a7ea1029ef24",
-          "titulo": "Menino de 7 anos atropelado por duas motos após cair de garupa na RJ-158",
-          "resumo": "Um menino de 7 anos caiu da garupa de uma motocicleta na RJ-158, em São Fidélis, e foi atropelado por duas motos que seguiam no mesmo sentido. O acidente ocorreu na manhã de sexta-feira, na Avenida Theodoro Gouveia de Abreu, no bairro São Vicente de Paula. Imagens de câmeras de monitoramento registraram o momento do acidente. O Corpo de Bombeiros foi acionado para atender à ocorrência.",
-          "porQueImporta": "O incidente destaca os riscos de segurança viária para crianças que utilizam garupa em motocicletas.",
+          "clusterId": "569fb660b76b8aff",
+          "slug": "54c6909373e28fc6",
+          "titulo": "Dois policiais militares são atropelados em Bom Jesus",
+          "resumo": "Dois policiais militares foram atropelados na madrugada de sábado, 28, em Bom Jesus, na Serra do Rio Grande do Sul, por volta das 3h, na Rua Getúlio Vargas, Bairro Santa Catarina. Os agentes não estavam em serviço no momento do acidente. Eles receberam atendimento inicial no hospital local e foram transferidos para o Hospital Nossa Senhora da Oliveira, em Vacaria. Nenhum deles corre risco de morte.",
+          "porQueImporta": "O incidente envolve agentes de segurança pública e destaca a necessidade de atenção às condições de trânsito em horários de madrugada.",
           "categoria": "Acidente de trânsito",
           "categoriaSlug": "acidente-de-transito",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/28/menino-de-7-anos-e-atropelado-por-duas-motos-apos-cair-de-garupa-na-rj-158-em-sao-fidelis.ghtml"
+              "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/11/28/dois-policiais-militares-atropelados-feridos-hospitalizados-serra-rs.ghtml"
             }
           ],
-          "updatedAt": "2026-11-28T18:38:04.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/dGWGt7xCo7OQHYTw5XRuFuLizW8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/J/olT0vPRrOgIV2nGbbBVw/menino.jpg"
+          "updatedAt": "2026-11-28T22:55:54.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/S1ZJK17xtmteyC5ztF_vxB41Fw8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/I/OtLCVMSYCNMCncAotZzg/whatsapp-image-2026-11-28-at-19.23.472.jpg"
         },
         {
-          "clusterId": "16309e5b6234f29d",
-          "slug": "d3940940b8416176",
-          "titulo": "Carro bate em árvore e capota na BR-381 em Ipatinga",
-          "resumo": "Um veículo perdeu o controle direcional e colidiu com uma árvore na BR-381, km 1, em Ipatinga, no bairro Horto, na saída para Coronel Fabriciano. O acidente ocorreu no início da manhã de sábado. O carro tombou na pista e uma pessoa foi socorrida pelo Corpo de Bombeiros e levada à Unidade de Pronto Atendimento.",
-          "porQueImporta": "O acidente pode indicar risco de segurança nas estradas locais.",
+          "clusterId": "75b0a0be4c0741a7",
+          "slug": "0b628e27f0ed1687",
+          "titulo": "Motociclista morre em acidente próximo à ponte na BR-230",
+          "resumo": "Um motociclista identificado pelas iniciais J. M. M. morreu na manhã de sábado, 28, na BR-230, próximo à ponte que liga Floriano, Piauí, a Barão de Grajaú, Maranhão. As circunstâncias do acidente ainda são desconhecidas. A Polícia Militar foi acionada por volta das 4h e encontrou o motociclista sem vida ao lado da moto.",
+          "porQueImporta": "O incidente destaca a necessidade de atenção à segurança viária nas estradas regionais.",
           "categoria": "Acidente de trânsito",
           "categoriaSlug": "acidente-de-transito",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/11/28/carro-bate-em-arvore-e-capota-na-br-381-em-ipatinga.ghtml"
+              "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/28/motociclista-morre-acidente.ghtml"
             }
           ],
-          "updatedAt": "2026-11-28T18:15:43.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/2SivzXUH8RyLZYLxaTlyJPTtydE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/p/7oZBWIR0OPUOtRYWyv8A/whatsapp-image-2026-11-28-at-10.24.28.jpeg"
+          "updatedAt": "2026-11-28T22:51:16.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/HwxS-5UHM0RuzzeEEaVG_v00nSQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/7/7agZf7RfWGPR7fdxnTSg/edicao-imagens-g1-2026-10-02t190301.657.png"
         },
         {
-          "clusterId": "8c74f2705a982c67",
-          "slug": "9f0c95d6bcd4d75d",
-          "titulo": "Adolescente morre após avançar sinal vermelho e bater moto contra carro em Tangará da Serra",
-          "resumo": "Arthur Gomes Coelho, de 17 anos, morreu ao atravessar a Rua Ismael José do Nascimento, próximo a um semáforo, em Tangará da Serra (MT). Ele avançou o sinal vermelho e colidiu com a parte dianteira lateral de um carro que seguia em direção à Unidade de Pronto Atendimento. O impacto fez o carro atingir outros veículos.",
-          "porQueImporta": "O acidente destaca a importância do respeito aos semáforos e a segurança no trânsito.",
+          "clusterId": "4a7f78d8af00f997",
+          "slug": "f18b768ae2444abe",
+          "titulo": "Homem morre após acidente entre carros dentro de condomínio em Artur Nogueira",
+          "resumo": "Um homem faleceu na manhã de sábado (28) após bater seu carro contra outro veículo dentro do condomínio São Luiz, em Artur Nogueira, SP. O acidente envolveu dois carros de luxo. A Guarda Civil Municipal foi acionada e a vítima foi retirada do veículo e encaminhada ao pronto‑socorro, onde já estava sem vida. A Polícia Civil iniciou a investigação.",
+          "porQueImporta": "O incidente destaca a necessidade de segurança viária em áreas residenciais e a importância de protocolos de resposta a acidentes dentro de condomínios.",
           "categoria": "Acidente de trânsito",
           "categoriaSlug": "acidente-de-transito",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/11/28/adolescente-morre-apos-avancar-sinal-vermelho-e-bater-moto-contra-carro-em-mt.ghtml"
+              "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/homem-morre-apos-acidente-entre-carros-dentro-de-condominio-em-artur-nogueira.ghtml"
             }
           ],
-          "updatedAt": "2026-11-28T17:55:37.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/Pcw45Ex5HEgF20PRhsXEebmOxFU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/B/2BGrnBStWly6BW3QBBog/saveclip.app-934023507-17981418765157834-2696902728727419773-n.jpg"
+          "updatedAt": "2026-11-28T22:35:23.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/60EADYJOlraAEwZmBMtoZkkJzDU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/H/Bi4dA0RlWBREfU8lTJeg/vlcsnap-2026-11-28-19h30m03s304.png"
         },
         {
-          "clusterId": "8191ae7b9c01c400",
-          "slug": "05530bdfe320f184",
-          "titulo": "Ônibus cai em vala no bairro Pegorelli em Caraguatatuba",
-          "resumo": "Um ônibus de transporte público caiu em uma vala aberta no bairro Pegorelli, em Caraguatatuba, por volta das 7h30. Duas passageiras estavam a bordo no momento do acidente. Nenhum ferido foi registrado. Um trator foi acionado para ajudar na retirada do veículo.",
-          "porQueImporta": "O incidente destaca a necessidade de manutenção e segurança nas vias de transporte público.",
+          "clusterId": "3fe7baa31bb0982f",
+          "slug": "5a922578fa02dcfa",
+          "titulo": "Motociclista morre em colisão com caminhonete em Araguaína",
+          "resumo": "Um motociclista de 29 anos, identificado como José Ednaldo Diniz Brito, morreu após sua moto colidir com a lateral de uma caminhonete na Avenida Via Norte, em Araguaína, Tocantins. Os veículos trafegavam em sentidos opostos próximo à entrada do Setor Costa Esmeralda. O acidente ocorreu na manhã de sábado, 28. A vítima foi atendida pela equipe de emergência da Polícia Militar.",
+          "porQueImporta": "O incidente destaca a necessidade de atenção redobrada ao tráfego em vias urbanas de alto movimento.",
           "categoria": "Acidente de trânsito",
           "categoriaSlug": "acidente-de-transito",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/11/28/onibus-do-transporte-publico-cai-em-vala-no-bairro-pegorelli-em-caraguatatuba.ghtml"
+              "url": "https://g1.globo.com/to/tocantins/noticia/2026/11/28/motociclista-morre-apos-batida-entre-moto-e-caminhonete-em-avenida-no-to.ghtml"
             }
           ],
-          "updatedAt": "2026-11-28T17:41:11.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/snDG-6CdQlmQ7B0OgeLXuekHRIw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/F/vpAK8AR22cXUNdGP1IIA/foto-g1-2026-11-28t130527.556.png"
+          "updatedAt": "2026-11-28T22:30:18.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/sse_Zb0J-S662M-rrzBJHK8tZyw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/h/O/sZScjdRlAvmMuSLUKZBA/policia-militar-do-tocantins-em-araguainaii.jfif"
+        }
+      ]
+    },
+    {
+      "slug": "incendio-florestal",
+      "label": "Incêndio florestal",
+      "stories": [
+        {
+          "clusterId": "906ba90ce65ef336",
+          "slug": "8df8e81984666686",
+          "titulo": "Fumaça de queimadas provoca intoxicações em Santarém",
+          "resumo": "A fumaça das queimadas no oeste do Pará levou 169 pessoas a buscar atendimento em Santarém, com uma criança internada em estado grave na UTI pediátrica. A prefeitura decretou emergência em saúde pública por 180 dias. O índice de qualidade do ar atingiu 163 pontos, considerado insalubre. Outros municípios da região também registraram poluição do ar.",
+          "porQueImporta": "A situação representa risco à saúde pública e pode afetar comunidades indígenas e populações locais.",
+          "categoria": "Incêndio florestal",
+          "categoriaSlug": "incendio-florestal",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/fumaca-de-queimadas-provoca-169-casos-de-intoxicacao-em-santarem-no-para-crianca-foi-internada-em-estado-grave-na-uti.ghtml"
+            },
+            {
+              "name": "Poder360",
+              "url": "https://www.poder360.com.br/poder-saude/fumaca-de-queimadas-leva-172-pessoas-a-buscar-atendimento-no-para/"
+            }
+          ],
+          "updatedAt": "2026-11-29T00:27:01.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/SzIi6peVJzLxxi4MHXU12VwhV48=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/v/Wl1rYBRIGYT4KV8XDfoQ/captura-de-tela-2026-11-28-204659.png"
+        },
+        {
+          "clusterId": "b993272c1a5761c9",
+          "slug": "6e7fab3f2dcb5b1b",
+          "titulo": "Amazonas pede ao STF que Pará intensifique combate às queimadas",
+          "resumo": "O governo do Amazonas acionou o Supremo Tribunal Federal para exigir que o Pará apresente medidas emergenciais de fiscalização e combate às queimadas em até 48 horas. A ação foi motivada pelo aumento de 281% na concentração de poluentes em Manaus e pela nuvem de fumaça que afeta os municípios amazonenses. O Pará deve apresentar um plano de ação para conter os incêndios florestais que estão deteriorando a qualidade do ar.",
+          "porQueImporta": "A ação visa proteger a saúde pública e o meio ambiente na região amazônica.",
+          "categoria": "Incêndio florestal",
+          "categoriaSlug": "incendio-florestal",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/amazonas-aciona-stf-e-cobra-medidas-do-para-contra-queimadas-que-espalham-fumaca-pelo-estado.ghtml"
+            },
+            {
+              "name": "Poder360",
+              "url": "https://www.poder360.com.br/poder-justica/amazonas-pede-ao-stf-que-para-intensifique-combate-as-queimadas/"
+            }
+          ],
+          "updatedAt": "2026-11-29T00:21:05.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/Rp4dSY3vpXRvZORNmjwPty0mfHI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/U/A9TYJ3TXaE7gZhyyPU7w/captura-de-tela-2026-11-28-205019.png"
+        },
+        {
+          "clusterId": "98780f8d1e9b7b51",
+          "slug": "b4054cd25d549d67",
+          "titulo": "Atrizes e cantora reforçam apoio à Amazônia após queimadas",
+          "resumo": "Atrizes Débora Bloch, Giovanna Antonelli e Paula Burlamaqui, junto com a cantora Anitta, manifestaram apoio às ações de combate aos incêndios na Região Norte. A reação ocorreu após a divulgação de um vídeo do médico-veterinário Fernando Lucas sobre o incêndio que atingiu o Bioparque da Amazônia, em Macapá. A região enfrenta uma intensa temporada de queimadas nos últimos meses, com destaque para o incêndio entre 20 e 21 de novembro que exigiu a translocação de animais.",
+          "porQueImporta": "O apoio de figuras públicas pode aumentar a atenção e recursos para a prevenção e combate a incêndios na Amazônia.",
+          "categoria": "Incêndio florestal",
+          "categoriaSlug": "incendio-florestal",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/ap/amapa/noticia/2026/11/28/anitta-giovanna-antonelli-e-debora-bloch-reforcam-apoio-a-amazonia-apos-queimadas.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-28T22:53:22.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/AR48N6UTgaCK0rdjy6RVFP51Tpo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/D/TJMmLUQziehWTdEBaH0A/copia-de-aleixo-g1-4-.png"
         }
       ]
     },
@@ -430,6 +709,22 @@
       "slug": "acidente-aereo",
       "label": "Acidente aéreo",
       "stories": [
+        {
+          "clusterId": "2bdd508978ecb184",
+          "slug": "5e13d87ff6e73ad2",
+          "titulo": "Aeronave da Delta Air Lines interrompe pouso durante terremoto em Los Angeles",
+          "resumo": "Um avião da Delta Air Lines tentou pousar no aeroporto de Los Angeles quando ocorreu um terremoto de magnitude 5. A aeronave interrompeu a descida e voltou a subir antes de pousar com segurança. O tremor aconteceu cerca de 30 minutos antes do pouso. As autoridades confirmaram que não houve feridos nem danos significativos.",
+          "porQueImporta": "O incidente demonstra a necessidade de protocolos de segurança em aeroportos diante de eventos sísmicos repentinos.",
+          "categoria": "Acidente aéreo",
+          "categoriaSlug": "acidente-aereo",
+          "sources": [
+            {
+              "name": "Poder360",
+              "url": "https://www.poder360.com.br/poder-internacional/aviao-interrompe-pouso-no-momento-de-terremoto-nos-eua-assista/"
+            }
+          ],
+          "updatedAt": "2026-11-29T01:12:59.000Z"
+        },
         {
           "clusterId": "c63fa0ce6d25ec63",
           "slug": "cd255c574a4f67c0",
@@ -446,23 +741,6 @@
           ],
           "updatedAt": "2026-11-28T20:24:05.000Z",
           "imageUrl": "https://s2-g1.glbimg.com/_VBqvNCiwuXw16QFSR2jIF7_xOo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/i/93StWfQnA0ydtdhdHdfA/927963981-29382145564782370-7780580953192752564-n.jpg"
-        },
-        {
-          "clusterId": "cbaf1e68973fda08",
-          "slug": "36404bacdb189c4e",
-          "titulo": "Voo da Azul retorna a Manaus por baixa visibilidade em Porto Urucu",
-          "resumo": "Um voo da Azul Linhas Aéreas, com destino a Porto Urucu, retornou ao Aeroporto Internacional Eduardo Gomes em Manaus. A decisão foi tomada devido à baixa visibilidade na região de destino, considerada fora do controle da companhia. O voo AD 9585 não conseguiu prosseguir por causa das condições meteorológicas em Porto Urucu. A Azul não confirmou se a baixa visibilidade foi causada por chuva, neblina ou fumaça de queimadas.",
-          "porQueImporta": "A ocorrência demonstra a influência de condições meteorológicas adversas na operação aérea e a necessidade de medidas de segurança.",
-          "categoria": "Acidente aéreo",
-          "categoriaSlug": "acidente-aereo",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/28/video-voo-da-azul-retorna-a-manaus-por-baixa-visibilidade-em-porto-urucu.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-28T19:20:46.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/fQHRlAz92wQXD-U92-pKV99nl2g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/l/rkBB0cTCmuygzGvpH4ZA/voo-da-azul-retorna-a-manaus-por-baixa-visibilidade-em-porto-urucu-foto-reproducao-redes-sociais.jpg"
         },
         {
           "clusterId": "681ba36aa70387a8",
@@ -484,41 +762,65 @@
       ]
     },
     {
+      "slug": "enchente",
+      "label": "Enchente",
+      "stories": [
+        {
+          "clusterId": "b4572ad76555aa6d",
+          "slug": "b8e10de5f9918062",
+          "titulo": "Chuva de 110 mm causa alagamentos em Poços de Caldas",
+          "resumo": "Uma chuva de aproximadamente 110 milímetros provocou alagamentos em diversos pontos de Poços de Caldas, MG, na noite de sábado. A prefeitura mobilizou equipes municipais para vistorias, limpeza e atendimento nas áreas afetadas, buscando minimizar os impactos do temporal. As equipes também atuaram nos locais onde houve registros de alagamentos.",
+          "porQueImporta": "O evento pode comprometer a mobilidade urbana e a infraestrutura local, exigindo ações imediatas das autoridades.",
+          "categoria": "Enchente",
+          "categoriaSlug": "enchente",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/11/28/chuva-de-110-mm-causa-alagamentos-em-pocos-de-caldas-mg.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-29T00:55:17.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/XB8N_tSVBEKSxcOYx9i-cRhFSck=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/W/n6JlgJRZ6jy5D1JuwQbQ/motnagem.jpg"
+        },
+        {
+          "clusterId": "5e16282cfed3632d",
+          "slug": "ab05178855d1b27b",
+          "titulo": "Criança de 5 anos desaparece após ser arrastada por enxurrada para galeria pluvial em Guararapes",
+          "resumo": "Uma criança de 5 anos desapareceu na tarde de sábado após ser arrastada pela enxurrada para o interior de uma galeria pluvial em Guararapes, SP. Duas outras crianças foram levadas pela correnteza, mas foram encontradas e socorridas com escoriações leves. As equipes do Corpo de Bombeiros foram acionadas por volta das 16h10 na Rua José D’Amico, no bairro Jardim Vila Nova.",
+          "porQueImporta": "O desaparecimento de uma criança em situação de risco aumenta a urgência de ações de busca e reforça a necessidade de monitoramento de enchentes em áreas urbanas.",
+          "categoria": "Enchente",
+          "categoriaSlug": "enchente",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/11/28/crianca-desaparece-apos-ser-arrastada-por-enxurrada-para-galeria-pluvial-no-interior-de-sp.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-28T23:20:35.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/gLQ96VU0wglUFeOebIWb51J6ioM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/6/JdBTs9QfilA3U1pQwBbw/g1-29-.jpg"
+        }
+      ]
+    },
+    {
       "slug": "tempestade",
       "label": "Tempestade",
       "stories": [
         {
-          "clusterId": "98d98c3ec3ad7c3c",
-          "slug": "1498a1ae164c8275",
-          "titulo": "Alerta de chuva forte e tempestades em São Paulo, Minas e Rio",
-          "resumo": "O Inmet emitiu alerta laranja de perigo para tempestades, prevendo chuvas de 30 a 60 mm/h ou 50 a 100 mm/dia em todo o domingo. Em São Paulo, alerta para tempestades já estava em vigor no sábado, com previsão de chuva moderada a forte, raios, rajadas de vento e granizo isolado. Seis alertas foram emitidos na madrugada.",
-          "porQueImporta": "A previsão de chuvas intensas pode causar inundações e transtornos nas áreas afetadas.",
-          "categoria": "Tempestade",
-          "categoriaSlug": "tempestade",
-          "sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sao-paulo-esta-sob-alerta-para-tempestades-neste-sabado-28/"
-            }
-          ],
-          "updatedAt": "2026-11-28T19:50:51.000Z"
-        },
-        {
-          "clusterId": "c7a54fe619fb1623",
-          "slug": "c4bca8549e02f178",
-          "titulo": "Defesa Civil emite alerta de chuva forte em Campo Grande",
-          "resumo": "A Defesa Civil emitiu alerta amarelo para Campo Grande, válido de sábado às 13h até segunda-feira às 22h59. O aviso, emitido pelo Inmet, prevê chuvas entre 20 e 30 mm/h, podendo chegar a 50 mm ao longo do dia. Moradores devem ficar atentos a possibilidade de chuva forte e ventos intensos.",
-          "porQueImporta": "O alerta indica risco de inundações e perturbações nas atividades diárias da cidade.",
+          "clusterId": "d4dcbba2de53ae0e",
+          "slug": "6b30c4c57bff757b",
+          "titulo": "Voluntários ajudam na reconstrução de Tupanciretã após temporal",
+          "resumo": "Pouco mais de uma semana depois do temporal que devastou Tupanciretã, voluntários de diversas organizações estão distribuindo doações, recuperando estruturas danificadas e avaliando as casas atingidas. A Defesa Civil do Rio Grande do Sul pediu reforço para os trabalhos de recuperação, já que mais de 8 mil residências foram afetadas.",
+          "porQueImporta": "A ação de voluntários contribui para a rápida recuperação da comunidade afetada pelo desastre.",
           "categoria": "Tempestade",
           "categoriaSlug": "tempestade",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/11/28/defesa-civil-emite-alerta-de-chuva-forte-em-campo-grande-ate-segunda-feira-veja-previsao-em-ms.ghtml"
+              "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/apos-temporal-que-devastou-tupancireta-voluntarios-ajudam-na-reconstrucao-de-casas-e-hospital-no-rs.ghtml"
             }
           ],
-          "updatedAt": "2026-11-28T19:32:16.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/Os8r7NB-tsYjHmRyXvRR-mTgbx4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/n/BB4Kb6QxSuyxUJCBAskQ/design-sem-nome-2026-03-08t083901.123.jpg"
+          "updatedAt": "2026-11-29T00:02:00.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/Dc0v3qovJLCoN_WBBqPykd212cY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/s/al1cpNT36nsM04xFLyDw/captura-de-tela-2026-11-28-210016.png"
         },
         {
           "clusterId": "126ecaa27cb7fcc5",
@@ -540,51 +842,11 @@
       ]
     },
     {
-      "slug": "incendio",
-      "label": "Incêndio",
-      "stories": [
-        {
-          "clusterId": "2ddb0fe7a9de3df6",
-          "slug": "3d5a5a4d4d45fdd2",
-          "titulo": "Incêndio atinge depósito de veículos da Secretaria Municipal de Saúde em Bauru",
-          "resumo": "Um incêndio atingiu o prédio onde funciona a Unidade de Transporte Público da Secretaria Municipal de Saúde de Bauru, no sábado. As chamas ficaram restritas a uma sala que armazenava pneus e materiais mecânicos. O fogo gerou muita fumaça, assustando os presentes. Nenhum ferido foi registrado.",
-          "porQueImporta": "O incidente pode comprometer a frota de veículos de saúde da cidade.",
-          "categoria": "Incêndio",
-          "categoriaSlug": "incendio",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/11/28/incendio-atinge-sala-com-pneus-e-pecas-em-predio-da-frota-da-secretaria-de-saude-em-bauru.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-28T19:03:27.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/yj0GsbsIbnv7ShduaNwkEfNMYjM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/Z/wO3eXDRg2WvRvWQBIPzw/novo-projeto-2026-11-28t133243.668.png"
-        },
-        {
-          "clusterId": "6c616eff9f06d179",
-          "slug": "d5eee509e506d73c",
-          "titulo": "Casa é destruída por incêndio em Acrelândia",
-          "resumo": "Uma casa na Avenida Paraná, em Acrelândia, foi totalmente destruída por incêndio nesta sexta-feira (27). O Corpo de Bombeiros relatou que não havia ninguém na residência no momento do fogo. A equipe avaliou que não havia risco de propagação para imóveis vizinhos e controlou o incêndio.",
-          "porQueImporta": "O incidente destaca a necessidade de vigilância e prevenção de incêndios em áreas residenciais.",
-          "categoria": "Incêndio",
-          "categoriaSlug": "incendio",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/ac/acre/noticia/2026/11/28/casa-fica-destruida-apos-incendio-no-interior-do-acre-video.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-28T17:51:36.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/-jeuYq6ZSYCgQ0T4Egr1HdGGIAc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/m/Qv1fG9SbCrUoshLm2qQQ/midia-de-distribuicao-g1-2026-11-28t123630.850.png"
-        }
-      ]
-    },
-    {
       "slug": "desastre",
       "label": "Desastre",
       "stories": [
         {
-          "clusterId": "e16f4c7af0c4e49e",
+          "clusterId": "78ec5f8733248f98",
           "slug": "ca84f9b098a0c045",
           "titulo": "Terremoto de magnitude 5 atinge costa de Los Angeles",
           "resumo": "Um terremoto de magnitude 5 ocorreu na manhã de sábado, 28, na região de Manhattan Beach, litoral da Califórnia. O tremor foi registrado a 12 km de profundidade, considerado superficial. Não há relatos de feridos ou danos estruturais, segundo autoridades locais e bombeiros. O Serviço Geológico dos Estados Unidos (USGS) confirmou o evento às 9h30, horário local.",
@@ -598,34 +860,38 @@
             },
             {
               "name": "CNN Brasil",
-              "url": "https://www.cnnbrasil.com.br/internacional/terremoto-de-magnitude-atinge-a-costa-dos-eua-perto-de-los-angeles/"
+              "url": "https://www.cnnbrasil.com.br/internacional/apos-terremoto-los-angeles-registra-pelo-menos-40-tremores-secundarios/"
+            },
+            {
+              "name": "Veja",
+              "url": "https://veja.abril.com.br/mundo/terremoto-de-magnitude-5-atinge-los-angeles/"
             }
           ],
-          "updatedAt": "2026-11-28T18:19:26.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/taKwVDLchlMVRSxPqdckKJm_BE0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/A/vyRKl9RJyBUtbPJQt12Q/captura-de-tela-2026-11-28-150523.png"
+          "updatedAt": "2026-11-28T23:36:48.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/_uZZLwuNAVEekzwnmjZbNQ02wBE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/G/VUgldfTiWTwkwzABpToQ/2026-11-28t222305z-450719489-rc29xoagfoi9-rtrmadp-3-california-earthquake.jpg"
         }
       ]
     },
     {
-      "slug": "acidente",
-      "label": "Acidente",
+      "slug": "terremoto",
+      "label": "Terremoto",
       "stories": [
         {
-          "clusterId": "2151cb471bc5a0fa",
-          "slug": "6080ef48a2196ea3",
-          "titulo": "Voluntário morre após descarga elétrica durante reconstrução de casas em Tupanciretã",
-          "resumo": "Um voluntário que ajudava na recuperação de imóveis danificados por supercélula em Tupanciretã, RS, morreu na manhã de sábado (28) após sofrer descarga elétrica enquanto consertava o telhado de uma casa. Ele estava acompanhado de outros voluntários. A Polícia Civil confirma a eletrocitação como causa da morte.",
-          "porQueImporta": "O incidente destaca os riscos de segurança em trabalhos de reconstrução pós-desastre.",
-          "categoria": "Acidente",
-          "categoriaSlug": "acidente",
+          "clusterId": "478a12e0e0dca4d4",
+          "slug": "ae719335c85dfbc7",
+          "titulo": "Terremoto repete local na Califórnia em cerca de duas horas",
+          "resumo": "Um terremoto atingiu a mesma área da costa sul da Califórnia em aproximadamente duas horas. O primeiro tremor foi seguido por outros tremores secundários na região. As autoridades registraram a ocorrência em ambos os eventos. Não há relatos de danos significativos ainda.",
+          "porQueImporta": "A repetição de terremotos em curto intervalo pode indicar atividade sísmica contínua na região.",
+          "categoria": "Terremoto",
+          "categoriaSlug": "terremoto",
           "sources": [
             {
-              "name": "G1",
-              "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/11/28/homem-trabalhava-recuperacao-imoveis-supercelula-rs-morre.ghtml"
+              "name": "Metrópoles",
+              "url": "https://www.metropoles.com/mundo/segundo-terremoto-atinge-o-mesmo-local-na-california-em-cerca-de-duas-horas"
             }
           ],
-          "updatedAt": "2026-11-28T19:18:23.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/OAw6ajzlfz0UFoFyGqnqBQLDhTs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/K/kLBTBpQKaHxB64B9XRug/g1-2026-11-26t105259.136.jpg"
+          "updatedAt": "2026-11-28T23:26:26.000Z",
+          "imageUrl": "https://images.metroimg.com/2026/11/terremoto-eua.jpg"
         }
       ]
     },
