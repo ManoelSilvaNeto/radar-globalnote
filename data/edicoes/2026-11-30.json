@@ -1,328 +1,455 @@
 {
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T12:04:50.894Z",
+  "generatedAt": "2026-12-01T02:56:08.745Z",
   "home": [
     {
-      "clusterId": "5b3321319bf524f7",
-      "slug": "43830be56536c367",
-      "titulo": "Terremoto de magnitude 7,4/7,5 atinge região próxima ao Alasca",
-      "resumo": "Um terremoto de magnitude 7,4/7,5 ocorreu no mar de Bering, próximo às Ilhas Aleutas, no Alasca, na madrugada de 30 de novembro de 2026. O tremor teve profundidade de 31 km e gerou dezenas de réplicas. Foi emitido um alerta de tsunami, mas as autoridades dos EUA suspenderam o alerta, indicando que não há ameaça para as costas do Pacífico dos EUA e do Canadá.",
-      "porQueImporta": "O evento demonstra a atividade sísmica intensa na região e a necessidade de monitoramento de tsunamis.",
-      "categoria": "Desastre",
-      "categoriaSlug": "desastre",
+      "clusterId": "f64f8d0726847acd",
+      "slug": "5b126588dac532ea",
+      "titulo": "Governo Lula enfrenta críticas enquanto incêndios florestais continuam no Pará",
+      "resumo": "Incêndios florestais persistem no estado do Pará, com o governo Lula sendo questionado por sua postura diante da crise. O Supremo Tribunal Federal (STF) solicitou reforço nas ações de combate às queimadas na região. A situação tem gerado debate sobre a eficácia das medidas adotadas pelo governo federal. A demanda por respostas mais contundentes permanece alta entre autoridades e população.",
+      "porQueImporta": "A resposta do governo à crise de incêndios afeta a segurança ambiental e a vida das comunidades locais.",
+      "categoria": "Incêndio florestal",
+      "categoriaSlug": "incendio-florestal",
+      "sources": [
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/brasil/a-atitude-do-governo-lula-em-meio-aos-incendios-florestais-no-para/"
+        }
+      ],
+      "updatedAt": "2026-12-01T01:40:01.000Z",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/11/incendio-para.jpg"
+    },
+    {
+      "clusterId": "b630107aad9cd7e9",
+      "slug": "cc24f908b78cab8f",
+      "titulo": "Chuva acumulada chega a 165 mm em SP",
+      "resumo": "A região de Tambaú registrou 165 mm de precipitação nas últimas 72 horas, o maior volume observado. São José do Rio Pardo acumulou 95 mm e abriu gabinete de crise. A Defesa Civil renovou alerta, indicando chuva persistente até terça-feira.",
+      "porQueImporta": "A intensidade da chuva aumenta risco de inundações e deslizamentos.",
+      "categoria": "Enchente",
+      "categoriaSlug": "enchente",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/chuva-acumulada-chega-a-165-mm-em-sp-defesa-civil-renova-alerta/"
+        }
+      ],
+      "updatedAt": "2026-12-01T01:56:05.000Z"
+    },
+    {
+      "clusterId": "8dc65e57ef7ded76",
+      "slug": "f9fa2d4868c78fba",
+      "titulo": "Acidentes envolvendo motocicleta e bicicleta elétrica resultam em mortes em Boa Vista",
+      "resumo": "Na segunda-feira (30), um motociclista de 18 anos morreu após sua moto bater em um carro no bairro Santa Tereza. No mesmo dia, uma mulher de 26 anos, agente de segurança privada, faleceu depois de um acidente entre uma bicicleta elétrica e uma motocicleta no bairro Jóquei Clube. Em ambos os casos, as vítimas foram atendidas e encaminhadas ao Hospital Geral de Roraima, onde a morte foi confirmada.",
+      "porQueImporta": "Os incidentes destacam a necessidade de atenção e segurança nas vias públicas de Boa Vista.",
+      "categoria": "Acidente de trânsito",
+      "categoriaSlug": "acidente-de-transito",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/mundo/noticia/2026/11/30/terremoto-alasca.ghtml"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/terremoto-de-magnitude-75-atinge-alasca-e-provoca-alerta-de-tsunami/"
+          "url": "https://g1.globo.com/rr/roraima/noticia/2026/11/30/jovem-em-bicicleta-eletrica-morre-apos-acidente-com-moto-em-boa-vista.ghtml"
         }
       ],
-      "updatedAt": "2026-11-30T03:44:30.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/gSKa_Kg3bBIeBSTUIyHQCXjbBgM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/a/XFSam6SzecBHJ3f1jxVw/captura-de-tela-2026-11-30-054906.png"
+      "updatedAt": "2026-12-01T01:22:14.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/CP3RWukvcJpsd5_kmiBSsz5w-h4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/A/dx8X61RruAhiunrD2Yig/gleicy-ferreira-coutinho.jpg"
     },
     {
-      "clusterId": "011556e6e063d822",
-      "slug": "d92c18a8248f5865",
-      "titulo": "Chuva alivia fumaça de queimadas em Juruti Velho",
-      "resumo": "Uma chuva contínua começou por volta das 5h de segunda-feira e atingiu a orla da Vila de Juruti Velho, no oeste do Pará. A precipitação ajudou a reduzir a fumaça intensa causada pelas queimadas na região, melhorando a qualidade do ar. Moradores comemoraram a chegada da chuva após um período de estiagem, calor e incêndios florestais.",
-      "porQueImporta": "A redução da fumaça melhora a saúde pública e a qualidade de vida dos moradores.",
+      "clusterId": "2ba9e4928e4e9c8e",
+      "slug": "36a9a8abf2470bad",
+      "titulo": "Prefeito de cidade em MG usa bote para sair de casa em enchente",
+      "resumo": "Chuvas intensas alagaram Matias Barbosa, levando o prefeito a usar um bote para sair de sua residência. A cidade decretou situação de emergência. O uso do bote evidenciou a gravidade das inundações. Autoridades continuam avaliando a extensão dos danos.",
+      "porQueImporta": "Ilustra a severidade das enchentes e a necessidade de medidas de emergência em comunidades afetadas.",
+      "categoria": "Enchente",
+      "categoriaSlug": "enchente",
+      "sources": [
+        {
+          "name": "Poder360",
+          "url": "https://www.poder360.com.br/poder-brasil/prefeito-de-cidade-em-mg-usa-bote-para-sair-de-casa-em-enchente/"
+        }
+      ],
+      "updatedAt": "2026-12-01T01:15:22.000Z"
+    },
+    {
+      "clusterId": "0a61ba26a5534949",
+      "slug": "2c4a969bd1aafd0f",
+      "titulo": "Estado de calamidade pública declarado em Itaocara após transbordamento do Rio Paraibuna",
+      "resumo": "O Comendador Levy Gasparian decretou estado de calamidade pública em Itaocara, onde o nível do Rio Paraíba do Sul atingiu 5,35 metros. O gabinete de crise do Rio de Janeiro foi ativado para monitorar a previsão de mais chuvas. A medida visa coordenar ações de socorro e mitigação de riscos. A situação permanece em atenção das autoridades locais.",
+      "porQueImporta": "A declaração de calamidade pública mobiliza recursos e apoio governamental para enfrentar a inundação e proteger a população.",
+      "categoria": "Enchente",
+      "categoriaSlug": "enchente",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rj-ativa-gabinete-de-crise-apos-temporal-e-monitora-previsao-de-mais-chuva/"
+        }
+      ],
+      "updatedAt": "2026-12-01T00:57:34.000Z"
+    },
+    {
+      "clusterId": "3163f48942a3ab40",
+      "slug": "9ec6ead231405c67",
+      "titulo": "Moradores de interior de MG e RJ tentam recuperar pertences após enchente",
+      "resumo": "Enchentes no fim de semana causaram alagamento e lama nas ruas de Juiz de Fora, Minas Gerais, e em cidades do interior do Rio de Janeiro. Moradores passaram a segunda-feira tentando recuperar objetos destruídos. Bombeiros resgataram a mãe de uma auxiliar de cozinha que ficou presa na água. A cheia do Rio Paraibuna foi a principal causa dos danos.",
+      "porQueImporta": "A enchente afetou a vida cotidiana e a segurança dos moradores, exigindo intervenção de serviços de emergência.",
+      "categoria": "Enchente",
+      "categoriaSlug": "enchente",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/30/moradores-de-cidades-no-interior-de-mg-e-do-rj-tentam-recuperar-o-que-foi-destruido-pela-enchente-do-fim-de-semana.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-01T00:20:31.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/_LVoarJBleoX0Fac4qNOJ1ZDYBw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/2/KFE7igTb6QEGv5ShBGAA/globo-canal-4-20261130-2000-frame-76250.jpeg"
+    },
+    {
+      "clusterId": "e5e28880de183854",
+      "slug": "695b7f583c021eaa",
+      "titulo": "MP solicita desocupação de 300 pessoas e plano habitacional em Ribeirão Preto",
+      "resumo": "O Ministério Público pediu à Prefeitura de Ribeirão Preto a retirada preventiva e emergencial de cerca de 300 moradores da Comunidade Vida Nova, local de risco máximo de inundação próximo à Barragem Santa Tereza. A medida visa proteger os residentes antes dos temporais de verão. O órgão também exige a apresentação de um plano habitacional definitivo para garantir moradia permanente aos afetados.",
+      "porQueImporta": "A ação busca prevenir danos à vida e ao patrimônio em área de risco iminente.",
+      "categoria": "Geral",
+      "categoriaSlug": "geral",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/11/30/mp-exige-plano-habitacional-e-saida-urgente-de-familias-em-area-de-risco-junto-a-barragem-em-ribeirao-preto.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-01T00:15:43.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/QhDBIqTOlpb5OFOUY6p_m0vf62Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/3/eu11mBT6W3RQTd9Ec9Xw/2.png"
+    },
+    {
+      "clusterId": "a1a13abe6c6a39d7",
+      "slug": "ab0f1092812d80ce",
+      "titulo": "Cheia do Rio Miranda afeta famílias e ecoturismo em Bonito",
+      "resumo": "A enchente do Rio Miranda em Mato Grosso do Sul deslocou famílias e interrompeu atrações turísticas em Bonito. O pescador Givaldo Pereira teve quase toda a casa inundada, enquanto João Costa Machado buscou abrigo em uma escola municipal. A água atingiu níveis que exigiram evacuação e causou danos significativos à infraestrutura local.",
+      "porQueImporta": "O evento compromete a economia de ecoturismo da região e coloca em risco a segurança de moradores e visitantes.",
+      "categoria": "Enchente",
+      "categoriaSlug": "enchente",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/30/em-ms-cheia-do-rio-miranda-tira-familias-de-casa-e-afeta-um-dos-principais-destinos-de-ecoturismo-do-pais.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-01T00:08:51.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/63KNhhdbmbjuBQqbGMpOfRWpxTA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/H/Nf0yTeQjezsKqIFrAQDw/globo-canal-4-20261130-2000-frame-72950.jpeg"
+    },
+    {
+      "clusterId": "682a5944a8150d09",
+      "slug": "045a0bee1cdaf426",
+      "titulo": "Incêndios florestais se alastram por regiões do PA",
+      "resumo": "Incêndios têm se espalhado pelo Pará, atingindo o segundo pior mês de novembro na série histórica. O Ministério Público Federal aponta que a maioria dos focos tem origem criminosa. O ministro Flávio Dino pediu que o governo federal intensifique o combate às queimadas e deu 48 horas ao governo estadual para apresentar medidas adotadas. O estado possui oito das dez cidades brasileiras com maior incidência de incêndios.",
+      "porQueImporta": "O aumento dos incêndios ameaça ecossistemas e pode impactar a qualidade do ar e a segurança das comunidades locais.",
       "categoria": "Incêndio florestal",
       "categoriaSlug": "incendio-florestal",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/11/30/chuva-ameniza-fumaca-de-queimadas-e-traz-alivio-a-moradores-de-juruti-velho-no-para.ghtml"
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/30/incendios-florestais-se-alastram-por-regioes-do-pa-estado-regista-o-segundo-pior-novembro-da-serie-historica.ghtml"
         }
       ],
-      "updatedAt": "2026-11-30T11:29:59.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/81cmRnasW1vzauxLQg0LYFu_s4I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/B/ymnpXvTGCNn2KvjZP51g/whatsapp-video-2026-11-30-at-07.22.58.mp4-snapshot-00.00.895.png"
+      "updatedAt": "2026-11-30T23:54:02.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/j1sBnnBgLYt2uKZc88dMn65HYmQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/T/YcteR3QeyBJ01nLE3JmA/globo-canal-4-20261130-2000-frame-58103.jpeg"
     },
     {
-      "clusterId": "16cf7770affdc7b3",
-      "slug": "c07c2ec123589fd9",
-      "titulo": "Caminhão desgovernado invade casa e deixa moradora ferida em Passo Fundo",
-      "resumo": "Um caminhão desgovernado atingiu uma casa na Rua Alegrete, bairro Vera Cruz, em Passo Fundo, no Rio Grande do Sul, por volta das 7h10. A moradora, de 39 anos, estava deitada na cama quando o veículo colidiu, destruindo o quarto e deixando-a sob a cabine do caminhão. Ela foi socorrida em estado estável e encaminhada ao Hospital São Vicente de Paulo.",
-      "porQueImporta": "O acidente destaca riscos de veículos pesados em áreas residenciais e a necessidade de medidas de segurança para proteger moradores.",
-      "categoria": "Acidente de trânsito",
-      "categoriaSlug": "acidente-de-transito",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/11/30/caminhao-invade-casa-passo-fundo-rs.ghtml"
-        }
-      ],
-      "updatedAt": "2026-11-30T11:25:23.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/3jrFmONF2_90ILRoVN81B0n0Sls=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/3/Z3momdQvigAn6T3UFyqw/g1-2026-11-30t082436.617.jpg"
-    },
-    {
-      "clusterId": "8af888c7fb31f18b",
-      "slug": "4dd80247f559d9be",
-      "titulo": "Chuva forte provoca alagamentos e deslizamentos na Zona da Mata mineira",
-      "resumo": "A chuva intensa atingiu cidades da Zona da Mata, causando alagamentos, deslizamentos de terra e interdições de estradas. Aproximadamente 300 famílias foram desalojadas. Prefeituras e a Defesa Civil atuam nas áreas afetadas para atender ocorrências e reduzir riscos.",
-      "porQueImporta": "O evento compromete a segurança e a habitação de centenas de moradores, exigindo intervenção imediata das autoridades.",
+      "clusterId": "e312a27d2ae1bb91",
+      "slug": "fdbf6bae0e092520",
+      "titulo": "Prefeitura de Comendador Levy Gasparian decreta estado de calamidade pública",
+      "resumo": "A cidade de Comendador Levy Gasparian, no Rio de Janeiro, decretou estado de calamidade pública após o transbordamento do Rio Paraibuna, que causou alagamentos e danos à infraestrutura, incluindo a destruição de trechos da RJ-151. A medida visa acelerar ações emergenciais, mobilizar recursos e auxiliar as famílias afetadas.",
+      "porQueImporta": "A declaração facilita a resposta rápida e o acesso a recursos de emergência para as comunidades atingidas.",
       "categoria": "Enchente",
       "categoriaSlug": "enchente",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/11/30/chuva-provoca-alagamentos-e-deixa-familias-desabrigadas-em-cidades-da-zona-da-mata.ghtml"
+          "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/30/levy-gasparian-decreta-estado-de-calamidade-publica-apos-cheia-de-rio.ghtml"
         }
       ],
-      "updatedAt": "2026-11-30T11:13:33.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/CTGtUdbHHdrDPhR7fP5mu8HbZKE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/k/7Jv6cBQniBWeejBpGbUA/ewbank.jpg"
-    },
-    {
-      "clusterId": "f6d166a051c32afa",
-      "slug": "0954015b96aea799",
-      "titulo": "Poços de Caldas decreta situação de emergência após forte chuva",
-      "resumo": "A Prefeitura de Poços de Caldas (MG) decretou situação de emergência nas áreas afetadas por chuvas intensas. O temporal, registrado na noite de sábado, trouxe cerca de 120 milímetros de chuva em quase duas horas, provocando alagamentos, inundações e enxurradas. O decreto indica que 22 pessoas foram desalojadas e 25 mil ficaram afetadas. O município registrou prejuízos significativos nos comércios locais.",
-      "porQueImporta": "A emergência destaca a gravidade dos impactos das chuvas intensas na região, exigindo atenção das autoridades e apoio às vítimas.",
-      "categoria": "Enchente",
-      "categoriaSlug": "enchente",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/11/30/pocos-de-caldas-mg-situacao-de-emergencia-e-medidas-apos-fortes-chuvas.ghtml"
-        }
-      ],
-      "updatedAt": "2026-11-30T11:04:27.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/h5JNiXPO9QCwqiyl-N7GxsE6mKE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/W/V1wbaFShq0wE3PqkcRGw/whatsapp-image-2026-11-28-at-22.58.33-1-.jpeg"
-    },
-    {
-      "clusterId": "9a6f4fce333aab13",
-      "slug": "1e16bb94ad841405",
-      "titulo": "Ônibus capota em Outeiro, Belém",
-      "resumo": "Um ônibus de transporte público capotou na avenida Jader Barbalho, em Outeiro, distrito de Belém, matando duas pessoas e ferindo pelo menos 20. O veículo teria sido conduzido em alta velocidade, capotando três vezes antes de o eixo traseiro se soltar. Testemunhas relatam que os mortos estavam próximos ao eixo traseiro. As autoridades militares confirmaram o acidente.",
-      "porQueImporta": "O acidente resultou em fatalidades e múltiplos feridos, destacando riscos de segurança no transporte público.",
-      "categoria": "Acidente de trânsito",
-      "categoriaSlug": "acidente-de-transito",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/pa/para/noticia/2026/11/30/onibus-capota-e-deixa-mortos-e-feridos-em-outeiro-distrito-de-belem.ghtml"
-        }
-      ],
-      "updatedAt": "2026-11-30T11:00:56.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/0mo8uGY5rqDj8t6WIhK0Su99sG0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/R/KUr4C1TROF14vgnRW1gA/whatsapp-image-2026-11-30-at-07.42.26.jpeg"
-    },
-    {
-      "clusterId": "0b0c655174f7aca5",
-      "slug": "d2455c29d92f26c3",
-      "titulo": "Carro bate em barreira de concreto na Rodovia Raposo Tavares e deixa três mortos",
-      "resumo": "Um veículo perdeu o controle e colidiu com uma barreira de concreto na Rodovia Raposo Tavares, SP-270, em Araçoiaba da Serra, no quilômetro 111. O acidente ocorreu na madrugada de segunda-feira. O motorista bateu na barreira, depois em um talude e novamente em outra barreira, resultando em três fatalidades.",
-      "porQueImporta": "O incidente destaca a necessidade de atenção à segurança viária em trechos de alta velocidade.",
-      "categoria": "Acidente de trânsito",
-      "categoriaSlug": "acidente-de-transito",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/11/30/carro-bate-contra-barreira-de-concreto-na-raposo-tavares-em-aracoiaba.ghtml"
-        }
-      ],
-      "updatedAt": "2026-11-30T10:46:19.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/e1r4LuJPncrur8kZWGlRZJZ5QRo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/J/GTmGOuSZy4CCODW0oj4g/acidente-24-.jpg"
-    },
-    {
-      "clusterId": "884da01c7c5d4215",
-      "slug": "a6b2c40323f57040",
-      "titulo": "Menina de 2 anos morre atropelada pelo pai em Coruripe",
-      "resumo": "Uma criança de dois anos morreu em Coruripe, Alagoas, após ser atropelada acidentalmente pelo pai. O acidente ocorreu durante uma comemoração familiar, quando o pai estava saindo da festa em uma picape. A menina havia entrado com as alianças na cerimônia de casamento dos pais no dia anterior.",
-      "porQueImporta": "O caso destaca a gravidade de acidentes de trânsito envolvendo familiares em eventos sociais.",
-      "categoria": "Acidente de trânsito",
-      "categoriaSlug": "acidente-de-transito",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/al/alagoas/noticia/2026/11/30/menina-de-2-anos-morre-atropelada-pelo-pai-um-dia-apos-entrar-com-aliancas-no-casamento-dele-em-al.ghtml"
-        }
-      ],
-      "updatedAt": "2026-11-30T10:31:12.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/B1lbk5_XOMVPMS2zlgTKYwyCrRQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/d/EXbZdiQImLYNzYSpQsAQ/maria-eloisa-morreu-apos-ser-atropelada-acidentalmente-pelo-pai-em-coruripe-no-interior-de-alagoas.jpg"
-    },
-    {
-      "clusterId": "d9d917f6c9f94f77",
-      "slug": "0c88dc9812f9c6d0",
-      "titulo": "Enxurrada arrasta idoso de 70 anos em Bela Vista de Goiás",
-      "resumo": "Um idoso de 70 anos foi arrastado por uma enxurrada na Alameda Bambus, em Bela Vista de Goiás, durante chuva forte. O vídeo de câmeras de segurança mostra o momento em que ele desce a rua, sendo carregado pela água e ajudado por duas pessoas que correm em sua direção. O Corpo de Bombeiros não foi acionado e o nome do idoso não foi divulgado. O estado de saúde do homem ainda não foi confirmado.",
-      "porQueImporta": "O incidente destaca o risco de enchentes em áreas urbanas durante chuvas fortes.",
-      "categoria": "Enchente",
-      "categoriaSlug": "enchente",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/go/goias/noticia/2026/11/30/enxurrada-arrasta-uma-pessoa-durante-chuva-forte-em-goias-video.ghtml"
-        }
-      ],
-      "updatedAt": "2026-11-30T10:24:00.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/FwPCilixs6GW4eVxDjcaG7Q7_6U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/T/MMONx9TfSxalWqx8IGFQ/padrao-foto-texto-g1-2026-11-30t070904.911.jpg"
-    },
-    {
-      "clusterId": "775fea1f65df9904",
-      "slug": "999330ad6c16b35e",
-      "titulo": "Incêndio atinge galpões de empresa nas margens da BR-116 em Fortaleza",
-      "resumo": "Um incêndio atingiu galpões de uma empresa no Parque Iracema, em Fortaleza, por volta da 1h da madrugada. Moradores próximos ouviram explosões e perceberam fumaça intensa. Não há feridos. O Corpo de Bombeiros foi acionado e controlou as chamas.",
-      "porQueImporta": "O incidente pode comprometer a segurança e a infraestrutura local, além de representar risco à população próxima.",
-      "categoria": "Incêndio",
-      "categoriaSlug": "incendio",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/30/incendio-atinge-galpoes-de-empresa-as-margens-da-br-116-em-fortaleza.ghtml"
-        }
-      ],
-      "updatedAt": "2026-11-30T10:21:43.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/23Z3NLaWMkd9gdiL9won9O53EGk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/h/A3ImnzSE2Akf1dplBClg/galpao-2-1-.jpg"
+      "updatedAt": "2026-11-30T23:39:25.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/9PFHGhfIPNa-1K_CKXf5nPpOK6U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/u/YXMlZxRoewEAoK9QdGcw/whatsapp-image-2026-11-30-at-15.36.51-1-.jpeg"
     }
   ],
   "categorias": [
-    {
-      "slug": "acidente-de-transito",
-      "label": "Acidente de trânsito",
-      "stories": [
-        {
-          "clusterId": "16cf7770affdc7b3",
-          "slug": "c07c2ec123589fd9",
-          "titulo": "Caminhão desgovernado invade casa e deixa moradora ferida em Passo Fundo",
-          "resumo": "Um caminhão desgovernado atingiu uma casa na Rua Alegrete, bairro Vera Cruz, em Passo Fundo, no Rio Grande do Sul, por volta das 7h10. A moradora, de 39 anos, estava deitada na cama quando o veículo colidiu, destruindo o quarto e deixando-a sob a cabine do caminhão. Ela foi socorrida em estado estável e encaminhada ao Hospital São Vicente de Paulo.",
-          "porQueImporta": "O acidente destaca riscos de veículos pesados em áreas residenciais e a necessidade de medidas de segurança para proteger moradores.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/11/30/caminhao-invade-casa-passo-fundo-rs.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-30T11:25:23.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/3jrFmONF2_90ILRoVN81B0n0Sls=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/3/Z3momdQvigAn6T3UFyqw/g1-2026-11-30t082436.617.jpg"
-        },
-        {
-          "clusterId": "9a6f4fce333aab13",
-          "slug": "1e16bb94ad841405",
-          "titulo": "Ônibus capota em Outeiro, Belém",
-          "resumo": "Um ônibus de transporte público capotou na avenida Jader Barbalho, em Outeiro, distrito de Belém, matando duas pessoas e ferindo pelo menos 20. O veículo teria sido conduzido em alta velocidade, capotando três vezes antes de o eixo traseiro se soltar. Testemunhas relatam que os mortos estavam próximos ao eixo traseiro. As autoridades militares confirmaram o acidente.",
-          "porQueImporta": "O acidente resultou em fatalidades e múltiplos feridos, destacando riscos de segurança no transporte público.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/pa/para/noticia/2026/11/30/onibus-capota-e-deixa-mortos-e-feridos-em-outeiro-distrito-de-belem.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-30T11:00:56.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/0mo8uGY5rqDj8t6WIhK0Su99sG0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/R/KUr4C1TROF14vgnRW1gA/whatsapp-image-2026-11-30-at-07.42.26.jpeg"
-        },
-        {
-          "clusterId": "0b0c655174f7aca5",
-          "slug": "d2455c29d92f26c3",
-          "titulo": "Carro bate em barreira de concreto na Rodovia Raposo Tavares e deixa três mortos",
-          "resumo": "Um veículo perdeu o controle e colidiu com uma barreira de concreto na Rodovia Raposo Tavares, SP-270, em Araçoiaba da Serra, no quilômetro 111. O acidente ocorreu na madrugada de segunda-feira. O motorista bateu na barreira, depois em um talude e novamente em outra barreira, resultando em três fatalidades.",
-          "porQueImporta": "O incidente destaca a necessidade de atenção à segurança viária em trechos de alta velocidade.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/11/30/carro-bate-contra-barreira-de-concreto-na-raposo-tavares-em-aracoiaba.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-30T10:46:19.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/e1r4LuJPncrur8kZWGlRZJZ5QRo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/J/GTmGOuSZy4CCODW0oj4g/acidente-24-.jpg"
-        },
-        {
-          "clusterId": "884da01c7c5d4215",
-          "slug": "a6b2c40323f57040",
-          "titulo": "Menina de 2 anos morre atropelada pelo pai em Coruripe",
-          "resumo": "Uma criança de dois anos morreu em Coruripe, Alagoas, após ser atropelada acidentalmente pelo pai. O acidente ocorreu durante uma comemoração familiar, quando o pai estava saindo da festa em uma picape. A menina havia entrado com as alianças na cerimônia de casamento dos pais no dia anterior.",
-          "porQueImporta": "O caso destaca a gravidade de acidentes de trânsito envolvendo familiares em eventos sociais.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/al/alagoas/noticia/2026/11/30/menina-de-2-anos-morre-atropelada-pelo-pai-um-dia-apos-entrar-com-aliancas-no-casamento-dele-em-al.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-30T10:31:12.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/B1lbk5_XOMVPMS2zlgTKYwyCrRQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/d/EXbZdiQImLYNzYSpQsAQ/maria-eloisa-morreu-apos-ser-atropelada-acidentalmente-pelo-pai-em-coruripe-no-interior-de-alagoas.jpg"
-        },
-        {
-          "clusterId": "fc11f2c8bb7e04c0",
-          "slug": "f8c586d7d0e962d9",
-          "titulo": "Motorista morre após capotar caminhonete e atingir árvore na BR-365 em Pirapora",
-          "resumo": "Um motorista de 48 anos morreu na noite de domingo (29) após sua caminhonete capotar na BR-365, em Pirapora, e bater em uma árvore. O corpo foi encontrado parcialmente dentro do veículo, com traumatismo cranioencefálico grave. A equipe médica confirmou a morte no local. A Polícia Civil liberou o corpo para a família.",
-          "porQueImporta": "O acidente destaca os riscos de condução em rodovias e a necessidade de atenção à segurança viária.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mg/grande-minas/noticia/2026/11/30/motorista-morre-apos-capotar-caminhonete-e-atingir-arvore-na-br-365-em-pirapora.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-30T10:10:39.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/0qmKaayuvVA-Ut08TmU6vCgTm7w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/d/CTURBuR2Aw3y6Twzg6mg/caminhonete365.jpeg"
-        }
-      ]
-    },
     {
       "slug": "enchente",
       "label": "Enchente",
       "stories": [
         {
-          "clusterId": "8af888c7fb31f18b",
-          "slug": "4dd80247f559d9be",
-          "titulo": "Chuva forte provoca alagamentos e deslizamentos na Zona da Mata mineira",
-          "resumo": "A chuva intensa atingiu cidades da Zona da Mata, causando alagamentos, deslizamentos de terra e interdições de estradas. Aproximadamente 300 famílias foram desalojadas. Prefeituras e a Defesa Civil atuam nas áreas afetadas para atender ocorrências e reduzir riscos.",
-          "porQueImporta": "O evento compromete a segurança e a habitação de centenas de moradores, exigindo intervenção imediata das autoridades.",
+          "clusterId": "b630107aad9cd7e9",
+          "slug": "cc24f908b78cab8f",
+          "titulo": "Chuva acumulada chega a 165 mm em SP",
+          "resumo": "A região de Tambaú registrou 165 mm de precipitação nas últimas 72 horas, o maior volume observado. São José do Rio Pardo acumulou 95 mm e abriu gabinete de crise. A Defesa Civil renovou alerta, indicando chuva persistente até terça-feira.",
+          "porQueImporta": "A intensidade da chuva aumenta risco de inundações e deslizamentos.",
           "categoria": "Enchente",
           "categoriaSlug": "enchente",
           "sources": [
             {
-              "name": "G1",
-              "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/11/30/chuva-provoca-alagamentos-e-deixa-familias-desabrigadas-em-cidades-da-zona-da-mata.ghtml"
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/chuva-acumulada-chega-a-165-mm-em-sp-defesa-civil-renova-alerta/"
             }
           ],
-          "updatedAt": "2026-11-30T11:13:33.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/CTGtUdbHHdrDPhR7fP5mu8HbZKE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/k/7Jv6cBQniBWeejBpGbUA/ewbank.jpg"
+          "updatedAt": "2026-12-01T01:56:05.000Z"
         },
         {
-          "clusterId": "f6d166a051c32afa",
-          "slug": "0954015b96aea799",
-          "titulo": "Poços de Caldas decreta situação de emergência após forte chuva",
-          "resumo": "A Prefeitura de Poços de Caldas (MG) decretou situação de emergência nas áreas afetadas por chuvas intensas. O temporal, registrado na noite de sábado, trouxe cerca de 120 milímetros de chuva em quase duas horas, provocando alagamentos, inundações e enxurradas. O decreto indica que 22 pessoas foram desalojadas e 25 mil ficaram afetadas. O município registrou prejuízos significativos nos comércios locais.",
-          "porQueImporta": "A emergência destaca a gravidade dos impactos das chuvas intensas na região, exigindo atenção das autoridades e apoio às vítimas.",
+          "clusterId": "2ba9e4928e4e9c8e",
+          "slug": "36a9a8abf2470bad",
+          "titulo": "Prefeito de cidade em MG usa bote para sair de casa em enchente",
+          "resumo": "Chuvas intensas alagaram Matias Barbosa, levando o prefeito a usar um bote para sair de sua residência. A cidade decretou situação de emergência. O uso do bote evidenciou a gravidade das inundações. Autoridades continuam avaliando a extensão dos danos.",
+          "porQueImporta": "Ilustra a severidade das enchentes e a necessidade de medidas de emergência em comunidades afetadas.",
           "categoria": "Enchente",
           "categoriaSlug": "enchente",
           "sources": [
             {
-              "name": "G1",
-              "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/11/30/pocos-de-caldas-mg-situacao-de-emergencia-e-medidas-apos-fortes-chuvas.ghtml"
+              "name": "Poder360",
+              "url": "https://www.poder360.com.br/poder-brasil/prefeito-de-cidade-em-mg-usa-bote-para-sair-de-casa-em-enchente/"
             }
           ],
-          "updatedAt": "2026-11-30T11:04:27.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/h5JNiXPO9QCwqiyl-N7GxsE6mKE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/W/V1wbaFShq0wE3PqkcRGw/whatsapp-image-2026-11-28-at-22.58.33-1-.jpeg"
+          "updatedAt": "2026-12-01T01:15:22.000Z"
         },
         {
-          "clusterId": "d9d917f6c9f94f77",
-          "slug": "0c88dc9812f9c6d0",
-          "titulo": "Enxurrada arrasta idoso de 70 anos em Bela Vista de Goiás",
-          "resumo": "Um idoso de 70 anos foi arrastado por uma enxurrada na Alameda Bambus, em Bela Vista de Goiás, durante chuva forte. O vídeo de câmeras de segurança mostra o momento em que ele desce a rua, sendo carregado pela água e ajudado por duas pessoas que correm em sua direção. O Corpo de Bombeiros não foi acionado e o nome do idoso não foi divulgado. O estado de saúde do homem ainda não foi confirmado.",
-          "porQueImporta": "O incidente destaca o risco de enchentes em áreas urbanas durante chuvas fortes.",
+          "clusterId": "0a61ba26a5534949",
+          "slug": "2c4a969bd1aafd0f",
+          "titulo": "Estado de calamidade pública declarado em Itaocara após transbordamento do Rio Paraibuna",
+          "resumo": "O Comendador Levy Gasparian decretou estado de calamidade pública em Itaocara, onde o nível do Rio Paraíba do Sul atingiu 5,35 metros. O gabinete de crise do Rio de Janeiro foi ativado para monitorar a previsão de mais chuvas. A medida visa coordenar ações de socorro e mitigação de riscos. A situação permanece em atenção das autoridades locais.",
+          "porQueImporta": "A declaração de calamidade pública mobiliza recursos e apoio governamental para enfrentar a inundação e proteger a população.",
+          "categoria": "Enchente",
+          "categoriaSlug": "enchente",
+          "sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rj-ativa-gabinete-de-crise-apos-temporal-e-monitora-previsao-de-mais-chuva/"
+            }
+          ],
+          "updatedAt": "2026-12-01T00:57:34.000Z"
+        },
+        {
+          "clusterId": "3163f48942a3ab40",
+          "slug": "9ec6ead231405c67",
+          "titulo": "Moradores de interior de MG e RJ tentam recuperar pertences após enchente",
+          "resumo": "Enchentes no fim de semana causaram alagamento e lama nas ruas de Juiz de Fora, Minas Gerais, e em cidades do interior do Rio de Janeiro. Moradores passaram a segunda-feira tentando recuperar objetos destruídos. Bombeiros resgataram a mãe de uma auxiliar de cozinha que ficou presa na água. A cheia do Rio Paraibuna foi a principal causa dos danos.",
+          "porQueImporta": "A enchente afetou a vida cotidiana e a segurança dos moradores, exigindo intervenção de serviços de emergência.",
           "categoria": "Enchente",
           "categoriaSlug": "enchente",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/go/goias/noticia/2026/11/30/enxurrada-arrasta-uma-pessoa-durante-chuva-forte-em-goias-video.ghtml"
+              "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/30/moradores-de-cidades-no-interior-de-mg-e-do-rj-tentam-recuperar-o-que-foi-destruido-pela-enchente-do-fim-de-semana.ghtml"
             }
           ],
-          "updatedAt": "2026-11-30T10:24:00.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/FwPCilixs6GW4eVxDjcaG7Q7_6U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/T/MMONx9TfSxalWqx8IGFQ/padrao-foto-texto-g1-2026-11-30t070904.911.jpg"
+          "updatedAt": "2026-12-01T00:20:31.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/_LVoarJBleoX0Fac4qNOJ1ZDYBw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/2/KFE7igTb6QEGv5ShBGAA/globo-canal-4-20261130-2000-frame-76250.jpeg"
+        },
+        {
+          "clusterId": "a1a13abe6c6a39d7",
+          "slug": "ab0f1092812d80ce",
+          "titulo": "Cheia do Rio Miranda afeta famílias e ecoturismo em Bonito",
+          "resumo": "A enchente do Rio Miranda em Mato Grosso do Sul deslocou famílias e interrompeu atrações turísticas em Bonito. O pescador Givaldo Pereira teve quase toda a casa inundada, enquanto João Costa Machado buscou abrigo em uma escola municipal. A água atingiu níveis que exigiram evacuação e causou danos significativos à infraestrutura local.",
+          "porQueImporta": "O evento compromete a economia de ecoturismo da região e coloca em risco a segurança de moradores e visitantes.",
+          "categoria": "Enchente",
+          "categoriaSlug": "enchente",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/30/em-ms-cheia-do-rio-miranda-tira-familias-de-casa-e-afeta-um-dos-principais-destinos-de-ecoturismo-do-pais.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-01T00:08:51.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/63KNhhdbmbjuBQqbGMpOfRWpxTA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/H/Nf0yTeQjezsKqIFrAQDw/globo-canal-4-20261130-2000-frame-72950.jpeg"
+        },
+        {
+          "clusterId": "e312a27d2ae1bb91",
+          "slug": "fdbf6bae0e092520",
+          "titulo": "Prefeitura de Comendador Levy Gasparian decreta estado de calamidade pública",
+          "resumo": "A cidade de Comendador Levy Gasparian, no Rio de Janeiro, decretou estado de calamidade pública após o transbordamento do Rio Paraibuna, que causou alagamentos e danos à infraestrutura, incluindo a destruição de trechos da RJ-151. A medida visa acelerar ações emergenciais, mobilizar recursos e auxiliar as famílias afetadas.",
+          "porQueImporta": "A declaração facilita a resposta rápida e o acesso a recursos de emergência para as comunidades atingidas.",
+          "categoria": "Enchente",
+          "categoriaSlug": "enchente",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/30/levy-gasparian-decreta-estado-de-calamidade-publica-apos-cheia-de-rio.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-30T23:39:25.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/9PFHGhfIPNa-1K_CKXf5nPpOK6U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/u/YXMlZxRoewEAoK9QdGcw/whatsapp-image-2026-11-30-at-15.36.51-1-.jpeg"
+        }
+      ]
+    },
+    {
+      "slug": "acidente-de-transito",
+      "label": "Acidente de trânsito",
+      "stories": [
+        {
+          "clusterId": "8dc65e57ef7ded76",
+          "slug": "f9fa2d4868c78fba",
+          "titulo": "Acidentes envolvendo motocicleta e bicicleta elétrica resultam em mortes em Boa Vista",
+          "resumo": "Na segunda-feira (30), um motociclista de 18 anos morreu após sua moto bater em um carro no bairro Santa Tereza. No mesmo dia, uma mulher de 26 anos, agente de segurança privada, faleceu depois de um acidente entre uma bicicleta elétrica e uma motocicleta no bairro Jóquei Clube. Em ambos os casos, as vítimas foram atendidas e encaminhadas ao Hospital Geral de Roraima, onde a morte foi confirmada.",
+          "porQueImporta": "Os incidentes destacam a necessidade de atenção e segurança nas vias públicas de Boa Vista.",
+          "categoria": "Acidente de trânsito",
+          "categoriaSlug": "acidente-de-transito",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/rr/roraima/noticia/2026/11/30/jovem-em-bicicleta-eletrica-morre-apos-acidente-com-moto-em-boa-vista.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-01T01:22:14.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/CP3RWukvcJpsd5_kmiBSsz5w-h4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/A/dx8X61RruAhiunrD2Yig/gleicy-ferreira-coutinho.jpg"
+        },
+        {
+          "clusterId": "a43bbef5688952a0",
+          "slug": "aab0da3374c6df17",
+          "titulo": "Motociclista morre após queda na rodovia Santos Dumont em Indaiatuba",
+          "resumo": "Um motociclista morreu depois de cair de sua moto na Rodovia SP-075, em Indaiatuba, às 17h51, no km 53, sentido Campinas. O acidente bloqueou as duas faixas e provocou lentidão de dois quilômetros. O trânsito foi desviado para a pista marginal. A morte foi constatada no local.",
+          "porQueImporta": "O incidente destaca os riscos de acidentes de trânsito em rodovias movimentadas.",
+          "categoria": "Acidente de trânsito",
+          "categoriaSlug": "acidente-de-transito",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/30/motociclista-morre-apos-queda-na-rodovia-santos-dumont-em-indaiatuba.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-30T23:37:22.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/OiGPRwnQbDQ0TMNRxVbwcWhf78E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/5/vdKwmLRmSCS7Znh8U1QQ/design-sem-nome-78-.jpg"
+        },
+        {
+          "clusterId": "7246d0b9e1da8cc0",
+          "slug": "41f99215fd4010fe",
+          "titulo": "Passageiro morre e motorista de caminhão fica ferido em acidente na Rodovia Washington Luís",
+          "resumo": "Uma mulher de 64 anos morreu e um homem de 76 anos ficou ferido quando um caminhão carregado com sucata tombou na Rodovia Washington Luís, em Catanduva, SP. A vítima era passageira do caminhão e esposa do motorista. O motorista foi socorrido com ferimentos leves e encaminhado ao Hospital Padre Albino.",
+          "porQueImporta": "O acidente resultou em perda de vida e destaca riscos de transporte de sucata em rodovias.",
+          "categoria": "Acidente de trânsito",
+          "categoriaSlug": "acidente-de-transito",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/11/30/acidente-carro-e-caminhao-na-rodovia-washington-luis.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-30T23:16:45.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/STG9POSTNTrGEtV1M-dsXfeLdgo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/K/onCHo9Q3A1bclf61bbpg/g1-31-.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "geral",
+      "label": "Geral",
+      "stories": [
+        {
+          "clusterId": "e5e28880de183854",
+          "slug": "695b7f583c021eaa",
+          "titulo": "MP solicita desocupação de 300 pessoas e plano habitacional em Ribeirão Preto",
+          "resumo": "O Ministério Público pediu à Prefeitura de Ribeirão Preto a retirada preventiva e emergencial de cerca de 300 moradores da Comunidade Vida Nova, local de risco máximo de inundação próximo à Barragem Santa Tereza. A medida visa proteger os residentes antes dos temporais de verão. O órgão também exige a apresentação de um plano habitacional definitivo para garantir moradia permanente aos afetados.",
+          "porQueImporta": "A ação busca prevenir danos à vida e ao patrimônio em área de risco iminente.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/11/30/mp-exige-plano-habitacional-e-saida-urgente-de-familias-em-area-de-risco-junto-a-barragem-em-ribeirao-preto.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-01T00:15:43.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/QhDBIqTOlpb5OFOUY6p_m0vf62Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/3/eu11mBT6W3RQTd9Ec9Xw/2.png"
+        },
+        {
+          "clusterId": "b5cd939eac214f19",
+          "slug": "7a09e04801dc9e34",
+          "titulo": "Servidora pública morre após sofrer acidente durante mudança de unidade do Procon, em Goiás",
+          "resumo": "Servidora pública morre após sofrer acidente durante mudança de unidade do Procon, em Goiás A advogada e servidora pública Emilly da Mota Barroso morreu nesta segunda-feira (29) após sofrer um acidente durante a mudança de uma unidade do Procon, em Rio Verde, no sudoeste de Goiás. Ela era filha de Joice Elizabeth da Mota Barroso, juíza do Tribunal de Ética e Disciplina (TED) da OAB-GO. A Polícia Civil investiga as causas do acidente. Em nota divulgada nas redes sociais, a Prefeitura de Rio Verde e o Procon lamentaram a morte de Emilly. Segundo a apuração da TV Anhanguera, Emilly levou um…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/go/goias/noticia/2026/11/30/servidora-publica-morre-apos-sofrer-acidente-durante-mudanca-de-unidade-do-procon-em-goias.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-30T23:01:42.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/3Xyoj93WSY_9ZIYd1RioUCfQHsw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/a/aBaHCzQy6mzG2yUCZZDw/g1-2026-11-30t195913.667.jpg"
+        },
+        {
+          "clusterId": "c407f235bfff5691",
+          "slug": "6a0ae16840c1624b",
+          "titulo": "Terremoto de magnitude 6,8 atinge o sul do México e é sentido na capital; VÍDEO mostra danos a igreja",
+          "resumo": "Vídeo mostra telhas de igreja despencando durante terremoto no México Um terremoto de magnitude 6,8 atingiu o México nesta segunda-feira (30). O tremor teve epicentro no estado de Chiapas, no sul, mas também foi sentido na Cidade do México, capital do país. Não há registro de mortos ou feridos. O tremor levou moradores da Cidade do México a deixar prédios e fez a estatal petrolífera Pemex suspender preventivamente operações em algumas unidades de uma importante refinaria. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp 🎥 Em San Cristóbal de las Casas, cidade turística vizinha,…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/mundo/noticia/2026/11/30/terremoto-atinge-o-sul-do-mexico.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-30T13:50:19.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/FaAa5sb1YlvUTLB2zb8K7-dMDEU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/J/iqB7MXTXCZ1EZQKSXAAw/2026-11-30t155248z-550182394-rc2yn6ac77av-rtrmadp-3-mexico-quake.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "incendio-florestal",
+      "label": "Incêndio florestal",
+      "stories": [
+        {
+          "clusterId": "f64f8d0726847acd",
+          "slug": "5b126588dac532ea",
+          "titulo": "Governo Lula enfrenta críticas enquanto incêndios florestais continuam no Pará",
+          "resumo": "Incêndios florestais persistem no estado do Pará, com o governo Lula sendo questionado por sua postura diante da crise. O Supremo Tribunal Federal (STF) solicitou reforço nas ações de combate às queimadas na região. A situação tem gerado debate sobre a eficácia das medidas adotadas pelo governo federal. A demanda por respostas mais contundentes permanece alta entre autoridades e população.",
+          "porQueImporta": "A resposta do governo à crise de incêndios afeta a segurança ambiental e a vida das comunidades locais.",
+          "categoria": "Incêndio florestal",
+          "categoriaSlug": "incendio-florestal",
+          "sources": [
+            {
+              "name": "Veja",
+              "url": "https://veja.abril.com.br/brasil/a-atitude-do-governo-lula-em-meio-aos-incendios-florestais-no-para/"
+            }
+          ],
+          "updatedAt": "2026-12-01T01:40:01.000Z",
+          "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/11/incendio-para.jpg"
+        },
+        {
+          "clusterId": "682a5944a8150d09",
+          "slug": "045a0bee1cdaf426",
+          "titulo": "Incêndios florestais se alastram por regiões do PA",
+          "resumo": "Incêndios têm se espalhado pelo Pará, atingindo o segundo pior mês de novembro na série histórica. O Ministério Público Federal aponta que a maioria dos focos tem origem criminosa. O ministro Flávio Dino pediu que o governo federal intensifique o combate às queimadas e deu 48 horas ao governo estadual para apresentar medidas adotadas. O estado possui oito das dez cidades brasileiras com maior incidência de incêndios.",
+          "porQueImporta": "O aumento dos incêndios ameaça ecossistemas e pode impactar a qualidade do ar e a segurança das comunidades locais.",
+          "categoria": "Incêndio florestal",
+          "categoriaSlug": "incendio-florestal",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/30/incendios-florestais-se-alastram-por-regioes-do-pa-estado-regista-o-segundo-pior-novembro-da-serie-historica.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-30T23:54:02.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/j1sBnnBgLYt2uKZc88dMn65HYmQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/T/YcteR3QeyBJ01nLE3JmA/globo-canal-4-20261130-2000-frame-58103.jpeg"
+        }
+      ]
+    },
+    {
+      "slug": "tempestade",
+      "label": "Tempestade",
+      "stories": [
+        {
+          "clusterId": "7ce4eb99ef83933c",
+          "slug": "8ea91c1e471f1771",
+          "titulo": "Moradores de Los Angeles se preparam para evacuação antes de tempestade intensa",
+          "resumo": "Moradores de algumas regiões de Los Angeles foram orientados a ficar preparados para deixar suas casas diante da aproximação de uma forte tempestade. A previsão indica chuvas intensas a partir da noite de segunda-feira, com continuidade na terça-feira. A tempestade pode causar alagamentos, ventos fortes, deslizamentos de terra e risco à vida.",
+          "porQueImporta": "A tempestade representa risco de vida e danos à infraestrutura local.",
+          "categoria": "Tempestade",
+          "categoriaSlug": "tempestade",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/mundo/noticia/2026/11/30/moradores-de-los-angeles-se-preparam-para-evacuacao-antes-de-tempestade-intensa.ghtml"
+            }
+          ],
+          "updatedAt": "2026-11-30T20:50:50.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/TWoN1mYnqvewDDlgiaHLFPTg3ik=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/o/6QQBjdSBWWpqs8nklAMw/ap26334731981563.jpg"
         }
       ]
     },
@@ -331,7 +458,7 @@
       "label": "Desastre",
       "stories": [
         {
-          "clusterId": "5b3321319bf524f7",
+          "clusterId": "e70904774d6b81df",
           "slug": "43830be56536c367",
           "titulo": "Terremoto de magnitude 7,4/7,5 atinge região próxima ao Alasca",
           "resumo": "Um terremoto de magnitude 7,4/7,5 ocorreu no mar de Bering, próximo às Ilhas Aleutas, no Alasca, na madrugada de 30 de novembro de 2026. O tremor teve profundidade de 31 km e gerou dezenas de réplicas. Foi emitido um alerta de tsunami, mas as autoridades dos EUA suspenderam o alerta, indicando que não há ameaça para as costas do Pacífico dos EUA e do Canadá.",
@@ -342,180 +469,10 @@
             {
               "name": "G1",
               "url": "https://g1.globo.com/mundo/noticia/2026/11/30/terremoto-alasca.ghtml"
-            },
-            {
-              "name": "CNN Brasil",
-              "url": "https://www.cnnbrasil.com.br/internacional/terremoto-de-magnitude-75-atinge-alasca-e-provoca-alerta-de-tsunami/"
             }
           ],
-          "updatedAt": "2026-11-30T03:44:30.000Z",
+          "updatedAt": "2026-11-30T03:33:10.000Z",
           "imageUrl": "https://s2-g1.glbimg.com/gSKa_Kg3bBIeBSTUIyHQCXjbBgM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/a/XFSam6SzecBHJ3f1jxVw/captura-de-tela-2026-11-30-054906.png"
-        },
-        {
-          "clusterId": "df7e53a82e650998",
-          "slug": "ca84f9b098a0c045",
-          "titulo": "Terremoto de magnitude 5 atinge costa de Los Angeles",
-          "resumo": "Um terremoto de magnitude 5 ocorreu na manhã de sábado, 28, na região de Manhattan Beach, litoral da Califórnia. O tremor foi registrado a 12 km de profundidade, considerado superficial. Não há relatos de feridos ou danos estruturais, segundo autoridades locais e bombeiros. O Serviço Geológico dos Estados Unidos (USGS) confirmou o evento às 9h30, horário local.",
-          "porQueImporta": "O evento demonstra a atividade sísmica contínua na região costeira da Califórnia, que pode afetar populações densamente povoadas.",
-          "categoria": "Desastre",
-          "categoriaSlug": "desastre",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mundo/noticia/2026/11/28/terremoto-de-magnitude-5-atinge-california.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-28T18:09:03.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/_uZZLwuNAVEekzwnmjZbNQ02wBE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/G/VUgldfTiWTwkwzABpToQ/2026-11-28t222305z-450719489-rc29xoagfoi9-rtrmadp-3-california-earthquake.jpg"
-        }
-      ]
-    },
-    {
-      "slug": "incendio-florestal",
-      "label": "Incêndio florestal",
-      "stories": [
-        {
-          "clusterId": "011556e6e063d822",
-          "slug": "d92c18a8248f5865",
-          "titulo": "Chuva alivia fumaça de queimadas em Juruti Velho",
-          "resumo": "Uma chuva contínua começou por volta das 5h de segunda-feira e atingiu a orla da Vila de Juruti Velho, no oeste do Pará. A precipitação ajudou a reduzir a fumaça intensa causada pelas queimadas na região, melhorando a qualidade do ar. Moradores comemoraram a chegada da chuva após um período de estiagem, calor e incêndios florestais.",
-          "porQueImporta": "A redução da fumaça melhora a saúde pública e a qualidade de vida dos moradores.",
-          "categoria": "Incêndio florestal",
-          "categoriaSlug": "incendio-florestal",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/11/30/chuva-ameniza-fumaca-de-queimadas-e-traz-alivio-a-moradores-de-juruti-velho-no-para.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-30T11:29:59.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/81cmRnasW1vzauxLQg0LYFu_s4I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/B/ymnpXvTGCNn2KvjZP51g/whatsapp-video-2026-11-30-at-07.22.58.mp4-snapshot-00.00.895.png"
-        },
-        {
-          "clusterId": "eec06944bbfb4361",
-          "slug": "8bdcbc32719f10f7",
-          "titulo": "Incêndio de grandes proporções atinge terreno ao lado do TJ-PI em Teresina",
-          "resumo": "Um incêndio de grandes proporções atingiu a vegetação de um terreno localizado ao lado do Tribunal de Justiça do Piauí, na Avenida Padre Humberto Pietrogrande, em Teresina, na noite de domingo (29). As chamas se espalharam rapidamente devido à vegetação alta, segundo o Corpo de Bombeiros. O fogo foi controlado por volta das 21h, e ninguém ficou ferido.",
-          "porQueImporta": "O incidente ocorreu próximo a um importante edifício público, mas não resultou em feridos, demonstrando eficácia da resposta dos bombeiros.",
-          "categoria": "Incêndio florestal",
-          "categoriaSlug": "incendio-florestal",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/incendio-atinge-terreno.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-30T09:49:32.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/Sn-pyC4wE944OXBbqglqMZSec_c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/4/BqNPcvT5eL4TTy25m8bA/edicao-imagens-g1-89-.jpg"
-        }
-      ]
-    },
-    {
-      "slug": "acidente-aereo",
-      "label": "Acidente aéreo",
-      "stories": [
-        {
-          "clusterId": "c63fa0ce6d25ec63",
-          "slug": "cd255c574a4f67c0",
-          "titulo": "Copiloto de helicóptero que transportou papa Leão XIV morre em acidente aéreo no Peru",
-          "resumo": "Um helicóptero da Força Aérea peruana caiu, matando o capitão Bruno Rivas Zegarra, copiloto da aeronave que transportou o papa Leão XIV em 14 de novembro, e mais sete militares. O acidente ocorreu durante o voo entre Chiclayo e Santa Cruz de Succhabamba. O Ministério da Defesa confirmou a morte de todos os ocupantes.",
-          "porQueImporta": "O falecimento de um militar envolvido no transporte do papa destaca a gravidade de acidentes aéreos em operações oficiais.",
-          "categoria": "Acidente aéreo",
-          "categoriaSlug": "acidente-aereo",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mundo/noticia/2026/11/28/copiloto-de-helicoptero-que-transportou-papa-leao-xiv-morre-em-acidente-aereo-no-peru.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-28T20:24:05.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/_VBqvNCiwuXw16QFSR2jIF7_xOo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/i/93StWfQnA0ydtdhdHdfA/927963981-29382145564782370-7780580953192752564-n.jpg"
-        },
-        {
-          "clusterId": "681ba36aa70387a8",
-          "slug": "1202cf7e3e00fadc",
-          "titulo": "Tragédia da Chapecoense 10 anos depois",
-          "resumo": "O acidente de avião que matou a maioria dos jogadores e membros da comissão da Chapecoense ocorreu há dez anos. O clube de Santa Catarina tem se reerguido desde então. A história do time mostra resiliência e superação. O episódio permanece marcado na memória do futebol brasileiro.",
-          "porQueImporta": "O caso é referência de tragédia esportiva e demonstra como uma comunidade pode se reconstruir após perda massiva.",
-          "categoria": "Acidente aéreo",
-          "categoriaSlug": "acidente-aereo",
-          "sources": [
-            {
-              "name": "BBC Brasil",
-              "url": "https://www.bbc.com/portuguese/articles/ckge32nj5zvxo?at_medium=RSS&at_campaign=rss"
-            }
-          ],
-          "updatedAt": "2026-11-28T14:44:46.000Z",
-          "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5321/live/168241f0-e98a-11f1-9d1c-4dcc8fcde666.jpg"
-        }
-      ]
-    },
-    {
-      "slug": "incendio",
-      "label": "Incêndio",
-      "stories": [
-        {
-          "clusterId": "775fea1f65df9904",
-          "slug": "999330ad6c16b35e",
-          "titulo": "Incêndio atinge galpões de empresa nas margens da BR-116 em Fortaleza",
-          "resumo": "Um incêndio atingiu galpões de uma empresa no Parque Iracema, em Fortaleza, por volta da 1h da madrugada. Moradores próximos ouviram explosões e perceberam fumaça intensa. Não há feridos. O Corpo de Bombeiros foi acionado e controlou as chamas.",
-          "porQueImporta": "O incidente pode comprometer a segurança e a infraestrutura local, além de representar risco à população próxima.",
-          "categoria": "Incêndio",
-          "categoriaSlug": "incendio",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/30/incendio-atinge-galpoes-de-empresa-as-margens-da-br-116-em-fortaleza.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-30T10:21:43.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/23Z3NLaWMkd9gdiL9won9O53EGk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/h/A3ImnzSE2Akf1dplBClg/galpao-2-1-.jpg"
-        }
-      ]
-    },
-    {
-      "slug": "deslizamento",
-      "label": "Deslizamento",
-      "stories": [
-        {
-          "clusterId": "bd610002bf6222b0",
-          "slug": "9efa786113f30df0",
-          "titulo": "Chuva intensa causa deslizamentos em Miguel Pereira",
-          "resumo": "Uma chuva de 86,6 mm entre sábado e domingo provocou deslizamentos de terra na RJ-125, RJ-121 e em pontos do município de Miguel Pereira. A Defesa Civil e a administração municipal atenderam as demandas e a população. Deslizamentos também foram registrados na Serra e na RJ-125 em Arcádia.",
-          "porQueImporta": "O evento pode comprometer a infraestrutura viária e a segurança dos moradores.",
-          "categoria": "Deslizamento",
-          "categoriaSlug": "deslizamento",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/30/chuva-intensa-de-866-mm-registra-deslizamentos-de-terra-na-rj-125-e-rj-121-em-miguel-pereira.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-30T10:20:18.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/eyEB_LIY7cLpORIkYoM5RuVbm0Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/O/qwvnk1QmWNqLwjTIlWnA/image-43-1-.png"
-        }
-      ]
-    },
-    {
-      "slug": "geral",
-      "label": "Geral",
-      "stories": [
-        {
-          "clusterId": "2744f4d763a0e2b5",
-          "slug": "bb5f28154cb5f7ed",
-          "titulo": "FOTOS: Balões são atração no famoso desfile da Macy's, que celebra o Dia de Ação de Graças nos EUA",
-          "resumo": "Desfile da Macy's acontece hoje em Nova York Os enormes balões infláveis de personagens de desenhos animados são uma das principais atrações do tradicional desfile da Macy's, realizado anualmente em Nova York para celebrar o Dia de Ação de Graças nos Estados Unidos (veja imagens mais abaixo). A edição deste ano, que marca o centenário do evento, foi adiada de quinta-feira (26) – o dia em que se celebra Ação de Graças – para este sábado (28) por causa de uma previsão de forte tempestade com ventos intensos. Brendan McDermid / REUTERS Em uma entrevista coletiva na véspera do feriado, o prefeito…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mundo/noticia/2026/11/28/fotos-baloes-sao-atracao-no-famoso-desfile-da-macys-que-celebra-o-dia-de-acao-de-gracas-nos-eua.ghtml"
-            }
-          ],
-          "updatedAt": "2026-11-28T14:06:02.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/XTc8iNCvFIRlPiD460VqJtbsdRM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/M/gOrfABRK2FFbQxLZgzcA/2026-11-28t134517z-1212685329-rc20xoa6rnj8-rtrmadp-3-usa-thanksgiving-parade.jpg"
         }
       ]
     }
