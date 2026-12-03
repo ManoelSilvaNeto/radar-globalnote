@@ -1,14 +1,15 @@
 {
-  "ranAt": "2026-12-02T17:44:29.584Z",
-  "editionDate": "2026-12-02",
-  "hourUtc": 17,
-  "outcome": "generated",
-  "reason": "\"Incidentes de energia e acidentes de trânsito dominam o panorama do dia\" (4 parágrafos)",
+  "ranAt": "2026-12-03T19:51:08.444Z",
+  "editionDate": "2026-12-03",
+  "hourUtc": 19,
+  "outcome": "not-generated",
+  "reason": "IA fora ou validação reprovou",
   "providers": [
     "groq",
     "cerebras"
   ],
   "attempts": [
-    "groq: ok"
+    "groq: reprovado — entidades fora do material: alem",
+    "cerebras: erro — Error: cerebras 402: {\"message\":\"Payment required to access this resource. Visit your billing tab.\",\"type\":\"payment_requ"
   ]
 }
