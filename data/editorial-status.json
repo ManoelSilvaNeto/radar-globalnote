@@ -1,14 +1,9 @@
 {
-  "ranAt": "2026-12-05T19:27:39.844Z",
-  "editionDate": "2026-12-05",
-  "hourUtc": 19,
-  "outcome": "generated",
-  "reason": "\"Acidentes de trânsito e eventos naturais dominam a edição\" (3 parágrafos)",
-  "providers": [
-    "groq",
-    "cerebras"
-  ],
-  "attempts": [
-    "groq: ok"
-  ]
+  "ranAt": "2026-12-06T09:17:01.544Z",
+  "editionDate": "2026-12-06",
+  "hourUtc": 9,
+  "outcome": "skipped",
+  "reason": "fora da janela (9h < 11h UTC)",
+  "providers": [],
+  "attempts": []
 }
