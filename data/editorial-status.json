@@ -1,14 +1,9 @@
 {
-  "ranAt": "2026-12-06T18:06:13.937Z",
-  "editionDate": "2026-12-06",
-  "hourUtc": 18,
-  "outcome": "generated",
-  "reason": "\"Acidentes de trânsito e fenômenos meteorológicos dominam o cenário nacional\" (3 parágrafos)",
-  "providers": [
-    "groq",
-    "cerebras"
-  ],
-  "attempts": [
-    "groq: ok"
-  ]
+  "ranAt": "2026-12-07T10:20:08.571Z",
+  "editionDate": "2026-12-07",
+  "hourUtc": 10,
+  "outcome": "skipped",
+  "reason": "fora da janela (10h < 11h UTC)",
+  "providers": [],
+  "attempts": []
 }

@@ -1,529 +1,376 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-07T00:31:11.014Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T10:20:08.571Z",
   "home": [
     {
-      "clusterId": "15d5b5f9bf786491",
-      "slug": "76d1323aa0047c64",
-      "titulo": "Prefeitura entrega obra de contenção de encostas na Rocinha",
-      "resumo": "A prefeitura do Rio de Janeiro concluiu uma obra de contenção de encostas na Rocinha, na zona sul da cidade. A intervenção, que custou quase quatro milhões de reais, tem como objetivo reduzir o risco de deslizamentos e proteger as casas da região. A obra foi entregue após a moradora Jacione Marinho ter perdido quase tudo em sua residência devido a uma enxurrada em fevereiro. A gestão municipal estima que a reforma beneficiará cerca de mil moradores.",
-      "porQueImporta": "A obra visa prevenir futuros deslizamentos e proteger a comunidade vulnerável da Rocinha.",
-      "categoria": "Deslizamento",
-      "categoriaSlug": "deslizamento",
+      "clusterId": "23cc207fd5c31a2b",
+      "slug": "a424646749a7bb21",
+      "titulo": "Defesa Civil emite alerta severo para ventos fortes na Grande SP",
+      "resumo": "A Defesa Civil enviou um alerta severo para ventos fortes na Região Metropolitana de São Paulo e municípios vizinhos, por volta das 6h da manhã. O aviso destaca risco alto de queda de árvores e orienta a população a permanecer em locais seguros. Mais de 777 mil moradores ficaram sem luz devido ao fenômeno. O alerta foi disparado via celular e também enviado por mensagem sonora.",
+      "porQueImporta": "O alerta informa a população sobre riscos imediatos de queda de árvores, protegendo vidas e propriedades.",
+      "categoria": "Tempestade",
+      "categoriaSlug": "tempestade",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/06/moradora-da-rocinha-ve-obra-de-contencao-ser-concluida-apos-perder-quase-tudo-em-temporal.ghtml"
-        },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/apos-risco-de-deslizamento-prefeitura-entrega-obra-em-encosta-na-rocinha/"
-        }
-      ],
-      "updatedAt": "2026-12-06T23:38:35.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/knejTfLCJrFu3w7XxNmBfiUr-2g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/3/OY9RSQRBSp3cwHt0gKPA/4799c1b5-078a-49d6-955d-3f2088af0633.jpeg"
-    },
-    {
-      "clusterId": "d18495c930944405",
-      "slug": "b9b680cc89cb5b4d",
-      "titulo": "Corretor de imóveis de luxo morre em acidente de moto na Grande Fortaleza",
-      "resumo": "Rennê Rolim, de 31 anos, morreu em acidente de motocicleta na CE-040, em Cascavel, na Região Metropolitana de Fortaleza. Dois amigos dele ficaram feridos e foram socorridos. O corretor trabalhava em um condomínio de luxo no Eusébio, onde morava. O acidente ocorreu em domingo.",
-      "porQueImporta": "O incidente destaca os riscos de condução de motocicletas de altas cilindradas em vias públicas.",
-      "categoria": "Acidente de trânsito",
-      "categoriaSlug": "acidente-de-transito",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/06/corretor-de-imoveis-de-luxo-morre-em-acidente-de-moto-na-grande-fortaleza-outros-dois-ficam-feridos.ghtml"
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/07/quem-envia-os-alertas-da-defesa-civil-para-os-celulares-e-como-eles-sao-definidos-grande-sp-ja-teve-189-disparos-desde-dezembro-de-2024.ghtml"
         },
         {
           "name": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/corretor-de-imoveis-de-luxo-morre-em-acidente-entre-motos-no-ceara"
-        }
-      ],
-      "updatedAt": "2026-12-06T22:37:32.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/D7ff6TLo4SH4CUa0hTsGAGHLvEA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/V/LOadOoTAqAXnATBpIW7Q/renne-rolim2.jpg"
-    },
-    {
-      "clusterId": "568006640a2a4283",
-      "slug": "4f6476616f8b2cdd",
-      "titulo": "Calçada desaba em Sumaré, SP, e engole mãe e filha de 2 anos",
-      "resumo": "Uma calçada em frente a uma padaria em Sumaré, SP, cede e engole uma mãe e sua filha de 2 anos, que estavam no colo, junto com um terceiro que estava próximo. O acidente foi registrado por câmera de segurança. A família desapareceu no buraco formado pelo desabamento.",
-      "porQueImporta": "O incidente destaca a necessidade de manutenção adequada de calçadas para evitar fatalidades.",
-      "categoria": "Acidente",
-      "categoriaSlug": "acidente",
-      "sources": [
+          "url": "https://www.metropoles.com/sao-paulo/ventos-em-sp-chegam-a-75-km-h-e-defesa-civil-emite-alerta-severo"
+        },
         {
-          "name": "G1",
-          "url": "https://g1.globo.com/fantastico/noticia/2026/12/06/instinto-de-mae-mulher-protege-filha-de-2-anos-durante-queda-em-buraco-em-sp.ghtml"
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/defesa-civil-de-sp-emite-alerta-para-rajadas-de-vento-na-grande-sp/"
         }
       ],
-      "updatedAt": "2026-12-07T00:20:21.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/pGsLeZHMlgoS5klEts0uBXUNXtI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/G/Aaww8fRqCYcDxLEBWd6Q/videoframe-4110492.png"
+      "updatedAt": "2026-12-07T09:48:42.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/-bFrQ6RXSUSzSU-Oh9pd3PRkXik=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/3/yP84ARRVuXDaRr44uNJg/whatsapp-image-2026-11-23-at-16.16.40.jpeg"
     },
     {
-      "clusterId": "7a54896b3915e4eb",
-      "slug": "da36f695af0ecce9",
-      "titulo": "Corrida de obstáculos em Atibaia deixa 32 participantes com suspeita de leptospirose",
-      "resumo": "Uma prova de 10 quilômetros em Atibaia, SP, contou com cerca de 6 mil pessoas e exigiu atravessar lama e água. Pelo menos 32 participantes apresentaram suspeita de leptospirose, e um deles precisou ficar cinco dias na UTI. O evento, organizado pela Brutus Race, gerou preocupação sobre contaminação e condições sanitárias.",
-      "porQueImporta": "O caso destaca riscos de saúde em eventos esportivos ao ar livre.",
-      "categoria": "Geral",
-      "categoriaSlug": "geral",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/fantastico/noticia/2026/12/06/cinco-dias-na-uti-nao-e-facil-participantes-relatam-drama-apos-corrida-na-lama-em-sp.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-07T00:15:11.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/W203UpIsGtcE5sO_mr266nwHtRU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/u/g346zDSTywAioEK7pDfQ/videoframe-3712700.png"
-    },
-    {
-      "clusterId": "8212231bc6bf2395",
-      "slug": "22d6fa76516df29c",
-      "titulo": "Carreta com peixes tomba na RJ-186, deixando dois mortos",
-      "resumo": "Uma carreta carregada de peixes tombou em uma curva da RJ-186, no distrito de São Pedro, em Santo Antônio de Pádua, resultando na morte de dois trabalhadores. As vítimas, Sean Felipe da Silva, 34, e Antônio Sérgio Neves, 55, eram colegas de trabalho. A carreta partiu de Pirapetinga, MG, em direção a Santo Antônio de Pádua. Equipes do Corpo de Bombeiros do Rio de Janeiro e de Minas Gerais atenderam ao local.",
-      "porQueImporta": "O acidente destaca os riscos de transporte de cargas pesadas em estradas de difícil acesso.",
+      "clusterId": "15f4e0b8425ef62f",
+      "slug": "2d57e4369903224c",
+      "titulo": "Carro capota e atinge casa em João Pessoa",
+      "resumo": "Um veículo capotou na manhã de segunda-feira e atingiu uma residência na comunidade Saturnino de Brito, em João Pessoa. O impacto destruiu o muro da casa. O motorista ficou ferido e o Corpo de Bombeiros foi acionado. A dinâmica do acidente ainda não foi esclarecida.",
+      "porQueImporta": "O acidente causou danos materiais e ferimento a um condutor, representando risco à segurança pública na região.",
       "categoria": "Acidente de trânsito",
       "categoriaSlug": "acidente-de-transito",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/06/acidente-com-carreta-carregada-de-peixes-deixa-dois-mortos-na-rj-186-em-santo-antonio-de-padua.ghtml"
+          "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/07/motorista-fica-ferido-apos-carro-capotar-e-atingir-casa-em-joao-pessoa.ghtml"
         }
       ],
-      "updatedAt": "2026-12-07T00:07:11.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/RA3_2CK4hYLn2A7avU3yN_I_X8Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/Q/XvKgwVTGKxPjPnm6IJlg/dois-ocupantes-de-carreta-morrem-apos-veiculo-tombar-na-rj-138-em-santo-antonio-de-padua.png"
+      "updatedAt": "2026-12-07T10:09:27.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/_8Gm99Meqk50VLNu24zAxl0C02A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/5/Ap2mlJTaSMw63dFHg68w/whatsapp-image-2026-12-07-at-06.52.52.jpeg"
     },
     {
-      "clusterId": "022a0386f6318383",
-      "slug": "cd67c051480e09d9",
-      "titulo": "Carro fica preso no fundo de carreta após batida na BA",
-      "resumo": "Um carro ficou preso no fundo de uma carreta na BR‑116, entre Serrinha e Santa Bárbara, em Feira de Santana. O acidente ocorreu quando outra carreta atingiu o fundo do veículo, empurrando-o para frente. Apenas o motorista, identificado como João, ficou ferido e sobreviveu. O local gerou congestionamento em ambos os sentidos da via.",
-      "porQueImporta": "O incidente demonstra risco de acidentes graves em trechos de rodovias com tráfego intenso.",
+      "clusterId": "42fbd581ccb48a7c",
+      "slug": "2bea30d143833d8c",
+      "titulo": "Brasileiro morre em acidente de carro na Irlanda",
+      "resumo": "Humberto Ferreira Diniz, brasileiro, morreu após colisão de carro na Irlanda, onde estava com a esposa Liliane Rodrigues Gouveia Diniz. O casal fazia o trajeto diário para o trabalho. Humberto foi socorrido, mas não resistiu às tentativas de reanimação no local.",
+      "porQueImporta": "O caso destaca a vulnerabilidade de viajantes estrangeiros em acidentes de trânsito.",
       "categoria": "Acidente de trânsito",
       "categoriaSlug": "acidente-de-transito",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/06/acidente-com-ferido-na-bahia.ghtml"
+          "url": "https://g1.globo.com/go/goias/noticia/2026/12/07/viuva-de-brasileiro-morto-em-acidente-na-irlanda-estava-em-carro-com-marido-e-conta-que-foram-inumeras-tentativas-de-reanimacao-dor-dificil-de-explicar.ghtml"
         }
       ],
-      "updatedAt": "2026-12-06T23:54:27.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/Kdc33k1CgntyOG2rfSEmC_BCEG8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/3/IA0BXYTACt1X7BTHpkUg/acidente-aconteceu-em-trecho-da-ba-262-no-sudoeste-do-estado.-2026-12-06t203034.943.jpg"
+      "updatedAt": "2026-12-07T10:05:04.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/UqFGEUJ-mdykrrMTq5zUhi5VLIw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/6/S61XFbRXWrUypB9GLz0w/g1-foto.jpg"
     },
     {
-      "clusterId": "5a7b2b193dc5de06",
-      "slug": "97622205ae7ceb7b",
-      "titulo": "Jogador de futebol Pedro Severino recupera-se após grave acidente de trânsito",
-      "resumo": "O jogador de futebol Pedro Severino, de 21 anos, passou por quatro cirurgias e 96 dias de internação após um acidente de trânsito que quase o tirou da vida. Ele voltou a treinar em campo e segue uma rotina intensa de reabilitação. Em entrevista ao Fantástico, Pedro falou sobre os desafios da recuperação e seu objetivo de voltar a jogar com os amigos.",
-      "porQueImporta": "A recuperação demonstra a possibilidade de retorno à atividade esportiva mesmo após lesões graves.",
+      "clusterId": "100ddc93683e2b2f",
+      "slug": "906e553e98edfed2",
+      "titulo": "Professora morre atropelada por SW4 no Anel Viário de Rondonópolis",
+      "resumo": "Uma professora foi atropelada por um veículo SW4 no Anel Viário de Rondonópolis, MT. O acidente ocorreu após o motorista bater em uma moto e descer do carro. A vítima foi socorrida e levada a uma unidade hospitalar, mas não resistiu.",
+      "porQueImporta": "O incidente destaca a gravidade dos acidentes de trânsito em vias urbanas e a necessidade de atenção ao tráfego.",
+      "categoria": "Acidente de trânsito",
+      "categoriaSlug": "acidente-de-transito",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/distrito-federal/na-mira/professora-morre-atropelada-por-sw4-apos-bater-em-moto-e-descer-do-carro"
+        }
+      ],
+      "updatedAt": "2026-12-07T09:59:50.000Z",
+      "imageUrl": "https://images.metroimg.com/2026/12/professor-morre-atropelada.jpg"
+    },
+    {
+      "clusterId": "80087fe73481aad0",
+      "slug": "bad82d0f640d05e1",
+      "titulo": "Casal e bebê de quatro meses feridos em colisão entre carro e caminhão na BR-365",
+      "resumo": "Quatro pessoas ficaram feridas após colisão frontal entre um carro e um caminhão na BR-365, km 187, Buritizeiro, por volta das 16h. O veículo de carga estava vazio e o motorista do caminhão estava sozinho. Os veículos pararam fora da pista e as causas do acidente serão apuradas pelo Corpo de Bombeiros.",
+      "porQueImporta": "O acidente envolveu uma família com um bebê, destacando a importância da segurança viária em rodovias.",
       "categoria": "Acidente de trânsito",
       "categoriaSlug": "acidente-de-transito",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/fantastico/noticia/2026/12/06/a-gente-ja-estava-preparando-aonde-seria-o-velorio-a-recuperacao-de-pedro-severino-apos-grave-acidente.ghtml"
+          "url": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/07/casal-e-bebe-de-quatro-meses-ficam-feridos-em-colisao-entre-carro-e-caminhao-na-br-365.ghtml"
         }
       ],
-      "updatedAt": "2026-12-06T23:48:29.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/dT_sPhwPr4RsvHJPCGh7CnfFiek=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/I/ANohfuREaThUbMONSJHQ/videoframe-2223767.png"
+      "updatedAt": "2026-12-07T09:50:37.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/JIs3lQOnBeAU4OzlcczJlcSZiK4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/S/lLAg8YRJqAif2HbOAtAQ/carrocaminhao.jpeg"
     },
     {
-      "clusterId": "358fcdd270187e9a",
-      "slug": "dcbbcec474f26ad7",
-      "titulo": "Etapa da Fórmula Truck é cancelada no RS após tempestade",
-      "resumo": "Ventos fortes arrancaram estruturas do autódromo de Porto Alegre, levando ao cancelamento da etapa da Fórmula Truck. A Defesa Civil alertou sobre fortes chuvas e granizo na região. Ainda não há informações sobre o estado de saúde dos feridos. O evento foi interrompido antes de iniciar a corrida.",
-      "porQueImporta": "O cancelamento afetou a programação esportiva e pode ter implicações econômicas e de segurança para os participantes e espectadores.",
+      "clusterId": "4bdaa78519bae5a1",
+      "slug": "3346a3caef3c0039",
+      "titulo": "Tornado causa dezenas de feridos e destrói prédios em Siloam Springs",
+      "resumo": "Um tornado atingiu Siloam Springs, Arkansas, deixando dezenas de feridos e danificando mais de duzentas estruturas. A força do fenômeno provocou a destruição de prédios residenciais e comerciais. Em resposta, a governadora do estado decretou estado de emergência na região afetada. A medida visa mobilizar recursos e apoio às vítimas.",
+      "porQueImporta": "O evento demonstra a intensidade de tempestades nos EUA e a necessidade de preparação e resposta rápida a desastres naturais.",
       "categoria": "Tempestade",
       "categoriaSlug": "tempestade",
       "sources": [
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/etapa-da-formula-truck-e-cancelada-no-rs-apos-tempestade-varrer-autodromo/"
+          "url": "https://www.cnnbrasil.com.br/internacional/tornado-deixa-dezenas-de-feridos-e-destroi-predios-nos-eua/"
         }
       ],
-      "updatedAt": "2026-12-06T23:23:28.000Z"
+      "updatedAt": "2026-12-07T09:50:18.000Z"
     },
     {
-      "clusterId": "cc4c037da8b116be",
-      "slug": "c6762dd84cce785f",
-      "titulo": "Acidente de picape e caminhão resulta em duas mortes",
-      "resumo": "Um jovem de 20 anos e um adolescente de 15 morreram após uma picape bater em um caminhão e se partir ao meio nas proximidades do distrito de Planalto Verde, em Caiapônia. O acidente ocorreu no quilômetro 20 da GO‑220, quando o caminhão trafegava de Caiapônia a Montividiu. Imagens mostram a picape em chamas e o para‑choque do caminhão destruído.",
-      "porQueImporta": "O incidente destaca a gravidade de colisões em rodovias estaduais e a necessidade de fiscalização de segurança viária.",
+      "clusterId": "ce34b9b04f4ab846",
+      "slug": "5ac0b3963db4982f",
+      "titulo": "Chuva e ventania deixam 302 mil sem luz em SP",
+      "resumo": "A Defesa Civil alertou para fortes rajadas de vento na região metropolitana de São Paulo, acompanhadas de chuvas. O fenômeno causou a queda de árvores e fios de energia, deixando 302 mil pessoas sem luz. A medida de segurança incluiu a evacuação de áreas de risco e o corte de energia em setores afetados.",
+      "porQueImporta": "O evento interrompe serviços essenciais e aumenta o risco de acidentes em áreas urbanas.",
+      "categoria": "Tempestade",
+      "categoriaSlug": "tempestade",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/sao-paulo/ventania-deixa-regioes-de-sp-e-aeroporto-de-congonhas-sem-energia"
+        }
+      ],
+      "updatedAt": "2026-12-07T09:27:08.000Z",
+      "imageUrl": "https://images.metroimg.com/2026/12/whatsapp-image-2026-12-07-at-06-22-14-3x2-1.jpg"
+    },
+    {
+      "clusterId": "1621f801906928f5",
+      "slug": "8b85e2d7fe8a5c55",
+      "titulo": "Piloto que sobrevoou Cuba com panfletos desaparece após acidente, diz imprensa dos EUA",
+      "resumo": "Piloto canadense despeja panfletos em Havana contra regime cubano Um piloto que lançou panfletos de um pequeno avião sobre a capital de Cuba está desaparecido após cair nos Everglades, a região pantanosa no sul da Flórida, informou a imprensa dos Estados Unidos no domingo (6). ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O canadense Steven Edwin Mylrea sobrevoou Havana na sexta-feira (4) antes de retornar ao aeroporto de Summerland, na Flórida, onde foi detido por agentes da Alfândega e Proteção de Fronteiras, informou a CBS News. Mylrea decolou novamente no domingo, em um voo…",
+      "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+      "categoria": "Geral",
+      "categoriaSlug": "geral",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/07/piloto-que-sobrevoou-cuba-panfletos-desaparece-acidente.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-07T09:23:55.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/ATloGSIZKgulg-mhsfibndKCuL8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/G/WUHktqQkC9hhpYEa6X8Q/foto-1200x800-preta.png"
+    },
+    {
+      "clusterId": "fe86d9fcea70fa41",
+      "slug": "31d14c87da9da37b",
+      "titulo": "Corretor de imóveis de luxo morre em acidente de moto na CE-040",
+      "resumo": "Rennê Rolim, de 31 anos, corretor de imóveis de luxo, morreu em acidente de motocicleta na CE-040, em Cascavel, na Região Metropolitana de Fortaleza. O acidente deixou outros dois motociclistas feridos, amigos do falecido. Não há informações sobre o estado de saúde dos sobreviventes.",
+      "porQueImporta": "O incidente destaca os riscos de transporte em estradas estaduais e a perda de um profissional ativo na região.",
       "categoria": "Acidente de trânsito",
       "categoriaSlug": "acidente-de-transito",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/go/goias/transito/noticia/2026/12/06/jovem-e-adolescente-morrem-apos-picape-se-partir-ao-meio-em-batida-contra-caminhao.ghtml"
+          "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/07/quem-era-o-corretor-de-imoveis-de-luxo-que-morreu-em-acidente-de-moto-na-grande-fortaleza.ghtml"
         }
       ],
-      "updatedAt": "2026-12-06T23:18:09.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/NnVfX0S2v7wRFys-hY8dNizgQio=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/a/QJj0YWRuiMDzJprc894g/co-57-.jpg"
+      "updatedAt": "2026-12-07T09:11:11.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/6s6OgE1jpm2SGapWJLVuj55ESsM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/V/WEJphbTvWNUHgsZMnL7w/corretor-8.jpg"
     },
     {
-      "clusterId": "2ae249e8ea0041d6",
-      "slug": "1a01deb86028024c",
-      "titulo": "Chuva alaga supermercado em Americana",
-      "resumo": "A chuva deste domingo provocou alagamento na entrada e interior de uma unidade do supermercado São Vicente, em Americana, SP. A água acumulou no estabelecimento e na área de acesso. A assessoria informou que o atendimento não foi impactado e equipes já estavam limpando o local.",
-      "porQueImporta": "O alagamento pode comprometer a segurança e a operação de estabelecimentos comerciais.",
-      "categoria": "Enchente",
-      "categoriaSlug": "enchente",
+      "clusterId": "19eb22843d4e3827",
+      "slug": "e71779bca528d1b5",
+      "titulo": "Prefeitura entrega obra em encosta na Rocinha",
+      "resumo": "A prefeitura de Rio de Janeiro entregou obra de reforço em encosta da Rocinha, após risco de deslizamento. A intervenção custou quase quatro milhões de reais e pode beneficiar cerca de mil moradores. A obra foi concluída em fase de gestão municipal e visa reduzir o risco de deslizamento na área.",
+      "porQueImporta": "A obra aumenta a segurança de moradores em região de risco.",
+      "categoria": "Deslizamento",
+      "categoriaSlug": "deslizamento",
       "sources": [
         {
-          "name": "G1",
-          "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/06/chuva-alaga-mercado-em-americana.ghtml"
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/apos-risco-de-deslizamento-prefeitura-entrega-obra-em-encosta-na-rocinha/"
         }
       ],
-      "updatedAt": "2026-12-06T22:49:30.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/FsDfuEUNkNxX0cPao80j_zqS7Zc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/e/DEJDBoQpaS3cKN99cnLQ/design-sem-nome-4-.png"
+      "updatedAt": "2026-12-06T23:38:35.000Z"
     }
   ],
   "categorias": [
+    {
+      "slug": "acidente-de-transito",
+      "label": "Acidente de trânsito",
+      "stories": [
+        {
+          "clusterId": "15f4e0b8425ef62f",
+          "slug": "2d57e4369903224c",
+          "titulo": "Carro capota e atinge casa em João Pessoa",
+          "resumo": "Um veículo capotou na manhã de segunda-feira e atingiu uma residência na comunidade Saturnino de Brito, em João Pessoa. O impacto destruiu o muro da casa. O motorista ficou ferido e o Corpo de Bombeiros foi acionado. A dinâmica do acidente ainda não foi esclarecida.",
+          "porQueImporta": "O acidente causou danos materiais e ferimento a um condutor, representando risco à segurança pública na região.",
+          "categoria": "Acidente de trânsito",
+          "categoriaSlug": "acidente-de-transito",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/07/motorista-fica-ferido-apos-carro-capotar-e-atingir-casa-em-joao-pessoa.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-07T10:09:27.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/_8Gm99Meqk50VLNu24zAxl0C02A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/5/Ap2mlJTaSMw63dFHg68w/whatsapp-image-2026-12-07-at-06.52.52.jpeg"
+        },
+        {
+          "clusterId": "42fbd581ccb48a7c",
+          "slug": "2bea30d143833d8c",
+          "titulo": "Brasileiro morre em acidente de carro na Irlanda",
+          "resumo": "Humberto Ferreira Diniz, brasileiro, morreu após colisão de carro na Irlanda, onde estava com a esposa Liliane Rodrigues Gouveia Diniz. O casal fazia o trajeto diário para o trabalho. Humberto foi socorrido, mas não resistiu às tentativas de reanimação no local.",
+          "porQueImporta": "O caso destaca a vulnerabilidade de viajantes estrangeiros em acidentes de trânsito.",
+          "categoria": "Acidente de trânsito",
+          "categoriaSlug": "acidente-de-transito",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/go/goias/noticia/2026/12/07/viuva-de-brasileiro-morto-em-acidente-na-irlanda-estava-em-carro-com-marido-e-conta-que-foram-inumeras-tentativas-de-reanimacao-dor-dificil-de-explicar.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-07T10:05:04.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/UqFGEUJ-mdykrrMTq5zUhi5VLIw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/6/S61XFbRXWrUypB9GLz0w/g1-foto.jpg"
+        },
+        {
+          "clusterId": "100ddc93683e2b2f",
+          "slug": "906e553e98edfed2",
+          "titulo": "Professora morre atropelada por SW4 no Anel Viário de Rondonópolis",
+          "resumo": "Uma professora foi atropelada por um veículo SW4 no Anel Viário de Rondonópolis, MT. O acidente ocorreu após o motorista bater em uma moto e descer do carro. A vítima foi socorrida e levada a uma unidade hospitalar, mas não resistiu.",
+          "porQueImporta": "O incidente destaca a gravidade dos acidentes de trânsito em vias urbanas e a necessidade de atenção ao tráfego.",
+          "categoria": "Acidente de trânsito",
+          "categoriaSlug": "acidente-de-transito",
+          "sources": [
+            {
+              "name": "Metrópoles",
+              "url": "https://www.metropoles.com/distrito-federal/na-mira/professora-morre-atropelada-por-sw4-apos-bater-em-moto-e-descer-do-carro"
+            }
+          ],
+          "updatedAt": "2026-12-07T09:59:50.000Z",
+          "imageUrl": "https://images.metroimg.com/2026/12/professor-morre-atropelada.jpg"
+        },
+        {
+          "clusterId": "80087fe73481aad0",
+          "slug": "bad82d0f640d05e1",
+          "titulo": "Casal e bebê de quatro meses feridos em colisão entre carro e caminhão na BR-365",
+          "resumo": "Quatro pessoas ficaram feridas após colisão frontal entre um carro e um caminhão na BR-365, km 187, Buritizeiro, por volta das 16h. O veículo de carga estava vazio e o motorista do caminhão estava sozinho. Os veículos pararam fora da pista e as causas do acidente serão apuradas pelo Corpo de Bombeiros.",
+          "porQueImporta": "O acidente envolveu uma família com um bebê, destacando a importância da segurança viária em rodovias.",
+          "categoria": "Acidente de trânsito",
+          "categoriaSlug": "acidente-de-transito",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/07/casal-e-bebe-de-quatro-meses-ficam-feridos-em-colisao-entre-carro-e-caminhao-na-br-365.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-07T09:50:37.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/JIs3lQOnBeAU4OzlcczJlcSZiK4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/S/lLAg8YRJqAif2HbOAtAQ/carrocaminhao.jpeg"
+        },
+        {
+          "clusterId": "fe86d9fcea70fa41",
+          "slug": "31d14c87da9da37b",
+          "titulo": "Corretor de imóveis de luxo morre em acidente de moto na CE-040",
+          "resumo": "Rennê Rolim, de 31 anos, corretor de imóveis de luxo, morreu em acidente de motocicleta na CE-040, em Cascavel, na Região Metropolitana de Fortaleza. O acidente deixou outros dois motociclistas feridos, amigos do falecido. Não há informações sobre o estado de saúde dos sobreviventes.",
+          "porQueImporta": "O incidente destaca os riscos de transporte em estradas estaduais e a perda de um profissional ativo na região.",
+          "categoria": "Acidente de trânsito",
+          "categoriaSlug": "acidente-de-transito",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/07/quem-era-o-corretor-de-imoveis-de-luxo-que-morreu-em-acidente-de-moto-na-grande-fortaleza.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-07T09:11:11.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/6s6OgE1jpm2SGapWJLVuj55ESsM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/V/WEJphbTvWNUHgsZMnL7w/corretor-8.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "tempestade",
+      "label": "Tempestade",
+      "stories": [
+        {
+          "clusterId": "23cc207fd5c31a2b",
+          "slug": "a424646749a7bb21",
+          "titulo": "Defesa Civil emite alerta severo para ventos fortes na Grande SP",
+          "resumo": "A Defesa Civil enviou um alerta severo para ventos fortes na Região Metropolitana de São Paulo e municípios vizinhos, por volta das 6h da manhã. O aviso destaca risco alto de queda de árvores e orienta a população a permanecer em locais seguros. Mais de 777 mil moradores ficaram sem luz devido ao fenômeno. O alerta foi disparado via celular e também enviado por mensagem sonora.",
+          "porQueImporta": "O alerta informa a população sobre riscos imediatos de queda de árvores, protegendo vidas e propriedades.",
+          "categoria": "Tempestade",
+          "categoriaSlug": "tempestade",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/07/quem-envia-os-alertas-da-defesa-civil-para-os-celulares-e-como-eles-sao-definidos-grande-sp-ja-teve-189-disparos-desde-dezembro-de-2024.ghtml"
+            },
+            {
+              "name": "Metrópoles",
+              "url": "https://www.metropoles.com/sao-paulo/ventos-em-sp-chegam-a-75-km-h-e-defesa-civil-emite-alerta-severo"
+            },
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/defesa-civil-de-sp-emite-alerta-para-rajadas-de-vento-na-grande-sp/"
+            }
+          ],
+          "updatedAt": "2026-12-07T09:48:42.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/-bFrQ6RXSUSzSU-Oh9pd3PRkXik=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/3/yP84ARRVuXDaRr44uNJg/whatsapp-image-2026-11-23-at-16.16.40.jpeg"
+        },
+        {
+          "clusterId": "4bdaa78519bae5a1",
+          "slug": "3346a3caef3c0039",
+          "titulo": "Tornado causa dezenas de feridos e destrói prédios em Siloam Springs",
+          "resumo": "Um tornado atingiu Siloam Springs, Arkansas, deixando dezenas de feridos e danificando mais de duzentas estruturas. A força do fenômeno provocou a destruição de prédios residenciais e comerciais. Em resposta, a governadora do estado decretou estado de emergência na região afetada. A medida visa mobilizar recursos e apoio às vítimas.",
+          "porQueImporta": "O evento demonstra a intensidade de tempestades nos EUA e a necessidade de preparação e resposta rápida a desastres naturais.",
+          "categoria": "Tempestade",
+          "categoriaSlug": "tempestade",
+          "sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/internacional/tornado-deixa-dezenas-de-feridos-e-destroi-predios-nos-eua/"
+            }
+          ],
+          "updatedAt": "2026-12-07T09:50:18.000Z"
+        },
+        {
+          "clusterId": "ce34b9b04f4ab846",
+          "slug": "5ac0b3963db4982f",
+          "titulo": "Chuva e ventania deixam 302 mil sem luz em SP",
+          "resumo": "A Defesa Civil alertou para fortes rajadas de vento na região metropolitana de São Paulo, acompanhadas de chuvas. O fenômeno causou a queda de árvores e fios de energia, deixando 302 mil pessoas sem luz. A medida de segurança incluiu a evacuação de áreas de risco e o corte de energia em setores afetados.",
+          "porQueImporta": "O evento interrompe serviços essenciais e aumenta o risco de acidentes em áreas urbanas.",
+          "categoria": "Tempestade",
+          "categoriaSlug": "tempestade",
+          "sources": [
+            {
+              "name": "Metrópoles",
+              "url": "https://www.metropoles.com/sao-paulo/ventania-deixa-regioes-de-sp-e-aeroporto-de-congonhas-sem-energia"
+            }
+          ],
+          "updatedAt": "2026-12-07T09:27:08.000Z",
+          "imageUrl": "https://images.metroimg.com/2026/12/whatsapp-image-2026-12-07-at-06-22-14-3x2-1.jpg"
+        },
+        {
+          "clusterId": "358fcdd270187e9a",
+          "slug": "dcbbcec474f26ad7",
+          "titulo": "Etapa da Fórmula Truck é cancelada no RS após tempestade",
+          "resumo": "Ventos fortes arrancaram estruturas do autódromo de Porto Alegre, levando ao cancelamento da etapa da Fórmula Truck. A Defesa Civil alertou sobre fortes chuvas e granizo na região. Ainda não há informações sobre o estado de saúde dos feridos. O evento foi interrompido antes de iniciar a corrida.",
+          "porQueImporta": "O cancelamento afetou a programação esportiva e pode ter implicações econômicas e de segurança para os participantes e espectadores.",
+          "categoria": "Tempestade",
+          "categoriaSlug": "tempestade",
+          "sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/etapa-da-formula-truck-e-cancelada-no-rs-apos-tempestade-varrer-autodromo/"
+            }
+          ],
+          "updatedAt": "2026-12-06T23:23:28.000Z"
+        }
+      ]
+    },
     {
       "slug": "geral",
       "label": "Geral",
       "stories": [
         {
-          "clusterId": "7a54896b3915e4eb",
-          "slug": "da36f695af0ecce9",
-          "titulo": "Corrida de obstáculos em Atibaia deixa 32 participantes com suspeita de leptospirose",
-          "resumo": "Uma prova de 10 quilômetros em Atibaia, SP, contou com cerca de 6 mil pessoas e exigiu atravessar lama e água. Pelo menos 32 participantes apresentaram suspeita de leptospirose, e um deles precisou ficar cinco dias na UTI. O evento, organizado pela Brutus Race, gerou preocupação sobre contaminação e condições sanitárias.",
-          "porQueImporta": "O caso destaca riscos de saúde em eventos esportivos ao ar livre.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/fantastico/noticia/2026/12/06/cinco-dias-na-uti-nao-e-facil-participantes-relatam-drama-apos-corrida-na-lama-em-sp.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-07T00:15:11.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/W203UpIsGtcE5sO_mr266nwHtRU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/u/g346zDSTywAioEK7pDfQ/videoframe-3712700.png"
-        },
-        {
-          "clusterId": "92a5301c78129a5c",
-          "slug": "2103a7120d8becd9",
-          "titulo": "Criança de 3 anos morre afogada na piscina de casa em Boa Vista",
-          "resumo": "Um menino de 3 anos morreu afogado na piscina de sua residência no bairro Doutor Airton Rocha, em Boa Vista. A morte ocorreu no domingo, após a equipe de resgate tentar reanimá-lo. A Guarda Civil Municipal e o Serviço de Atendimento Móvel de Urgência (SAMU) atenderam o local, mas não conseguiram salvar a criança.",
-          "porQueImporta": "O caso destaca a importância da supervisão constante em ambientes domésticos com risco de afogamento.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/06/crianca-de-3-anos-morre-afogada-na-piscina-de-casa-em-boa-vista.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T21:55:41.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/SXXoB2rah2GNIKAwqhD8sn495KY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/r/Q6yGbjRtCFVa7MlXqyLw/afogado.jpg"
-        },
-        {
-          "clusterId": "9678c9bfe582ffdd",
-          "slug": "5b9c6947c36be53d",
-          "titulo": "Temporal com ventos de quase 80 km/h derrubou mais de 10 postes e deixou casas interditadas em Picos",
-          "resumo": "Temporal com granizo registra rajadas de vento de quase 80 km/h no Sul do PI O temporal com granizo e rajadas de vento de quase 80 km/h que atingiu Picos, no Sul do Piauí, na sexta-feira (4), derrubou pelo menos 14 postes de energia elétrica e deixou duas residências interditadas pela Defesa Civil municipal. Os danos foram registrados em seis bairros da cidade. Segundo informações divulgadas pela Secretaria Municipal de Defesa Civil neste domingo (6), os bairros mais atingidos foram Jardim Natal, Conduru, Junco, Paraibinha, Jardim das Oliveiras e Pantanal. ✅ Siga o canal do g1 Piauí no…",
+          "clusterId": "1621f801906928f5",
+          "slug": "8b85e2d7fe8a5c55",
+          "titulo": "Piloto que sobrevoou Cuba com panfletos desaparece após acidente, diz imprensa dos EUA",
+          "resumo": "Piloto canadense despeja panfletos em Havana contra regime cubano Um piloto que lançou panfletos de um pequeno avião sobre a capital de Cuba está desaparecido após cair nos Everglades, a região pantanosa no sul da Flórida, informou a imprensa dos Estados Unidos no domingo (6). ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O canadense Steven Edwin Mylrea sobrevoou Havana na sexta-feira (4) antes de retornar ao aeroporto de Summerland, na Flórida, onde foi detido por agentes da Alfândega e Proteção de Fronteiras, informou a CBS News. Mylrea decolou novamente no domingo, em um voo…",
           "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
           "categoria": "Geral",
           "categoriaSlug": "geral",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/06/temporal-picos.ghtml"
+              "url": "https://g1.globo.com/economia/noticia/2026/12/07/piloto-que-sobrevoou-cuba-panfletos-desaparece-acidente.ghtml"
             }
           ],
-          "updatedAt": "2026-12-06T21:34:41.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/bDp2GKKwnBD_Hzhq8-gKBwYiisk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/A/3C9CvBRHSteznuhsoNIw/edicao-imagens-g1-2026-12-06t183026.793.jpg"
-        },
-        {
-          "clusterId": "c24920fc842ede63",
-          "slug": "e885a9d4044ccf29",
-          "titulo": "Auxílio a famílias em área de risco em Ribeirão Preto será discutido em nova reunião, diz MP; veja o que se sabe",
-          "resumo": "Qual é o futuro das famílias que vivem em área de risco de inundação em Ribeirão Preto? Uma nova reunião marcada para 14 de dezembro vai discutir o auxílio emergencial de R$ 810 oferecido às famílias da Comunidade Vida Nova, na Zona Sul de Ribeirão Preto (SP), informou o Ministério Público. A quantia é considerada baixa por parte dos moradores para arcar com os custos de aluguel na cidade, e a Prefeitura se comprometeu com o órgão a debater alternativas, segundo a promotora de Justiça Cláudia Habib, do Grupo de Atuação Especial de Defesa do Meio Ambiente (Gaema). As discussões ocorrem após a…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/06/auxilio-a-familias-em-area-de-risco-em-ribeirao-preto-sera-discutido-em-nova-reuniao-diz-mp-veja-o-que-se-sabe.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T21:12:38.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/QhDBIqTOlpb5OFOUY6p_m0vf62Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/3/eu11mBT6W3RQTd9Ec9Xw/2.png"
-        },
-        {
-          "clusterId": "1c93e87954f8889c",
-          "slug": "6e9251f9cea7de6f",
-          "titulo": "Governo Federal envia Força Nacional, equipes de saúde e alimentos para combater incêndios e atender indígenas no oeste do Pará",
-          "resumo": "Com a reuniu deste domingo, Governo Federal dá sequência às ações de apoio ao combate aos incêndios florestais que atingem estados da Região Norte Reprodução/GOV O Governo Federal mobilizou reforço de segurança, equipes de saúde e assistência alimentar para enfrentar os incêndios florestais e os efeitos da estiagem no oeste do Pará. A operação prevê atendimento médico a 9.961 indígenas de 86 aldeias em Santarém, Belterra e Óbidos, além de ações para proteger brigadistas, investigar queimadas criminosas e socorrer famílias atingidas pela crise ambiental. ✅ Clique aqui e siga o canal g1…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/06/governo-federal-envia-forca-nacional-equipes-de-saude-e-alimentos-para-combater-incendios-e-atender-indigenas-no-oeste-do-para.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T21:08:45.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/C1DKA6I7REaRdubh4jzoaccKJyM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/s/iY93lfTfG5HP9TBIJLBg/whatsapp-image-2026-12-06-at-18.05.23.jpeg"
-        },
-        {
-          "clusterId": "67b6fb62d59a4863",
-          "slug": "a10113248d6d6e33",
-          "titulo": "Fumaça de incêndios florestais já atinge áreas urbanas de Macapá, diz Bombeiros; AP bate recorde de queimadas",
-          "resumo": "Avanço das queimadas no Amapá está colocando em risco moradores e área protegidas da Amazônia A fumaça provocada pelos incêndios florestais no Amapá já atinge as áreas urbanas de Macapá, segundo o Corpo de Bombeiros Militar do Amapá (CBM-AP). De acordo com dados da Secretaria de Estado do Meio Ambiente (Sema), o estado bateu o recorde anual de queimadas, com mais de 3,4 mil focos registrados, levando todos os municípios a decretar situação de emergência. ✅ Clique aqui para seguir o canal do g1 AP no WhatsApp Fumaça de incêndios florestais já atinge áreas urbanas de Macapá, diz Bombeiros; AP…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/ap/amapa/noticia/2026/12/06/fumaca-de-incendios-florestais-ja-atinge-areas-urbanas-de-macapa-diz-bombeiros-ap-bate-recorde-de-queimadas.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T21:00:01.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/cfIssthG6cb-snA3MmuMohMYNTI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/I/ZtwQaeRBy8k6tnJgjgNg/aleixo-g1-14-.jpg"
-        },
-        {
-          "clusterId": "fa53019d5d682a08",
-          "slug": "92b54fe06208bfc3",
-          "titulo": "Homem morre afogado enquanto nadava no Lago de Palmas, dizem Bombeiros",
-          "resumo": "Equipe de salvamento localizou vítima usando técnica de mergulho Divulgação/Corpo de Bombeiros Um homem de 35 anos morreu afogado no Lago de Palmas neste domingo (6). Conforme o Corpo de Bombeiros, ele foi identificado como Welio Rodrigues dos Santos. O afogamento ocorreu na região sul da capital. Segundo testemunhas, Welio nadava no lago quando começou a se debater na água e submergiu. Os Bombeiros foram acionados por volta das 12h30. Militares da Companhia Independente de Busca e Salvamento (CIBS) iniciaram as buscas submersas e localizaram o corpo após dois minutos de mergulho. 📱 Clique…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/to/tocantins/noticia/2026/12/06/homem-morre-afogado-enquanto-nadava-no-lago-de-palmas-dizem-bombeiros.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T20:42:46.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/byjmysF4PXge9otEJ_iHcnLolgU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/C/t6KkarS7OcaIRnsgjd4g/foto-e-montagem-vertical-75-.jpg"
-        },
-        {
-          "clusterId": "e219a034ed128162",
-          "slug": "21ad1f041120850a",
-          "titulo": "Homem embriagado e sem CNH é preso após bater em motociclista e fugir sem prestar socorro em RR",
-          "resumo": "Caso foi atendido pela Polícia Militar PM/Divulgação/Arquivo O motorista de uma picape, de 43 anos, foi preso após bater em uma motocicleta e fugir do local sem prestar socorro. O acidente aconteceu neste domingo (6), na RR-205, no bairro Cidade Satélite, na zona Oeste de Boa Vista. A Polícia Militar (PM) encontrou o motorista dois quilômetros depois do local da batida com a picape sem o pneu dianteiro direito e com o retrovisor arrancado. A vítima tinha acabado de abastecer a motocicleta em um posto de combustíveis, quando foi atingida na traseira. ✅ Clique aqui para seguir o canal do g1 RR…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/06/homem-embriagado-e-sem-cnh-e-preso-apos-bater-em-motociclista-e-fugir-sem-prestar-socorro-em-rr.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T20:41:44.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/0PcB2EYughXGNx-pCOWgw0KKYBs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/9/gOb51mReCXnlxAKytjoA/pm-de-rr.jpg"
-        },
-        {
-          "clusterId": "cc513c960805dfb6",
-          "slug": "fdacb85b96f11dde",
-          "titulo": "Acidente entre carro e moto deixa duas pessoas gravemente feridas na BR-163, em Santarém",
-          "resumo": "Motocicleta e carro ficam danificados após colisão frontal no trecho da rodovia BR-163, no bairro Cambuquira, em Santarém. Reprodução/Blog do Pião Duas pessoas ficaram gravemente feridas em uma colisão frontal entre um carro e uma motocicleta na tarde deste domingo (6), na BR-163, na altura do bairro Cambuquira, em Santarém, no oeste do Pará. O motorista do automóvel, um Fiat Uno, abandonou o veículo após a batida e fugiu do local com a ajuda de outra pessoa que estava em um segundo carro. ✅ Clique aqui e siga o canal g1 Santarém e Região no WhatsApp O acidente envolveu um Fiat Uno e uma…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/06/acidente-entre-carro-e-moto-deixa-duas-pessoas-gravemente-feridas-na-br-163-em-santarem.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T20:41:32.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/l8KkqEC58ibZcmHCimszrfxs-5E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/n/1kWaU8SPKaSAuNpb9uXg/whatsapp-image-2026-12-06-at-17.22.57.jpeg"
-        },
-        {
-          "clusterId": "666dfe5ef7829b13",
-          "slug": "0885cf55bcab92f2",
-          "titulo": "Chuva abre cratera na RJ-143 e interdita trecho entre Valença e Conservatória",
-          "resumo": "Chuva abre cratera na RJ-143 e interdita trecho entre Valença e Conservatória A RJ-143, estrada que liga Valença (RJ) ao distrito de Conservatória, foi totalmente interditada neste domingo (6) após um deslizamento de terra provocado pelas fortes chuvas que atingem a região. O bloqueio ocorre para garantir a segurança dos motoristas, já que não há passagem de veículos pelo trecho afetado. Segundo o Departamento de Estradas de Rodagem do Estado do Rio de Janeiro (DER-RJ), o deslizamento causou uma erosão nas duas faixas de rolamento da rodovia. A RJ-137, rodovia que liga Conservatória à região…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/06/chuva-abre-cratera-na-rj-143-e-interdita-trecho-entre-valenca-e-conservatoria.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T20:35:59.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/2C4CcpfgWnakH-TlSBoABv2Ml-A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/r/Po1g0DQsm4nuAT0I8qZA/image-2026-12-06t172601.437.jpg"
-        },
-        {
-          "clusterId": "2b1ee6c3fb12c71c",
-          "slug": "a0b1547219918827",
-          "titulo": "Duas pessoas morrem em sequência de atropelamento e colisões na BR-365, em Montes Claros",
-          "resumo": "Duas pessoas morrem em sequência de atropelamento e colisões na BR-365, em Montes Claros Redes sociais Duas pessoas morreram em um acidente registrado na madrugada deste domingo (6), por volta das 3h50, no km 2 da BR-365, em Montes Claros. Segundo as informações da ocorrência, o caso envolveu um atropelamento seguido de colisões sucessivas entre veículos que trafegavam pela rodovia. De acordo com a dinâmica repassada pelas autoridades, um carro atropelou uma pessoa e, após o impacto, perdeu o controle da direção, ficando imobilizado sobre a pista. Em seguida, outro automóvel e uma motocicleta…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/06/duas-pessoas-morrem-em-sequencia-de-atropelamento-e-colisoes-na-br-365-em-montes-claros.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T20:18:06.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/Ec3oTKZhALkJ1a2HzqKACQYKJa4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/e/X6ikMhTAW9GFO5v0sP2w/carol-53-.png"
-        },
-        {
-          "clusterId": "b011e45cb190c14a",
-          "slug": "26e683218b088f39",
-          "titulo": "Alerta de tempestade prevê chuva de até 100 mm e ventos de 100 km/h em MS; veja municípios",
-          "resumo": "Campo Grande segue sob alerta de tempestade Ana Karla Flores Mato Grosso do Sul está sob alerta para tempestades com chuvas e ventos intensos nesta segunda-feira (7). De acordo com o Instituto Nacional de Meteorologia (Inmet), há previsão de acumulado de até 100 milímetros por dia, rajadas de até 100 km/h e possibilidade de queda de granizo durante o período. O instituto destaca o aviso de perigo para as regiões leste, sudoeste e centro-norte de Mato Grosso do Sul, onde o temporal deve atingir com mais força. ✅ Clique aqui para seguir o canal do g1 MS no WhatsApp Os 25 municípios em que os…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/06/alerta-de-tempestade-preve-chuva-de-ate-100-mm-e-ventos-de-100-kmh-em-ms-veja-municipios.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T20:06:38.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/O5SGaRqasRUP4xU5rGSuF2IjJAU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/v/fvZ37OQYqZhXrAgQZcVA/campo-grande.jpg"
-        },
-        {
-          "clusterId": "4132e4642c9236d0",
-          "slug": "d9bcbd4f24aad3c5",
-          "titulo": "Motociclista se arrastou para pedir socorro antes de morrer após fuga de motorista em acidente na RJ-102, dizem testemunhas",
-          "resumo": "Motociclista conseguiu pedir ajuda após fuga de motorista, mas acabou morreu no local do acidente na RJ-102, em Cabo Frio Polícia Militar Testemunhas de um acidente na RJ-102, em Cabo Frio, na Região dos Lagos do Rio, relataram à Polícia Militar que um motociclista precisou se arrastar para pedir socorro, mesmo com as pernas amputadas com a força da batida, após o motorista do carro envolvido na batida fugir do local. Segundo a Polícia Militar, Cristiano Arruda Moreira, de 40 anos, natural de Duque de Caxias, trafegava no sentido Armação dos Búzios–Cabo Frio quando foi atingido lateralmente…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/06/motociclista-se-arrastou-para-pedir-socorro-antes-de-morrer-apos-fuga-de-motorista-em-acidente-na-rj-102-dizem-testemunhas.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T20:06:36.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/hZcMErmXEratKUIIUDiWnox_2OQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/y/iKLADVS9iDtp8GmE91lw/motociclista-conseguiu-pedir-ajuda-apos-fuga-de-motorista-mas-acabou-morreu-no-local-do-acidente-na-rj-102-em-cabo-frio.png"
-        },
-        {
-          "clusterId": "80855bf660e8e06b",
-          "slug": "9a800ba8991479d2",
-          "titulo": "Empresário impressiona ao pilotar lancha em lago com ondas durante temporal: ‘Não vê mais nada’",
-          "resumo": "Empresário impressiona ao mostrar lago durante temporal enquanto pilotava lancha O empresário Rodrigo Calaça registrou o momento em que foi surpreendido por um forte temporal enquanto pilotava uma lancha em um lago no Lago Serra da Mesa, no norte de Goiás. O vídeo, compartilhado nas redes sociais, mostra a intensidade da chuva, a ventania e a formação de ondas, além da baixa visibilidade durante a navegação. Segundo o empresário, o lago estava calmo quando as condições climáticas mudaram em questão de minutos. Ele contou que estava a caminho de um local para se abrigar quando foi alcançado…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/go/goias/noticia/2026/12/06/empresario-impressiona-ao-mostrar-lago-durante-temporal-enquanto-pilotava-lancha-nao-ve-mais-nada.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T20:00:21.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/_zt8wyOvMdMH6kYmpdQ2B-EywRw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/G/FaU2iLROakLaOqRY4lqg/copia-de-copia-de-copia-de-padrao-foto-g1-goias-31-.jpg"
-        },
-        {
-          "clusterId": "9709bfea801e32b5",
-          "slug": "25abd8c2270a1801",
-          "titulo": "VÍDEO: Após rompimento de adutora, telhado de imóvel desaba em Porto da Folha",
-          "resumo": "Após rompimento de adutora em SE, telhado de imóvel desaba e água invade casa Após o novo rompimento da Adutora do Semiárido, em Porto da Folha, neste domingo (6), o telhado de uma granja anexa à uma residência desabou. ✅ Clique aqui para seguir o canal do g1 SE no WhatsApp Segundo a Defesa Civil do município, a água da adutora avançou com força, derrubando o telhado da granja e invadindo os cômodos da casa. Telhado desaba após rompimento de adutora em Porto da Folha Defesa Civil de Porto da Folha Equipes da Iguá atuam no local. Não houve feridos, apenas danos materiais. Também estiveram…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/06/rompimento-adutora-desaba-porto-da-folha.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T19:58:41.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/dUlmO_ZC43LL8HhVpEUodnU3Pe8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/W/657157RLGW08VBgGQMNg/crop-foto-19-.png"
-        },
-        {
-          "clusterId": "34eca04cbdfdccb9",
-          "slug": "1d51f62b322535fa",
-          "titulo": "Grave acidente entre carro e caminhonete mata idoso e deixa dois feridos no interior de SP",
-          "resumo": "Grave acidente entre carro e caminhonete mata idoso e deixa dois feridos na SP-201 em Pirassununga Corpo de Bombeiros O motorista de um carro, de 72 anos, morreu em um grave acidente na Rodovia Prefeito Euberto Nemézio Pereira de Godoy (SP-201), em Pirassununga, na noite de sábado (5). A identidade da vítima não foi divulgada. Outras duas pessoas ficaram feridas. 📱 Siga o g1 São Carlos e Araraquara no Instagram O Departamento de Estradas de Rodagem (DER) confirmou que o acidente envolvendo um veículo de passeio e uma caminhonete aconteceu, por volta das 19h54, na altura do km 3, no sentido…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/06/grave-acidente-entre-carro-e-caminhonete-mata-idoso-e-deixa-dois-feridos-no-interior-de-sp.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T19:41:22.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/UTR8LZYJLzp00hAIytN_kgBbe4w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/v/ZBw8B4QSiLzCWw6xNpWA/g1-5-.png"
-        },
-        {
-          "clusterId": "1718b722286d2b3c",
-          "slug": "584f41193cfc6058",
-          "titulo": "Motociclista é resgatado de helicóptero após acidente na MT-251",
-          "resumo": "Agentes do Ciopaer resgataram motociclista com auxílio de helicóptero na MT-251 Um motociclista de 22 anos foi resgatado por agentes do Centro Integrado de Operações Aéreas (Ciopaer) neste domingo (6), após sofrer uma queda na MT-251, próximo ao balneário Rio Claro, na rodovia que liga Cuiabá a Chapada dos Guimarães. Segundo o Corpo de Bombeiros, a vítima sofreu uma fratura na perna. Os militares prestaram os primeiros socorros no local e o motociclista foi transportado de helicóptero até o Hospital Municipal de Cuiabá (HMC), na capital, onde passou a receber atendimento médico. O atual…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/06/motociclista-e-resgatado-de-helicoptero-apos-acidente-na-mt-251.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T19:26:58.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/_xnX6PaeHoVshb_a6zVemcBSo2g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/u/rbWTItSLqmW0vP10o9DA/foto-g1-14-.jpg"
-        },
-        {
-          "clusterId": "e859340d9e1e8fbf",
-          "slug": "24487342c1a3aa10",
-          "titulo": "Idoso morre após perder controle de moto e bater em mureta no interior do PI",
-          "resumo": "IML em Teresina Aric Lages/g1 Um idoso identificado como Benedito Pereira da Silva, de 70 anos, morreu após sofrer um acidente de trânsito na manhã de domingo (6), em Oeiras, no Sul do Piauí. Ele perdeu o controle da motocicleta que conduzia e colidiu contra uma mureta na Avenida Dom Expedito Lopes, em frente à Praça Assis Carvalho. Segundo informações do 14º Batalhão da Polícia Militar (14º BPM), uma equipe do Serviço de Atendimento Móvel de Urgência (Samu) foi acionada para atender à ocorrência. Quando os profissionais chegaram, a vítima apresentava um trauma na região da cabeça. ✅ Siga o…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/06/idoso-morre-perder-controle-moto.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T19:25:26.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/eS9ZY_ERVSWcYEhEXcHxBLyKSD0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/3/h3IWAkTZmYJiAoAGVIeA/edicao-imagens-g1-15-.jpg"
-        },
-        {
-          "clusterId": "5dd01c28df65e393",
-          "slug": "39e847ca46ffe825",
-          "titulo": "Deslizamento de terra associado ao El Niño deixa cinco crianças mortas no Equador",
-          "resumo": "Fenômeno climático está ligado a pelo menos 45 mortes no país desde agosto, diz governo",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "Veja",
-              "url": "https://veja.abril.com.br/mundo/deslizamento-de-terra-associado-ao-el-nino-deixa-cinco-criancas-mortas-no-equador/"
-            }
-          ],
-          "updatedAt": "2026-12-06T19:25:14.000Z",
-          "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/AFP__20261127__D8UD7LG__v1__HighRes__EcuadorClimateWeatherFloodElNino.jpg"
-        },
-        {
-          "clusterId": "5bc707bb93265500",
-          "slug": "d0a24f0fa7c8d406",
-          "titulo": "Helicóptero que caiu com três a bordo no interior de SP era usado em operações especiais; conheça",
-          "resumo": "Helicóptero com três pessoas cai em Gabriel Monteiro O helicóptero que caiu com três pessoas a bordo e pegou fogo em Gabriel Monteiro, no interior de SP, na manhã deste domingo (6), é conhecido por ser leve, ágil, rápido e versátil, comumente usado em operações civis, executivas, policiais e de resgate. Segundo o Corpo de Bombeiros, o helicóptero era utilizado para serviços de manutenção na rede de alta tensão no momento da queda. Imagens feita por motoristas que estavam na rodovia mostram o momento em que a aeronave bate em fios da rede elétrica e cai (veja acima). 📲 Participe do canal do…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/06/conheca-helicoptero-que-caiu-com-tres-a-bordo-no-interior-de-sp.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T19:12:40.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/7ltOFcMe6TsK_XIGP8reV3vpB0Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/j/1YBaEWRgWeaPCLmHE4ZA/queda-helicoptero.gif"
+          "updatedAt": "2026-12-07T09:23:55.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/ATloGSIZKgulg-mhsfibndKCuL8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/G/WUHktqQkC9hhpYEa6X8Q/foto-1200x800-preta.png"
         },
         {
           "clusterId": "1c97d2c7290c8710",
@@ -545,260 +392,24 @@
       ]
     },
     {
-      "slug": "acidente-de-transito",
-      "label": "Acidente de trânsito",
-      "stories": [
-        {
-          "clusterId": "d18495c930944405",
-          "slug": "b9b680cc89cb5b4d",
-          "titulo": "Corretor de imóveis de luxo morre em acidente de moto na Grande Fortaleza",
-          "resumo": "Rennê Rolim, de 31 anos, morreu em acidente de motocicleta na CE-040, em Cascavel, na Região Metropolitana de Fortaleza. Dois amigos dele ficaram feridos e foram socorridos. O corretor trabalhava em um condomínio de luxo no Eusébio, onde morava. O acidente ocorreu em domingo.",
-          "porQueImporta": "O incidente destaca os riscos de condução de motocicletas de altas cilindradas em vias públicas.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/06/corretor-de-imoveis-de-luxo-morre-em-acidente-de-moto-na-grande-fortaleza-outros-dois-ficam-feridos.ghtml"
-            },
-            {
-              "name": "Metrópoles",
-              "url": "https://www.metropoles.com/brasil/corretor-de-imoveis-de-luxo-morre-em-acidente-entre-motos-no-ceara"
-            }
-          ],
-          "updatedAt": "2026-12-06T22:37:32.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/D7ff6TLo4SH4CUa0hTsGAGHLvEA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/V/LOadOoTAqAXnATBpIW7Q/renne-rolim2.jpg"
-        },
-        {
-          "clusterId": "8212231bc6bf2395",
-          "slug": "22d6fa76516df29c",
-          "titulo": "Carreta com peixes tomba na RJ-186, deixando dois mortos",
-          "resumo": "Uma carreta carregada de peixes tombou em uma curva da RJ-186, no distrito de São Pedro, em Santo Antônio de Pádua, resultando na morte de dois trabalhadores. As vítimas, Sean Felipe da Silva, 34, e Antônio Sérgio Neves, 55, eram colegas de trabalho. A carreta partiu de Pirapetinga, MG, em direção a Santo Antônio de Pádua. Equipes do Corpo de Bombeiros do Rio de Janeiro e de Minas Gerais atenderam ao local.",
-          "porQueImporta": "O acidente destaca os riscos de transporte de cargas pesadas em estradas de difícil acesso.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/06/acidente-com-carreta-carregada-de-peixes-deixa-dois-mortos-na-rj-186-em-santo-antonio-de-padua.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-07T00:07:11.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/RA3_2CK4hYLn2A7avU3yN_I_X8Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/Q/XvKgwVTGKxPjPnm6IJlg/dois-ocupantes-de-carreta-morrem-apos-veiculo-tombar-na-rj-138-em-santo-antonio-de-padua.png"
-        },
-        {
-          "clusterId": "022a0386f6318383",
-          "slug": "cd67c051480e09d9",
-          "titulo": "Carro fica preso no fundo de carreta após batida na BA",
-          "resumo": "Um carro ficou preso no fundo de uma carreta na BR‑116, entre Serrinha e Santa Bárbara, em Feira de Santana. O acidente ocorreu quando outra carreta atingiu o fundo do veículo, empurrando-o para frente. Apenas o motorista, identificado como João, ficou ferido e sobreviveu. O local gerou congestionamento em ambos os sentidos da via.",
-          "porQueImporta": "O incidente demonstra risco de acidentes graves em trechos de rodovias com tráfego intenso.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/06/acidente-com-ferido-na-bahia.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T23:54:27.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/Kdc33k1CgntyOG2rfSEmC_BCEG8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/3/IA0BXYTACt1X7BTHpkUg/acidente-aconteceu-em-trecho-da-ba-262-no-sudoeste-do-estado.-2026-12-06t203034.943.jpg"
-        },
-        {
-          "clusterId": "5a7b2b193dc5de06",
-          "slug": "97622205ae7ceb7b",
-          "titulo": "Jogador de futebol Pedro Severino recupera-se após grave acidente de trânsito",
-          "resumo": "O jogador de futebol Pedro Severino, de 21 anos, passou por quatro cirurgias e 96 dias de internação após um acidente de trânsito que quase o tirou da vida. Ele voltou a treinar em campo e segue uma rotina intensa de reabilitação. Em entrevista ao Fantástico, Pedro falou sobre os desafios da recuperação e seu objetivo de voltar a jogar com os amigos.",
-          "porQueImporta": "A recuperação demonstra a possibilidade de retorno à atividade esportiva mesmo após lesões graves.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/fantastico/noticia/2026/12/06/a-gente-ja-estava-preparando-aonde-seria-o-velorio-a-recuperacao-de-pedro-severino-apos-grave-acidente.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T23:48:29.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/dT_sPhwPr4RsvHJPCGh7CnfFiek=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/I/ANohfuREaThUbMONSJHQ/videoframe-2223767.png"
-        },
-        {
-          "clusterId": "cc4c037da8b116be",
-          "slug": "c6762dd84cce785f",
-          "titulo": "Acidente de picape e caminhão resulta em duas mortes",
-          "resumo": "Um jovem de 20 anos e um adolescente de 15 morreram após uma picape bater em um caminhão e se partir ao meio nas proximidades do distrito de Planalto Verde, em Caiapônia. O acidente ocorreu no quilômetro 20 da GO‑220, quando o caminhão trafegava de Caiapônia a Montividiu. Imagens mostram a picape em chamas e o para‑choque do caminhão destruído.",
-          "porQueImporta": "O incidente destaca a gravidade de colisões em rodovias estaduais e a necessidade de fiscalização de segurança viária.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/go/goias/transito/noticia/2026/12/06/jovem-e-adolescente-morrem-apos-picape-se-partir-ao-meio-em-batida-contra-caminhao.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T23:18:09.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/NnVfX0S2v7wRFys-hY8dNizgQio=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/a/QJj0YWRuiMDzJprc894g/co-57-.jpg"
-        },
-        {
-          "clusterId": "cb02de73867dc7f9",
-          "slug": "cd592596a6ad237a",
-          "titulo": "Homem deita na BR-365 e é atropelado, outro morre ao tentar socorrê-lo",
-          "resumo": "Na madrugada de domingo, em Montes Claros, um homem caiu na BR-365 e foi atropelado. Um segundo motorista tentou socorrê-lo e acabou morrendo. A Polícia Rodoviária Federal informou que um dos motoristas havia ingerido bebida alcoólica.",
-          "porQueImporta": "O acidente resultou em duas mortes, destacando os riscos de dirigir sob influência de álcool.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "Metrópoles",
-              "url": "https://www.metropoles.com/minas-gerais/mg-homem-deita-na-br-365-e-atropelado-e-outro-morre-ao-tentar-socorre-lo"
-            }
-          ],
-          "updatedAt": "2026-12-06T21:53:44.000Z",
-          "imageUrl": "https://images.metroimg.com/2024/10/23102849/Compro-de-bombeiros-de-MG.jpg"
-        },
-        {
-          "clusterId": "41add70319b25f25",
-          "slug": "5212a3e7c317de9b",
-          "titulo": "Acidentes na BR-230 resultam em mortes e feridos",
-          "resumo": "Na BR-230, em São João do Araguaia, Pará, um acidente entre duas caminhonetes deixou três mortos, incluindo uma criança de três anos, e duas pessoas feridas. Em outro trecho da mesma rodovia, no sertão da Paraíba, um capotamento de uma caminhonete causou a morte de uma pessoa e feriu pelo menos três outros motoristas. Em ambos os casos, as autoridades policiais e equipes de socorro foram acionadas e as faixas da estrada foram interditadas para o trabalho de investigação.",
-          "porQueImporta": "Incidentes de trânsito em rodovias federais destacam a necessidade de atenção à segurança viária e à fiscalização de veículos.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/06/capotamento-deixa-uma-pessoa-morta-e-outras-feridas-na-br-230-no-sertao-da-pb.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T21:48:50.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/GtypwbcQOEk5Q1WHyF_VB1alju0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/r/f/cnMn0yTsSr9EQd7sNI1A/prf-1.png"
-        },
-        {
-          "clusterId": "d782cdc258d6160c",
-          "slug": "5cc9b6398fa07eed",
-          "titulo": "Incêndio em caminhão causa 26 mortes em túnel na China",
-          "resumo": "Um caminhão pegou fogo dentro de um túnel na província de Fujian, no sudeste da China, resultando em 26 mortes. O incêndio prendeu as pessoas dentro do túnel, muitas das quais estavam em veículos que seguiam atrás do caminhão em chamas. Quatro pessoas foram resgatadas com vida e encaminhadas ao hospital, mas não sobreviveram. A informação foi divulgada pela imprensa estatal chinesa.",
-          "porQueImporta": "O incidente destaca riscos de segurança em infraestrutura de transporte subterrânea.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mundo/noticia/2026/12/04/incendio-dentro-de-tunel-deixa-22-mortos-na-china.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-05T02:18:18.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/-K_56Ig9Fbx2uDH_XnkQpb5Tmuc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/v/p/WrtzTzRB6D5HIATHrd1A/2025-11-20t061512z-1639912283-rc2zzhakl1n5-rtrmadp-3-china-dailylife.jpg"
-        }
-      ]
-    },
-    {
-      "slug": "acidente",
-      "label": "Acidente",
-      "stories": [
-        {
-          "clusterId": "568006640a2a4283",
-          "slug": "4f6476616f8b2cdd",
-          "titulo": "Calçada desaba em Sumaré, SP, e engole mãe e filha de 2 anos",
-          "resumo": "Uma calçada em frente a uma padaria em Sumaré, SP, cede e engole uma mãe e sua filha de 2 anos, que estavam no colo, junto com um terceiro que estava próximo. O acidente foi registrado por câmera de segurança. A família desapareceu no buraco formado pelo desabamento.",
-          "porQueImporta": "O incidente destaca a necessidade de manutenção adequada de calçadas para evitar fatalidades.",
-          "categoria": "Acidente",
-          "categoriaSlug": "acidente",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/fantastico/noticia/2026/12/06/instinto-de-mae-mulher-protege-filha-de-2-anos-durante-queda-em-buraco-em-sp.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-07T00:20:21.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/pGsLeZHMlgoS5klEts0uBXUNXtI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/G/Aaww8fRqCYcDxLEBWd6Q/videoframe-4110492.png"
-        },
-        {
-          "clusterId": "04ef0ba5110a5ad2",
-          "slug": "3e388e6e71b469bd",
-          "titulo": "Casarão onde morou Cândido Portinari desaba parcialmente no Cosme Velho",
-          "resumo": "O casarão histórico que abrigou o pintor Cândido Portinari desabou parcialmente na madrugada de domingo na Rua Cosme Velho, no Rio de Janeiro. Técnicos da Defesa Civil confirmaram a queda de paredes centrais e parte do reboco da fachada lateral. O imóvel foi interditado por segurança, e o corredor lateral do prédio vizinho também foi isolado.",
-          "porQueImporta": "O incidente destaca a fragilidade de edifícios históricos e a necessidade de monitoramento e manutenção preventiva.",
-          "categoria": "Acidente",
-          "categoriaSlug": "acidente",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/06/casarao-onde-morou-candido-portinari-desaba-parcialmente-no-cosme-velho-na-zona-sul-do-rio.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T21:38:44.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/3vEPnCwbAGi9BFwX-EjsyB8qkV8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/r/OH2zOhTkO3EJgieoLGjA/imagem-cortada-82-.jpg"
-        }
-      ]
-    },
-    {
       "slug": "deslizamento",
       "label": "Deslizamento",
       "stories": [
         {
-          "clusterId": "15d5b5f9bf786491",
-          "slug": "76d1323aa0047c64",
-          "titulo": "Prefeitura entrega obra de contenção de encostas na Rocinha",
-          "resumo": "A prefeitura do Rio de Janeiro concluiu uma obra de contenção de encostas na Rocinha, na zona sul da cidade. A intervenção, que custou quase quatro milhões de reais, tem como objetivo reduzir o risco de deslizamentos e proteger as casas da região. A obra foi entregue após a moradora Jacione Marinho ter perdido quase tudo em sua residência devido a uma enxurrada em fevereiro. A gestão municipal estima que a reforma beneficiará cerca de mil moradores.",
-          "porQueImporta": "A obra visa prevenir futuros deslizamentos e proteger a comunidade vulnerável da Rocinha.",
+          "clusterId": "19eb22843d4e3827",
+          "slug": "e71779bca528d1b5",
+          "titulo": "Prefeitura entrega obra em encosta na Rocinha",
+          "resumo": "A prefeitura de Rio de Janeiro entregou obra de reforço em encosta da Rocinha, após risco de deslizamento. A intervenção custou quase quatro milhões de reais e pode beneficiar cerca de mil moradores. A obra foi concluída em fase de gestão municipal e visa reduzir o risco de deslizamento na área.",
+          "porQueImporta": "A obra aumenta a segurança de moradores em região de risco.",
           "categoria": "Deslizamento",
           "categoriaSlug": "deslizamento",
           "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/06/moradora-da-rocinha-ve-obra-de-contencao-ser-concluida-apos-perder-quase-tudo-em-temporal.ghtml"
-            },
             {
               "name": "CNN Brasil",
               "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/apos-risco-de-deslizamento-prefeitura-entrega-obra-em-encosta-na-rocinha/"
             }
           ],
-          "updatedAt": "2026-12-06T23:38:35.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/knejTfLCJrFu3w7XxNmBfiUr-2g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/3/OY9RSQRBSp3cwHt0gKPA/4799c1b5-078a-49d6-955d-3f2088af0633.jpeg"
-        }
-      ]
-    },
-    {
-      "slug": "tempestade",
-      "label": "Tempestade",
-      "stories": [
-        {
-          "clusterId": "358fcdd270187e9a",
-          "slug": "dcbbcec474f26ad7",
-          "titulo": "Etapa da Fórmula Truck é cancelada no RS após tempestade",
-          "resumo": "Ventos fortes arrancaram estruturas do autódromo de Porto Alegre, levando ao cancelamento da etapa da Fórmula Truck. A Defesa Civil alertou sobre fortes chuvas e granizo na região. Ainda não há informações sobre o estado de saúde dos feridos. O evento foi interrompido antes de iniciar a corrida.",
-          "porQueImporta": "O cancelamento afetou a programação esportiva e pode ter implicações econômicas e de segurança para os participantes e espectadores.",
-          "categoria": "Tempestade",
-          "categoriaSlug": "tempestade",
-          "sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/etapa-da-formula-truck-e-cancelada-no-rs-apos-tempestade-varrer-autodromo/"
-            }
-          ],
-          "updatedAt": "2026-12-06T23:23:28.000Z"
-        }
-      ]
-    },
-    {
-      "slug": "enchente",
-      "label": "Enchente",
-      "stories": [
-        {
-          "clusterId": "2ae249e8ea0041d6",
-          "slug": "1a01deb86028024c",
-          "titulo": "Chuva alaga supermercado em Americana",
-          "resumo": "A chuva deste domingo provocou alagamento na entrada e interior de uma unidade do supermercado São Vicente, em Americana, SP. A água acumulou no estabelecimento e na área de acesso. A assessoria informou que o atendimento não foi impactado e equipes já estavam limpando o local.",
-          "porQueImporta": "O alagamento pode comprometer a segurança e a operação de estabelecimentos comerciais.",
-          "categoria": "Enchente",
-          "categoriaSlug": "enchente",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/06/chuva-alaga-mercado-em-americana.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-06T22:49:30.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/FsDfuEUNkNxX0cPao80j_zqS7Zc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/e/DEJDBoQpaS3cKN99cnLQ/design-sem-nome-4-.png"
+          "updatedAt": "2026-12-06T23:38:35.000Z"
         }
       ]
     }
