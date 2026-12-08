@@ -1,15 +1,14 @@
 {
-  "ranAt": "2026-12-07T23:58:04.035Z",
-  "editionDate": "2026-12-07",
-  "hourUtc": 23,
-  "outcome": "not-generated",
-  "reason": "IA fora ou validação reprovou",
+  "ranAt": "2026-12-08T11:09:09.441Z",
+  "editionDate": "2026-12-08",
+  "hourUtc": 11,
+  "outcome": "generated",
+  "reason": "\"Acidentes e intempéries dominam o panorama, com fatalidades em rodovias e enchentes em diversas regiões\" (4 parágrafos)",
   "providers": [
     "groq",
     "cerebras"
   ],
   "attempts": [
-    "groq: reprovado — poucos parágrafos (1)",
-    "cerebras: erro — Error: cerebras 402: {\"message\":\"Payment required to access this resource. Visit your billing tab.\",\"type\":\"payment_requ"
+    "groq: ok"
   ]
 }
