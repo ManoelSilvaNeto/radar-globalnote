@@ -1,14 +1,9 @@
 {
-  "ranAt": "2026-12-08T11:09:09.441Z",
-  "editionDate": "2026-12-08",
-  "hourUtc": 11,
-  "outcome": "generated",
-  "reason": "\"Acidentes e intempéries dominam o panorama, com fatalidades em rodovias e enchentes em diversas regiões\" (4 parágrafos)",
-  "providers": [
-    "groq",
-    "cerebras"
-  ],
-  "attempts": [
-    "groq: ok"
-  ]
+  "ranAt": "2026-12-09T07:49:55.193Z",
+  "editionDate": "2026-12-09",
+  "hourUtc": 7,
+  "outcome": "skipped",
+  "reason": "fora da janela (7h < 11h UTC)",
+  "providers": [],
+  "attempts": []
 }
