@@ -1,14 +1,9 @@
 {
-  "ranAt": "2026-12-10T14:45:38.353Z",
-  "editionDate": "2026-12-10",
-  "hourUtc": 14,
-  "outcome": "generated",
-  "reason": "\"Acidentes e desastres marcam o dia com foco em infraestrutura e segurança\" (4 parágrafos)",
-  "providers": [
-    "groq",
-    "cerebras"
-  ],
-  "attempts": [
-    "groq: ok"
-  ]
+  "ranAt": "2026-12-11T07:45:23.573Z",
+  "editionDate": "2026-12-11",
+  "hourUtc": 7,
+  "outcome": "skipped",
+  "reason": "fora da janela (7h < 11h UTC)",
+  "providers": [],
+  "attempts": []
 }
