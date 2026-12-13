@@ -1,9 +1,14 @@
 {
-  "ranAt": "2026-12-13T07:00:27.331Z",
+  "ranAt": "2026-12-13T23:00:16.845Z",
   "editionDate": "2026-12-13",
-  "hourUtc": 7,
-  "outcome": "skipped",
-  "reason": "fora da janela (7h < 11h UTC)",
-  "providers": [],
-  "attempts": []
+  "hourUtc": 23,
+  "outcome": "generated",
+  "reason": "\"Acidentes e desastres dominam o cenário global, com destaque para transportes e eventos naturais\" (3 parágrafos)",
+  "providers": [
+    "groq",
+    "cerebras"
+  ],
+  "attempts": [
+    "groq: ok"
+  ]
 }
