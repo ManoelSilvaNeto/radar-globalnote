@@ -1,234 +1,298 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T04:29:17.974Z",
+  "generatedAt": "2026-12-16T15:36:22.469Z",
   "home": [
     {
-      "clusterId": "5769569d265ad122",
-      "slug": "ebcb3a03782599ee",
-      "titulo": "Explosão em mina de carvão deixa 18 mortos e 50 desaparecidos na Índia",
-      "resumo": "Uma explosão na Mina de Carvão Chinakuri nº 3, em Bengala Ocidental, resultou em 18 mortes confirmadas e deixou cerca de 50 trabalhadores presos no subsolo. O acidente ocorreu no domingo (13) e provocou acúmulo de gases tóxicos que dificultam os esforços de resgate. Autoridades e a operadora do local relataram que a operação de busca envolve a força aérea e equipes da agência nacional de resposta a emergências.",
-      "porQueImporta": "O incidente destaca riscos graves na mineração de carvão e a necessidade de medidas de segurança eficazes.",
+      "clusterId": "b8aff9f02f453f4f",
+      "slug": "d99444b2e9e65f76",
+      "titulo": "Onda de calor atinge Piauí com temperaturas 5°C acima da média",
+      "resumo": "Mapas do Inmet mostram que, entre 10 e 15 de dezembro, o Piauí registrou pelo menos cinco dias consecutivos com máximas térmicas 5°C ou mais acima da média climatológica. As anomalias térmicas atingiram valores entre 3°C e 7°C acima do padrão histórico, conforme a escala oficial do órgão. As manchas de calor, representadas em tons de laranja e vermelho, cobriram grande parte do estado.",
+      "porQueImporta": "O aumento de temperatura pode afetar a saúde pública e a produção agrícola.",
+      "categoria": "Tempestade",
+      "categoriaSlug": "tempestade",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/16/mapas-onda-de-calor-piaui.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-16T15:21:24.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/bZXI3aL2deL4_DpHT605zT8EVYY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/Z/QNKhYOQvuF4GmqEaeEyA/tempo-piaui.gif"
+    },
+    {
+      "clusterId": "3dc7b4d9ced1af07",
+      "slug": "0945197f33c88640",
+      "titulo": "Incêndio atinge campus da UFCG em Campina Grande",
+      "resumo": "Um incêndio atingiu o campus central da Universidade Federal de Campina Grande na manhã de quarta-feira. A suspeita inicial aponta que o fogo começou em estufas dentro do campus. Imagens mostram fumaça intensa próxima a uma área de mata. Até o momento, não há relatos de feridos.",
+      "porQueImporta": "O evento pode afetar a continuidade das atividades acadêmicas e a segurança dos estudantes e funcionários.",
+      "categoria": "Incêndio",
+      "categoriaSlug": "incendio",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/16/incendio-atinge-campus-da-ufcg-em-campina-grande.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-16T15:15:57.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/F7y2NCw1WxRxLKKPfzEGBflYd9Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/4/O9VJRrRHStIvpJ3Earjg/captura-de-tela-2026-12-16-122759-1-.png"
+    },
+    {
+      "clusterId": "e45794ce33700736",
+      "slug": "ba3475895754b7c2",
+      "titulo": "Escola Chicão evacuada após infiltração causada por chuvas em Mogi das Cruzes",
+      "resumo": "A escola Chicão, localizada em Mogi das Cruzes, foi evacuada após infiltração no piso causada pelas fortes chuvas da terça-feira (15). A Defesa Civil determinou a evacuação e não houve feridos. Um engenheiro da Fundação para o Desenvolvimento da Educação está avaliando as condições estruturais do prédio. A entrada e a permanência dos alunos serão retomadas após a conclusão do laudo técnico.",
+      "porQueImporta": "A evacuação demonstra a necessidade de monitorar a segurança de edificações escolares diante de eventos climáticos extremos.",
+      "categoria": "Enchente",
+      "categoriaSlug": "enchente",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/16/escola-chicao-e-evacuada-apos-infiltracao-no-piso-causada-pelas-chuvas-em-mogi-das-cruzes.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-16T15:12:49.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/G6tt0FysQYy4Y6MvXOpurAW4epI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/f/L4SeHnRFqLoVnBBjUiLg/g1-minimo-1554x850.jpg"
+    },
+    {
+      "clusterId": "465b9f2d928d3b69",
+      "slug": "52eb66885184f5da",
+      "titulo": "STJ determina prisão de responsáveis por explosão em fábrica clandestina de fogos de artifício",
+      "resumo": "O Superior Tribunal de Justiça ordenou a prisão de quatro condenados pela explosão de uma fábrica clandestina de fogos de artifício em Santo Antônio de Jesus, que causou 64 mortes. Os réus receberam penas de 10 anos e seis meses de prisão, mas tentaram evitar o cumprimento da sentença. A decisão atende a pedidos do Ministério Público do Estado da Bahia e do Ministério Público Federal.",
+      "porQueImporta": "Reforça a responsabilização criminal em acidentes de trabalho de grande escala.",
       "categoria": "Explosão",
       "categoriaSlug": "explosao",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/14/explosao-em-mina-de-carvao-na-india.ghtml"
+          "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/16/stj-determina-prisao-de-responsaveis-por-tragedia-que-matou-64-pessoas-na-bahia.ghtml"
         }
       ],
-      "updatedAt": "2026-12-16T03:48:51.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/t1iKag-IWra2kHxCsu7ghsjdO8o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/2/S0FDLcRhCvLqUkIAkuCQ/2026-12-14t044355z-1134856562-rc2g7pa7iq2l-rtrmadp-3-india-blast-mine.jpg"
+      "updatedAt": "2026-12-16T15:08:34.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/EEHohqxQYau4LpxuL2oXlSD92To=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/W/lMkplZS36E6wW6Gn5ugQ/explosao.png"
     },
     {
-      "clusterId": "4170ac54c7518bb0",
-      "slug": "0e5fa7502a3c13ee",
-      "titulo": "Incêndio no Parque da Aclimação causado por queda de fio energizado",
-      "resumo": "Um fio energizado caiu sobre uma válvula da Comgás, provocando incêndio no Parque da Aclimação. O fogo atingiu a área, mas não houve registro de vítimas. As autoridades investigam a origem do incidente.",
-      "porQueImporta": "O incêndio pode representar risco à segurança pública e ao meio ambiente urbano.",
-      "categoria": "Incêndio",
-      "categoriaSlug": "incendio",
+      "clusterId": "b792884442af9260",
+      "slug": "ecf64965c46fc0cd",
+      "titulo": "Vale adota medidas de segurança em barragens",
+      "resumo": "A Vale mantém monitoramento 24 horas das barragens, executa obras de reforço e realiza simulados com a Defesa Civil para preparar as comunidades vizinhas a possíveis emergências.",
+      "porQueImporta": "Garantir a segurança das barragens evita riscos de rompimento e protege populações próximas.",
+      "categoria": "Geral",
+      "categoriaSlug": "geral",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/branded-content/nacional/conheca-as-medidas-adotadas-pela-vale-para-a-seguranca-das-barragens/"
+        }
+      ],
+      "updatedAt": "2026-12-16T15:08:22.000Z"
+    },
+    {
+      "clusterId": "e2b11f242a8b588b",
+      "slug": "07f92c256fe89e11",
+      "titulo": "Santarém investiga três mortes por intoxicação de fumaça de queimadas",
+      "resumo": "O município de Santarém, no Pará, registrou três óbitos atribuídos à intoxicação por fumaça de queimadas. O boletim epidemiológico indica 860 atendimentos médicos por sintomas relacionados à fumaça. A investigação está em andamento para confirmar as causas e a extensão do problema.",
+      "porQueImporta": "A ocorrência destaca os riscos à saúde pública associados à fumaça de queimadas em áreas urbanas.",
+      "categoria": "Geral",
+      "categoriaSlug": "geral",
       "sources": [
         {
           "name": "Metrópoles",
-          "url": "https://www.metropoles.com/sao-paulo/cabo-energizado-partido-provoca-incendio-que-atinge-parque-da-aclimacao"
+          "url": "https://www.metropoles.com/brasil/santarem-pa-investiga-3-mortes-por-intoxicacao-por-fumaca-de-queimadas"
         }
       ],
-      "updatedAt": "2026-12-16T03:18:13.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/12/incendio-parque-aclimacao-sp-comgas-enel.jpeg"
+      "updatedAt": "2026-12-16T14:56:24.000Z",
+      "imageUrl": "https://images.metroimg.com/2026/12/mpf-cobra-decisao-urgente-contra-queimadas-no-para-apos-2a-morte-por-fumaca.jpg"
     },
     {
-      "clusterId": "c378b61e9d52468c",
-      "slug": "72ba121ca810c1bf",
-      "titulo": "Defesa Civil em SP emite 229 alertas de chuva em novembro de 2026",
-      "resumo": "Em novembro de 2026, a Defesa Civil do Estado de São Paulo registrou 229 alertas de chuva, um aumento de 1.172% em relação ao mesmo mês de 2025, quando foram emitidos apenas 18 alertas. O número elevado reflete a intensificação das precipitações na região. As autoridades continuam monitorando as condições meteorológicas para garantir a segurança da população.",
-      "porQueImporta": "O aumento expressivo nos alertas indica um risco maior de inundações e deslizamentos, exigindo atenção das autoridades e da população.",
+      "clusterId": "63b275e06f75b0ce",
+      "slug": "2a4e0e299eb0f746",
+      "titulo": "São Paulo registra 11 pontos de alagamento intransitável após 2h de chuva",
+      "resumo": "Em duas horas de chuva intensa, o Centro de Gerenciamento de Emergências Climáticas registrou 11 pontos de alagamento que ficaram intransitáveis. O órgão contabilizou ao menos 24 alagamentos em toda a cidade. Devido ao volume de água, São Paulo foi colocado em estado de atenção.",
+      "porQueImporta": "O aumento de alagamentos pode comprometer a mobilidade urbana e a segurança dos moradores.",
       "categoria": "Enchente",
       "categoriaSlug": "enchente",
       "sources": [
         {
           "name": "Metrópoles",
-          "url": "https://www.metropoles.com/sao-paulo/chuvas-alertas-da-defesa-civil-em-sp-crescem-1-172-em-novembro-de-2026"
+          "url": "https://www.metropoles.com/sao-paulo/em-2h-de-chuva-sp-registra-mais-de-10-pontos-de-alagamentos-intransitaveis"
         }
       ],
-      "updatedAt": "2026-12-16T02:20:21.000Z",
-      "imageUrl": "https://images.metroimg.com/2025/02/02202952/Alerta-Severo.png"
+      "updatedAt": "2026-12-16T14:47:41.000Z",
+      "imageUrl": "https://images.metroimg.com/80db9df6-5.jpg"
     },
     {
-      "clusterId": "2c087bbe3a434d0c",
-      "slug": "e9fd21f2663b8a26",
-      "titulo": "Motociclista que atropelou e matou agente da PRF em blitz no Paraná é preso",
-      "resumo": "Um motociclista foi preso após atropelar e matar um agente da PRF durante uma blitz de controle de embriaguez ao volante no Paraná. O incidente ocorreu no sábado, 12, quando o motociclista desobedeceu a ordem de parada. O agente da PRF foi fatalmente ferido no local. As autoridades prenderam o motociclista no mesmo dia.",
-      "porQueImporta": "O caso destaca a gravidade de desobediência a autoridades e os riscos associados ao consumo de álcool ao dirigir.",
+      "clusterId": "7e899e73878bcd54",
+      "slug": "8fea6cef6cd940bc",
+      "titulo": "Carro capota e interdita trecho da Rodovia Raposo Tavares em Sorocaba",
+      "resumo": "Um veículo capotou na manhã de quarta-feira, 16, no quilômetro 102 da Rodovia Raposo Tavares, em Sorocaba, e bloqueou parte da pista marginal. O motorista sofreu ferimentos moderados e foi socorrido, sendo levado ao hospital. A concessionária responsável pelo trecho registrou o acidente por volta das 8h23, sentido capital. O incidente causou estragos visíveis na via, conforme vídeo captado por transeuntes.",
+      "porQueImporta": "O acidente interrompeu o tráfego na rodovia, afetando a mobilidade local e exigindo intervenção das autoridades de trânsito.",
       "categoria": "Acidente de trânsito",
       "categoriaSlug": "acidente-de-transito",
       "sources": [
         {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/distrito-federal/na-mira/motociclista-que-atropelou-e-matou-agente-da-prf-em-blitz-no-parana-e-preso"
+          "name": "G1",
+          "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/16/carro-capota-pista-marginal-da-raposo-tavares-em-sorocaba.ghtml"
         }
       ],
-      "updatedAt": "2026-12-16T02:06:27.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/12/anderson-kremer.jpg"
+      "updatedAt": "2026-12-16T14:33:17.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/F5d6jfuRxCFL-abW5NvKUaX_9Gw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/Z/J4uUSCRtar0OXZkMFBTA/carro-20-.jpg"
     },
     {
-      "clusterId": "8068d91759c1bb3b",
-      "slug": "22232af131fa91e4",
-      "titulo": "Sobreviventes de naufrágio no RS são transferidos para SC",
-      "resumo": "Pacientes internados no Hospital de Tramandaí foram levados a unidades de saúde em Itajaí e Brusque, enquanto dois receberam alta. As buscas pelos 15 desaparecidos continuam.",
-      "porQueImporta": "A transferência de sobreviventes demonstra a resposta médica imediata a um desastre marítimo que ainda tem vítimas desaparecidas.",
-      "categoria": "Naufrágio",
-      "categoriaSlug": "naufragio",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sul/sobreviventes-de-naufragio-no-rs-sao-transferidos-para-sc/"
-        }
-      ],
-      "updatedAt": "2026-12-16T01:18:46.000Z"
-    },
-    {
-      "clusterId": "a7102f6bda2465c0",
-      "slug": "1eef4554a29e2503",
-      "titulo": "Após calor de 40°C, Rio tem pancadas de chuva e mudança de tempo",
-      "resumo": "Chuva forte também provocou alagamentos em cidades da Baixada Fluminense",
-      "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-      "categoria": "Geral",
-      "categoriaSlug": "geral",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/apos-calor-de-40c-rio-tem-pancadas-de-chuva-e-mudanca-de-tempo/"
-        }
-      ],
-      "updatedAt": "2026-12-16T01:16:33.000Z"
-    },
-    {
-      "clusterId": "3eacaa19f7068b0c",
-      "slug": "7a3a72a26f03bd68",
-      "titulo": "Explosão em residência em Midwest City, Oklahoma",
-      "resumo": "Bombeiros registraram uma explosão durante o combate a incêndio em uma casa em Midwest City, Oklahoma. A explosão deixou a residência totalmente destruída, mas não houve feridos entre moradores ou bombeiros. A prefeitura não registrou vítimas. O incidente foi documentado em vídeo pelos bombeiros.",
-      "porQueImporta": "O evento demonstra a gravidade de explosões domésticas e a eficácia das equipes de combate a incêndio em evitar feridos.",
-      "categoria": "Explosão",
-      "categoriaSlug": "explosao",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/video-bombeiros-gravam-explosao-durante-combate-a-incendio-em-casa-nos-eua/"
-        }
-      ],
-      "updatedAt": "2026-12-15T21:05:42.000Z"
-    },
-    {
-      "clusterId": "234f6f26724d6f65",
-      "slug": "fb660ca85f531485",
-      "titulo": "Influenciador mexicano é morto a tiros durante transmissão ao vivo em loja",
-      "resumo": "O influenciador e empresário mexicano Carlos Aguilar foi baleado e morto enquanto fazia uma transmissão ao vivo anunciando promoção de bonés em sua loja no Estado de Guanajuato. O ataque ocorreu durante a live, que era exibida em plataformas como TikTok. A morte faz parte de uma série de ataques a criadores de conteúdo no país, onde personalidades das redes sociais têm se tornado cada vez mais alvos de violência armada.",
-      "porQueImporta": "O caso destaca o crescente risco de violência armada contra influenciadores digitais no México.",
+      "clusterId": "73cfc08d38070983",
+      "slug": "68f3520c1279bce7",
+      "titulo": "Onda de calor na Bahia estende aviso meteorológico",
+      "resumo": "O Instituto Nacional de Meteorologia (Inmet) prolongou o aviso de calor para 104 cidades da Bahia até a noite de quinta-feira. A extensão cobre regiões do norte, sudoeste e oeste do estado, incluindo Barreiras, Xique-Xique, Luís Eduardo Magalhães e municípios da Chapada Diamantina. O aviso anterior previa fim dos efeitos na quarta-feira.",
+      "porQueImporta": "A extensão do aviso indica persistência de temperaturas extremas, exigindo atenção às medidas de saúde e segurança pública.",
       "categoria": "Geral",
       "categoriaSlug": "geral",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/14/influenciador-e-morto-a-tiros-durante-transmissao-ao-vivo-enquanto-anunciava-promocao-de-bones.ghtml"
+          "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/onda-de-calor-na-bahia.ghtml"
         }
       ],
-      "updatedAt": "2026-12-14T22:32:36.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/lGqypWw-aeJ0gOEe9J5eE_-kyhc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/U/DVqYDqSom0vZi6jGOD3w/asesinana-a-generador-de-contenido-carlos-aguilar-leon-el-seras-durante-transmision-en-vivo-en-irapuato-f4f747ee-761c-45af-9b39-549b1dd5df22-medialjnimgndimage-fullsize.webp"
+      "updatedAt": "2026-12-16T14:30:34.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/Uhl6-iyGdQ85qI2tSKIjneI2DWM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/7/v5sXkVSmCLMHHgtBmefg/foto-1-golpista-28-.png"
     },
     {
-      "clusterId": "da95c375cb794bcd",
-      "slug": "2719679c2deb1b8b",
-      "titulo": "Explosões em fábrica de munições na Sérvia deixam 14 mortos",
-      "resumo": "Explosões em uma fábrica de explosivos na Sérvia mataram 14 pessoas e feriram mais de 1.700, além de danificar centenas de residências próximas a Belgrado. A fábrica, administrada por uma empresa estatal de munições, ainda não tem causa definida, e as autoridades não descartam sabotagem. O governo reforçou a segurança em instalações industriais e de defesa do país.",
-      "porQueImporta": "O incidente representa um grave risco à segurança pública e à estabilidade regional.",
-      "categoria": "Explosão",
-      "categoriaSlug": "explosao",
+      "clusterId": "697eb7770e4787b7",
+      "slug": "1fcfa163bfa2f1b1",
+      "titulo": "Cantor morre após cair de moto na BR-163 em MT",
+      "resumo": "Matheus Lacerda, cantor de 28 anos, morreu depois de cair de motocicleta na BR-163, em Sorriso, Mato Grosso. O acidente ocorreu na madrugada de quarta-feira, 16, a 420 km de Cuiabá. Equipes de resgate da concessionária e do Corpo de Bombeiros confirmaram a morte no local.",
+      "porQueImporta": "O falecimento de um artista local destaca a importância da segurança viária em rodovias de longa distância.",
+      "categoria": "Acidente de trânsito",
+      "categoriaSlug": "acidente-de-transito",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/14/servia-explosao-reforca-seguranca-mortos-sobe-para-14.ghtml"
+          "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/16/cantor-morre-apos-cair-de-moto-na-br-163-em-mt.ghtml"
         }
       ],
-      "updatedAt": "2026-12-14T11:53:22.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/C4-HD__o18jxuWtaZz06uvCNlW0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/5/m8F849QOSib33cg4eS6Q/2026-12-14t104520z-747837013-rc2m7pa9085t-rtrmadp-3-serbia-blast-1-.jpg"
+      "updatedAt": "2026-12-16T14:25:56.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/t4-Mp23kAKyC7LPJOXXgsR6FUKM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/L/eIJsRJR9uiZbmO7XIx9Q/800421751-18638544424063067-8538722575825092763-n.jpg"
     }
   ],
   "categorias": [
-    {
-      "slug": "explosao",
-      "label": "Explosão",
-      "stories": [
-        {
-          "clusterId": "5769569d265ad122",
-          "slug": "ebcb3a03782599ee",
-          "titulo": "Explosão em mina de carvão deixa 18 mortos e 50 desaparecidos na Índia",
-          "resumo": "Uma explosão na Mina de Carvão Chinakuri nº 3, em Bengala Ocidental, resultou em 18 mortes confirmadas e deixou cerca de 50 trabalhadores presos no subsolo. O acidente ocorreu no domingo (13) e provocou acúmulo de gases tóxicos que dificultam os esforços de resgate. Autoridades e a operadora do local relataram que a operação de busca envolve a força aérea e equipes da agência nacional de resposta a emergências.",
-          "porQueImporta": "O incidente destaca riscos graves na mineração de carvão e a necessidade de medidas de segurança eficazes.",
-          "categoria": "Explosão",
-          "categoriaSlug": "explosao",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mundo/noticia/2026/12/14/explosao-em-mina-de-carvao-na-india.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-16T03:48:51.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/t1iKag-IWra2kHxCsu7ghsjdO8o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/2/S0FDLcRhCvLqUkIAkuCQ/2026-12-14t044355z-1134856562-rc2g7pa7iq2l-rtrmadp-3-india-blast-mine.jpg"
-        },
-        {
-          "clusterId": "3eacaa19f7068b0c",
-          "slug": "7a3a72a26f03bd68",
-          "titulo": "Explosão em residência em Midwest City, Oklahoma",
-          "resumo": "Bombeiros registraram uma explosão durante o combate a incêndio em uma casa em Midwest City, Oklahoma. A explosão deixou a residência totalmente destruída, mas não houve feridos entre moradores ou bombeiros. A prefeitura não registrou vítimas. O incidente foi documentado em vídeo pelos bombeiros.",
-          "porQueImporta": "O evento demonstra a gravidade de explosões domésticas e a eficácia das equipes de combate a incêndio em evitar feridos.",
-          "categoria": "Explosão",
-          "categoriaSlug": "explosao",
-          "sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://www.cnnbrasil.com.br/internacional/video-bombeiros-gravam-explosao-durante-combate-a-incendio-em-casa-nos-eua/"
-            }
-          ],
-          "updatedAt": "2026-12-15T21:05:42.000Z"
-        },
-        {
-          "clusterId": "da95c375cb794bcd",
-          "slug": "2719679c2deb1b8b",
-          "titulo": "Explosões em fábrica de munições na Sérvia deixam 14 mortos",
-          "resumo": "Explosões em uma fábrica de explosivos na Sérvia mataram 14 pessoas e feriram mais de 1.700, além de danificar centenas de residências próximas a Belgrado. A fábrica, administrada por uma empresa estatal de munições, ainda não tem causa definida, e as autoridades não descartam sabotagem. O governo reforçou a segurança em instalações industriais e de defesa do país.",
-          "porQueImporta": "O incidente representa um grave risco à segurança pública e à estabilidade regional.",
-          "categoria": "Explosão",
-          "categoriaSlug": "explosao",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mundo/noticia/2026/12/14/servia-explosao-reforca-seguranca-mortos-sobe-para-14.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-14T11:53:22.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/C4-HD__o18jxuWtaZz06uvCNlW0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/5/m8F849QOSib33cg4eS6Q/2026-12-14t104520z-747837013-rc2m7pa9085t-rtrmadp-3-serbia-blast-1-.jpg"
-        }
-      ]
-    },
     {
       "slug": "geral",
       "label": "Geral",
       "stories": [
         {
-          "clusterId": "a7102f6bda2465c0",
-          "slug": "1eef4554a29e2503",
-          "titulo": "Após calor de 40°C, Rio tem pancadas de chuva e mudança de tempo",
-          "resumo": "Chuva forte também provocou alagamentos em cidades da Baixada Fluminense",
+          "clusterId": "b792884442af9260",
+          "slug": "ecf64965c46fc0cd",
+          "titulo": "Vale adota medidas de segurança em barragens",
+          "resumo": "A Vale mantém monitoramento 24 horas das barragens, executa obras de reforço e realiza simulados com a Defesa Civil para preparar as comunidades vizinhas a possíveis emergências.",
+          "porQueImporta": "Garantir a segurança das barragens evita riscos de rompimento e protege populações próximas.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/branded-content/nacional/conheca-as-medidas-adotadas-pela-vale-para-a-seguranca-das-barragens/"
+            }
+          ],
+          "updatedAt": "2026-12-16T15:08:22.000Z"
+        },
+        {
+          "clusterId": "e2b11f242a8b588b",
+          "slug": "07f92c256fe89e11",
+          "titulo": "Santarém investiga três mortes por intoxicação de fumaça de queimadas",
+          "resumo": "O município de Santarém, no Pará, registrou três óbitos atribuídos à intoxicação por fumaça de queimadas. O boletim epidemiológico indica 860 atendimentos médicos por sintomas relacionados à fumaça. A investigação está em andamento para confirmar as causas e a extensão do problema.",
+          "porQueImporta": "A ocorrência destaca os riscos à saúde pública associados à fumaça de queimadas em áreas urbanas.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "Metrópoles",
+              "url": "https://www.metropoles.com/brasil/santarem-pa-investiga-3-mortes-por-intoxicacao-por-fumaca-de-queimadas"
+            }
+          ],
+          "updatedAt": "2026-12-16T14:56:24.000Z",
+          "imageUrl": "https://images.metroimg.com/2026/12/mpf-cobra-decisao-urgente-contra-queimadas-no-para-apos-2a-morte-por-fumaca.jpg"
+        },
+        {
+          "clusterId": "73cfc08d38070983",
+          "slug": "68f3520c1279bce7",
+          "titulo": "Onda de calor na Bahia estende aviso meteorológico",
+          "resumo": "O Instituto Nacional de Meteorologia (Inmet) prolongou o aviso de calor para 104 cidades da Bahia até a noite de quinta-feira. A extensão cobre regiões do norte, sudoeste e oeste do estado, incluindo Barreiras, Xique-Xique, Luís Eduardo Magalhães e municípios da Chapada Diamantina. O aviso anterior previa fim dos efeitos na quarta-feira.",
+          "porQueImporta": "A extensão do aviso indica persistência de temperaturas extremas, exigindo atenção às medidas de saúde e segurança pública.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/onda-de-calor-na-bahia.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-16T14:30:34.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/Uhl6-iyGdQ85qI2tSKIjneI2DWM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/7/v5sXkVSmCLMHHgtBmefg/foto-1-golpista-28-.png"
+        },
+        {
+          "clusterId": "e7e1e6f159183852",
+          "slug": "fc95a5522a9b2d28",
+          "titulo": "Qualidade do ar em Santarém volta ao nível ruim",
+          "resumo": "A qualidade do ar em Santarém, Pará, voltou a piorar, atingindo o nível \"ruim\" na manhã de quarta-feira (16). O índice caiu para 59 na terça-feira (15), mas a melhora durou pouco. A rede pública de saúde registrou 928 atendimentos por intoxicação por fumaça de queimadas e mantém três mortes sob análise epidemiológica.",
+          "porQueImporta": "A piora da qualidade do ar aumenta riscos à saúde pública na região.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/16/qualidade-do-ar-em-santarem-volta-ao-nivel-ruim-e-atendimentos-chegam-a-928.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-16T14:16:04.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/P0noILbJ027LPUFajCSC6upWmxs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/I/9U3t7GRxyQo9rBNBoP5A/whatsapp-image-2026-12-15-at-11.05.49.jpeg"
+        },
+        {
+          "clusterId": "1daf6f262913cf5d",
+          "slug": "6a6b49a5b581cca6",
+          "titulo": "Cidade de SP entra em estado de atenção para alagamentos nesta quarta (16)",
+          "resumo": "CGE emitiu alerta às 8h55 desta quarta-feira (16); previsão indica pancadas de chuva intermitentes e risco de enxurradas e transbordamento de córregos",
           "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
           "categoria": "Geral",
           "categoriaSlug": "geral",
           "sources": [
             {
               "name": "CNN Brasil",
-              "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/apos-calor-de-40c-rio-tem-pancadas-de-chuva-e-mudanca-de-tempo/"
+              "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/cidade-de-sp-entra-em-estado-de-atencao-para-alagamentos-nesta-quarta-16/"
             }
           ],
-          "updatedAt": "2026-12-16T01:16:33.000Z"
+          "updatedAt": "2026-12-16T13:00:32.000Z"
+        },
+        {
+          "clusterId": "3defa51ba5d132a1",
+          "slug": "53efce4578579afe",
+          "titulo": "EUA demitem controladores que deixaram torre antes de acidente aéreo fatal em NY",
+          "resumo": "Equipes de emergência trabalham no Aeroporto LaGuardia, no Queens, em Nova York, nos Estados Unidos, após um jato da Air Canada Express colidir com um caminhão dos bombeiros no dia 23 de março de 2026. Shannon Stapleton/Reuters Dois controladores de tráfego aéreo deixaram o trabalho antes do fim de seus turnos e não estavam na torre de controle do Aeroporto LaGuardia, em Nova York, no momento do acidente entre um avião da Air Canada Express e um caminhão de bombeiros, que matou o piloto e o copiloto da aeronave em março deste ano. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp A…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/mundo/noticia/2026/12/16/eua-demitem-controladores-que-deixaram-torre-antes-de-acidente-aereo-fatal-em-ny.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-16T05:10:30.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/YYhBY7P7FqrbscPg0RuEHC-vePc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/9/M70uJvTMKDAygMYAEjpw/2026-03-23t122623z-1162148051-rc2aakaz6p6m-rtrmadp-3-usa-crash-air-canada.avif"
+        },
+        {
+          "clusterId": "4d73f7cc05c7997a",
+          "slug": "aed59d8ab1b4344b",
+          "titulo": "Índia confirma 18 mortos após explosão em mina de carvão",
+          "resumo": "Operação de busca e salvamento de pelo menos 50 mineiros na Índia Sahiba Chawdhary/Reuters O número de mortos em uma explosão no leste da Índia, que deixou pelo menos 50 mineiros presos no subsolo, subiu para 18 nesta quarta-feira, segundo autoridades. O acidente pode ser a pior tragédia em uma mina de carvão no país em duas décadas. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Multidões se reuniram perto da mina e ao longo da estrada que dá acesso ao local. Familiares angustiados aguardavam notícias dos trabalhadores desaparecidos e acompanhavam a passagem de ambulâncias que…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/mundo/noticia/2026/12/16/india-explosao-em-mina-de-carvao.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-16T03:48:51.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/tBNjZMxdDX92PotjzmAc-hIFJWE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/2/CFRIUBQo2h3LR885XCsA/2026-12-15t132458z-963389828-rc268pa4u5xl-rtrmadp-3-india-blast-mine.jpg"
         },
         {
           "clusterId": "234f6f26724d6f65",
@@ -250,48 +314,42 @@
       ]
     },
     {
-      "slug": "incendio",
-      "label": "Incêndio",
-      "stories": [
-        {
-          "clusterId": "4170ac54c7518bb0",
-          "slug": "0e5fa7502a3c13ee",
-          "titulo": "Incêndio no Parque da Aclimação causado por queda de fio energizado",
-          "resumo": "Um fio energizado caiu sobre uma válvula da Comgás, provocando incêndio no Parque da Aclimação. O fogo atingiu a área, mas não houve registro de vítimas. As autoridades investigam a origem do incidente.",
-          "porQueImporta": "O incêndio pode representar risco à segurança pública e ao meio ambiente urbano.",
-          "categoria": "Incêndio",
-          "categoriaSlug": "incendio",
-          "sources": [
-            {
-              "name": "Metrópoles",
-              "url": "https://www.metropoles.com/sao-paulo/cabo-energizado-partido-provoca-incendio-que-atinge-parque-da-aclimacao"
-            }
-          ],
-          "updatedAt": "2026-12-16T03:18:13.000Z",
-          "imageUrl": "https://images.metroimg.com/2026/12/incendio-parque-aclimacao-sp-comgas-enel.jpeg"
-        }
-      ]
-    },
-    {
       "slug": "enchente",
       "label": "Enchente",
       "stories": [
         {
-          "clusterId": "c378b61e9d52468c",
-          "slug": "72ba121ca810c1bf",
-          "titulo": "Defesa Civil em SP emite 229 alertas de chuva em novembro de 2026",
-          "resumo": "Em novembro de 2026, a Defesa Civil do Estado de São Paulo registrou 229 alertas de chuva, um aumento de 1.172% em relação ao mesmo mês de 2025, quando foram emitidos apenas 18 alertas. O número elevado reflete a intensificação das precipitações na região. As autoridades continuam monitorando as condições meteorológicas para garantir a segurança da população.",
-          "porQueImporta": "O aumento expressivo nos alertas indica um risco maior de inundações e deslizamentos, exigindo atenção das autoridades e da população.",
+          "clusterId": "e45794ce33700736",
+          "slug": "ba3475895754b7c2",
+          "titulo": "Escola Chicão evacuada após infiltração causada por chuvas em Mogi das Cruzes",
+          "resumo": "A escola Chicão, localizada em Mogi das Cruzes, foi evacuada após infiltração no piso causada pelas fortes chuvas da terça-feira (15). A Defesa Civil determinou a evacuação e não houve feridos. Um engenheiro da Fundação para o Desenvolvimento da Educação está avaliando as condições estruturais do prédio. A entrada e a permanência dos alunos serão retomadas após a conclusão do laudo técnico.",
+          "porQueImporta": "A evacuação demonstra a necessidade de monitorar a segurança de edificações escolares diante de eventos climáticos extremos.",
+          "categoria": "Enchente",
+          "categoriaSlug": "enchente",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/16/escola-chicao-e-evacuada-apos-infiltracao-no-piso-causada-pelas-chuvas-em-mogi-das-cruzes.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-16T15:12:49.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/G6tt0FysQYy4Y6MvXOpurAW4epI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/f/L4SeHnRFqLoVnBBjUiLg/g1-minimo-1554x850.jpg"
+        },
+        {
+          "clusterId": "63b275e06f75b0ce",
+          "slug": "2a4e0e299eb0f746",
+          "titulo": "São Paulo registra 11 pontos de alagamento intransitável após 2h de chuva",
+          "resumo": "Em duas horas de chuva intensa, o Centro de Gerenciamento de Emergências Climáticas registrou 11 pontos de alagamento que ficaram intransitáveis. O órgão contabilizou ao menos 24 alagamentos em toda a cidade. Devido ao volume de água, São Paulo foi colocado em estado de atenção.",
+          "porQueImporta": "O aumento de alagamentos pode comprometer a mobilidade urbana e a segurança dos moradores.",
           "categoria": "Enchente",
           "categoriaSlug": "enchente",
           "sources": [
             {
               "name": "Metrópoles",
-              "url": "https://www.metropoles.com/sao-paulo/chuvas-alertas-da-defesa-civil-em-sp-crescem-1-172-em-novembro-de-2026"
+              "url": "https://www.metropoles.com/sao-paulo/em-2h-de-chuva-sp-registra-mais-de-10-pontos-de-alagamentos-intransitaveis"
             }
           ],
-          "updatedAt": "2026-12-16T02:20:21.000Z",
-          "imageUrl": "https://images.metroimg.com/2025/02/02202952/Alerta-Severo.png"
+          "updatedAt": "2026-12-16T14:47:41.000Z",
+          "imageUrl": "https://images.metroimg.com/80db9df6-5.jpg"
         }
       ]
     },
@@ -300,43 +358,129 @@
       "label": "Acidente de trânsito",
       "stories": [
         {
-          "clusterId": "2c087bbe3a434d0c",
-          "slug": "e9fd21f2663b8a26",
-          "titulo": "Motociclista que atropelou e matou agente da PRF em blitz no Paraná é preso",
-          "resumo": "Um motociclista foi preso após atropelar e matar um agente da PRF durante uma blitz de controle de embriaguez ao volante no Paraná. O incidente ocorreu no sábado, 12, quando o motociclista desobedeceu a ordem de parada. O agente da PRF foi fatalmente ferido no local. As autoridades prenderam o motociclista no mesmo dia.",
-          "porQueImporta": "O caso destaca a gravidade de desobediência a autoridades e os riscos associados ao consumo de álcool ao dirigir.",
+          "clusterId": "7e899e73878bcd54",
+          "slug": "8fea6cef6cd940bc",
+          "titulo": "Carro capota e interdita trecho da Rodovia Raposo Tavares em Sorocaba",
+          "resumo": "Um veículo capotou na manhã de quarta-feira, 16, no quilômetro 102 da Rodovia Raposo Tavares, em Sorocaba, e bloqueou parte da pista marginal. O motorista sofreu ferimentos moderados e foi socorrido, sendo levado ao hospital. A concessionária responsável pelo trecho registrou o acidente por volta das 8h23, sentido capital. O incidente causou estragos visíveis na via, conforme vídeo captado por transeuntes.",
+          "porQueImporta": "O acidente interrompeu o tráfego na rodovia, afetando a mobilidade local e exigindo intervenção das autoridades de trânsito.",
           "categoria": "Acidente de trânsito",
           "categoriaSlug": "acidente-de-transito",
           "sources": [
             {
-              "name": "Metrópoles",
-              "url": "https://www.metropoles.com/distrito-federal/na-mira/motociclista-que-atropelou-e-matou-agente-da-prf-em-blitz-no-parana-e-preso"
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/16/carro-capota-pista-marginal-da-raposo-tavares-em-sorocaba.ghtml"
             }
           ],
-          "updatedAt": "2026-12-16T02:06:27.000Z",
-          "imageUrl": "https://images.metroimg.com/2026/12/anderson-kremer.jpg"
+          "updatedAt": "2026-12-16T14:33:17.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/F5d6jfuRxCFL-abW5NvKUaX_9Gw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/Z/J4uUSCRtar0OXZkMFBTA/carro-20-.jpg"
+        },
+        {
+          "clusterId": "697eb7770e4787b7",
+          "slug": "1fcfa163bfa2f1b1",
+          "titulo": "Cantor morre após cair de moto na BR-163 em MT",
+          "resumo": "Matheus Lacerda, cantor de 28 anos, morreu depois de cair de motocicleta na BR-163, em Sorriso, Mato Grosso. O acidente ocorreu na madrugada de quarta-feira, 16, a 420 km de Cuiabá. Equipes de resgate da concessionária e do Corpo de Bombeiros confirmaram a morte no local.",
+          "porQueImporta": "O falecimento de um artista local destaca a importância da segurança viária em rodovias de longa distância.",
+          "categoria": "Acidente de trânsito",
+          "categoriaSlug": "acidente-de-transito",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/16/cantor-morre-apos-cair-de-moto-na-br-163-em-mt.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-16T14:25:56.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/t4-Mp23kAKyC7LPJOXXgsR6FUKM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/L/eIJsRJR9uiZbmO7XIx9Q/800421751-18638544424063067-8538722575825092763-n.jpg"
         }
       ]
     },
     {
-      "slug": "naufragio",
-      "label": "Naufrágio",
+      "slug": "tempestade",
+      "label": "Tempestade",
       "stories": [
         {
-          "clusterId": "8068d91759c1bb3b",
-          "slug": "22232af131fa91e4",
-          "titulo": "Sobreviventes de naufrágio no RS são transferidos para SC",
-          "resumo": "Pacientes internados no Hospital de Tramandaí foram levados a unidades de saúde em Itajaí e Brusque, enquanto dois receberam alta. As buscas pelos 15 desaparecidos continuam.",
-          "porQueImporta": "A transferência de sobreviventes demonstra a resposta médica imediata a um desastre marítimo que ainda tem vítimas desaparecidas.",
-          "categoria": "Naufrágio",
-          "categoriaSlug": "naufragio",
+          "clusterId": "b8aff9f02f453f4f",
+          "slug": "d99444b2e9e65f76",
+          "titulo": "Onda de calor atinge Piauí com temperaturas 5°C acima da média",
+          "resumo": "Mapas do Inmet mostram que, entre 10 e 15 de dezembro, o Piauí registrou pelo menos cinco dias consecutivos com máximas térmicas 5°C ou mais acima da média climatológica. As anomalias térmicas atingiram valores entre 3°C e 7°C acima do padrão histórico, conforme a escala oficial do órgão. As manchas de calor, representadas em tons de laranja e vermelho, cobriram grande parte do estado.",
+          "porQueImporta": "O aumento de temperatura pode afetar a saúde pública e a produção agrícola.",
+          "categoria": "Tempestade",
+          "categoriaSlug": "tempestade",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/16/mapas-onda-de-calor-piaui.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-16T15:21:24.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/bZXI3aL2deL4_DpHT605zT8EVYY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/Z/QNKhYOQvuF4GmqEaeEyA/tempo-piaui.gif"
+        }
+      ]
+    },
+    {
+      "slug": "incendio",
+      "label": "Incêndio",
+      "stories": [
+        {
+          "clusterId": "3dc7b4d9ced1af07",
+          "slug": "0945197f33c88640",
+          "titulo": "Incêndio atinge campus da UFCG em Campina Grande",
+          "resumo": "Um incêndio atingiu o campus central da Universidade Federal de Campina Grande na manhã de quarta-feira. A suspeita inicial aponta que o fogo começou em estufas dentro do campus. Imagens mostram fumaça intensa próxima a uma área de mata. Até o momento, não há relatos de feridos.",
+          "porQueImporta": "O evento pode afetar a continuidade das atividades acadêmicas e a segurança dos estudantes e funcionários.",
+          "categoria": "Incêndio",
+          "categoriaSlug": "incendio",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/16/incendio-atinge-campus-da-ufcg-em-campina-grande.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-16T15:15:57.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/F7y2NCw1WxRxLKKPfzEGBflYd9Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/4/O9VJRrRHStIvpJ3Earjg/captura-de-tela-2026-12-16-122759-1-.png"
+        }
+      ]
+    },
+    {
+      "slug": "explosao",
+      "label": "Explosão",
+      "stories": [
+        {
+          "clusterId": "465b9f2d928d3b69",
+          "slug": "52eb66885184f5da",
+          "titulo": "STJ determina prisão de responsáveis por explosão em fábrica clandestina de fogos de artifício",
+          "resumo": "O Superior Tribunal de Justiça ordenou a prisão de quatro condenados pela explosão de uma fábrica clandestina de fogos de artifício em Santo Antônio de Jesus, que causou 64 mortes. Os réus receberam penas de 10 anos e seis meses de prisão, mas tentaram evitar o cumprimento da sentença. A decisão atende a pedidos do Ministério Público do Estado da Bahia e do Ministério Público Federal.",
+          "porQueImporta": "Reforça a responsabilização criminal em acidentes de trabalho de grande escala.",
+          "categoria": "Explosão",
+          "categoriaSlug": "explosao",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/16/stj-determina-prisao-de-responsaveis-por-tragedia-que-matou-64-pessoas-na-bahia.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-16T15:08:34.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/EEHohqxQYau4LpxuL2oXlSD92To=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/W/lMkplZS36E6wW6Gn5ugQ/explosao.png"
+        }
+      ]
+    },
+    {
+      "slug": "acidente",
+      "label": "Acidente",
+      "stories": [
+        {
+          "clusterId": "b1cfbc540344914b",
+          "slug": "40815c2f7411b251",
+          "titulo": "Corredora morre durante maratona em Monterrey",
+          "resumo": "Uma corredora de 40 anos, Elena Paniagua, colapsou a cinco quilômetros da linha de chegada de uma maratona em Monterrey, México, e sofreu parada cardiorrespiratória. A morte foi atribuída às altas temperaturas do evento. A ocorrência foi registrada pela CNN Brasil.",
+          "porQueImporta": "O incidente destaca os riscos de saúde associados a competições esportivas em condições climáticas extremas.",
+          "categoria": "Acidente",
+          "categoriaSlug": "acidente",
           "sources": [
             {
               "name": "CNN Brasil",
-              "url": "https://www.cnnbrasil.com.br/nacional/sul/sobreviventes-de-naufragio-no-rs-sao-transferidos-para-sc/"
+              "url": "https://www.cnnbrasil.com.br/esportes/outros-esportes/tragedia-no-mexico-corredora-morre-durante-maratona-em-monterrey/"
             }
           ],
-          "updatedAt": "2026-12-16T01:18:46.000Z"
+          "updatedAt": "2026-12-16T12:09:40.000Z"
         }
       ]
     }
