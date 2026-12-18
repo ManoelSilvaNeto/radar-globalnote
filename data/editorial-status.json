@@ -1,14 +1,9 @@
 {
-  "ranAt": "2026-12-17T16:48:40.545Z",
-  "editionDate": "2026-12-17",
-  "hourUtc": 16,
-  "outcome": "generated",
-  "reason": "\"Incidências climáticas e acidentes de transporte marcam o dia\" (4 parágrafos)",
-  "providers": [
-    "groq",
-    "cerebras"
-  ],
-  "attempts": [
-    "groq: ok"
-  ]
+  "ranAt": "2026-12-18T07:00:05.044Z",
+  "editionDate": "2026-12-18",
+  "hourUtc": 7,
+  "outcome": "skipped",
+  "reason": "fora da janela (7h < 11h UTC)",
+  "providers": [],
+  "attempts": []
 }
