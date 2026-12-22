@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-12-22T17:05:36.480Z",
+  "ranAt": "2026-12-22T22:19:10.466Z",
   "editionDate": "2026-12-22",
-  "hourUtc": 17,
+  "hourUtc": 22,
   "outcome": "not-generated",
   "reason": "IA fora ou validação reprovou",
   "providers": [
@@ -9,7 +9,7 @@
     "cerebras"
   ],
   "attempts": [
-    "groq: erro — Error: groq 400: {\"error\":{\"message\":\"Generated JSON does not match the expected schema. Please adjust your prompt. See ",
+    "groq: erro — sem cota (429)",
     "cerebras: erro — Error: cerebras 402: {\"message\":\"Payment required to access this resource. Visit your billing tab.\",\"type\":\"payment_requ"
   ]
 }
