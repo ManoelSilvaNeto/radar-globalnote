@@ -1,356 +1,282 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T19:54:32.356Z",
+  "generatedAt": "2026-12-22T02:19:46.273Z",
   "home": [
     {
-      "clusterId": "f219285454b292f8",
-      "slug": "6443fff565994c90",
-      "titulo": "RJ registra 101 ocorrências relacionadas às chuvas desde a 0h deste domingo e emite novo alerta para esta segunda-feira",
-      "resumo": "Desde a meia-noite de domingo, o Estado do Rio de Janeiro registrou 101 ocorrências ligadas às chuvas, das quais 97 foram cortes de árvores e quatro foram deslizamentos e desabamentos. Na capital, os Bombeiros atenderam 57 chamados de corte de árvores. Os registros também ocorreram na Baixada Fluminense, Região Metropolitana, Região Serrana e Noroeste Fluminense.",
-      "porQueImporta": "A alta quantidade de incidentes indica risco aumentado à segurança pública e à infraestrutura urbana.",
-      "categoria": "Tempestade",
-      "categoriaSlug": "tempestade",
+      "clusterId": "45046e5f074e7437",
+      "slug": "91eaa95c4fcc0080",
+      "titulo": "Buscas por crianças desaparecidas após naufrágio no Rio Solimões são encerradas",
+      "resumo": "O Corpo de Bombeiros Militar do Amazonas encerrou as buscas por três crianças que desapareceram após o naufrágio de uma lancha no Rio Solimões, na zona rural de São Paulo de Olivença. O acidente ocorreu na quarta-feira (16) perto da comunidade ribeirinha de Boa Esperança, quando a embarcação transportava passageiros entre São Paulo de Olivença e Campo Alegre. As buscas foram concluídas no fim de semana, sem localizar os menores.",
+      "porQueImporta": "O encerramento das buscas indica que não há evidências de sobreviventes, afetando a comunidade local e a segurança nas rotas ribeirinhas.",
+      "categoria": "Naufrágio",
+      "categoriaSlug": "naufragio",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/21/rj-registra-101-ocorrencias-relacionadas-as-chuvas-desde-a-0h-deste-domingo-e-emite-novo-alerta-para-esta-segunda-feira.ghtml"
+          "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/21/buscas-por-criancas-desaparecidas-apos-naufragio-no-rio-solimoes-sao-encerradas-no-amazonas.ghtml"
         }
       ],
-      "updatedAt": "2026-12-21T19:43:40.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/s1d-VWTL9n-gqr8Oow5y-ZNV4Ec=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/G/TNAqlFTqWugR3aSyzN2g/imagem-cortada-2026-12-20t152504.475.jpg"
+      "updatedAt": "2026-12-22T01:42:33.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/GfqZpIgetuYn7EUqF3sRN5E1kfQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/S/ynWQLKSm2l2M3ia4jJnQ/buscas-por-desaparecidos-em-spo.png"
     },
     {
-      "clusterId": "f1b8842d6e69de41",
-      "slug": "ed9301ef6b459880",
-      "titulo": "Incêndio atinge mais de 130 hectares e mata três animais em fazenda no Piauí",
-      "resumo": "Um incêndio começou na madrugada de domingo, 20, em uma fazenda na localidade Marinheiros, em União, Piauí, e se espalhou por mais de 130 hectares. O fogo teria sido iniciado após a queima de uma roça em uma propriedade vizinha. Ventos fortes contribuíram para a propagação das chamas ao longo do dia. Três animais foram mortos pelo incêndio.",
-      "porQueImporta": "O fogo representa uma perda significativa de área agrícola e de vida animal, além de representar risco ambiental e econômico para a região.",
+      "clusterId": "3d6dd0f7482991b4",
+      "slug": "72d39af3b4efd2b5",
+      "titulo": "Mulher aguarda resgate de pé dentro de carro após acidente em SP",
+      "resumo": "Uma mulher ficou parada dentro de um carro que havia se virado de lado após perder o controle, em São Paulo. Ela relatou aos bombeiros que não sofreu ferimentos. Os socorristas retiraram a vítima do veículo sem danos. O incidente ocorreu em um local de trânsito na cidade.",
+      "porQueImporta": "O caso demonstra a importância da resposta rápida dos serviços de emergência em acidentes de trânsito.",
+      "categoria": "Acidente de trânsito",
+      "categoriaSlug": "acidente-de-transito",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/sao-paulo/mulher-aguarda-resgate-de-pe-dentro-de-carro-apos-acidente-em-sp"
+        }
+      ],
+      "updatedAt": "2026-12-22T01:36:13.000Z",
+      "imageUrl": "https://images.metroimg.com/2026/12/mulher-resgate-pe.jpg"
+    },
+    {
+      "clusterId": "8f3414a7602cd6ce",
+      "slug": "cd9fc1f471ebf009",
+      "titulo": "Incêndio atinge comunidade de Aninga, Parintins",
+      "resumo": "Um incêndio atingiu a comunidade de Aninga, nos arredores de Parintins, no interior do Amazonas, destruindo cerca de 500 mil metros quadrados de vegetação e ameaçando propriedades dos moradores. A chama também comprometeu uma ponte de madeira que dá acesso a uma pequena capela local. O Corpo de Bombeiros e a Defesa Civil continuam monitorando a área, enquanto os moradores permanecem em alerta.",
+      "porQueImporta": "O fogo representa risco à vida e à infraestrutura local, além de afetar o meio ambiente da região.",
       "categoria": "Incêndio florestal",
       "categoriaSlug": "incendio-florestal",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/21/incendio-mata-animais-fazenda-pi.ghtml"
+          "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/21/apos-fogo-atingir-comunidade-moradores-seguem-em-alerta-e-ponte-fica-comprometida-em-parintins.ghtml"
         }
       ],
-      "updatedAt": "2026-12-21T19:36:10.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/g2qLsDidejbj9NsJ7ruSzTHUuXM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/c/twbZriSziNqh5DFFyixQ/screenshot-140.png"
+      "updatedAt": "2026-12-22T01:20:37.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/tu9lVp1E8R6dV6341kgjSAWq4xA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/5/rcZKofTNaM5mnDxWmlBQ/20261220-130158.jpg.jpeg"
     },
     {
-      "clusterId": "4b105f42d8e99c6b",
-      "slug": "1d20664eb457d695",
-      "titulo": "Músico alegre e dedicado: quem era Rodolfo Sanches, que morreu após carro capotar no interior de SP",
-      "resumo": "Músico morre em capotamento de carro em estrada de Itobi Músico talentoso, engraçado e alegre. Assim, familiares e amigos descreveram Rodolfo Duarte Sanches, conhecido como \"Rody\", nas redes sociais. A morte do músico em um grave acidente comoveu a região de São João da Boa Vista (SP), neste domingo (20). Rodolfo morreu após o carro que dirigia capotar na estrada Vicinal Padre Gino Righetti, que liga Itobi a Vargem Grande do Sul (SP). 📱 Siga o g1 São Carlos e Araraquara no Instagram A vítima trabalhava como músico percussionista e era muito conhecido em cidades da região de São João. \"Que…",
-      "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-      "categoria": "Geral",
-      "categoriaSlug": "geral",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/21/musico-alegre-e-dedicado-quem-era-rodolfo-sanches-que-morreu-apos-carro-capotar-no-interior-de-sp.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-21T19:29:46.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/ZAQgyIkYZY_pkLOgse0d5a5k5ec=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/U/nAHHFeTEGvLBmIc4AbQA/tamanho-post-materia-24-.jpg"
-    },
-    {
-      "clusterId": "1c3ad6e67c85ece4",
-      "slug": "139f716ce8f87f3b",
-      "titulo": "Caminhão atinge casa e fiação elétrica em Cordeirópolis",
-      "resumo": "Um caminhão perdeu o controle na Avenida Aristeu Marcicano, atingindo uma casa e a fiação elétrica. O motorista foi socorrido e levado à UPA local. Não houve feridos. A avenida permanece interditada até a retirada do veículo e liberação segura do trânsito.",
-      "porQueImporta": "O acidente bloqueou uma via importante e pode causar interrupções no abastecimento elétrico da região.",
+      "clusterId": "9d4e0bd13a4ee592",
+      "slug": "7a47ed06881fa986",
+      "titulo": "Motorista embriagado invade ciclofaixa e mata vendedor ambulante em Guarujá",
+      "resumo": "Um motorista argentino de 29 anos foi preso após invadir a ciclovia de Guarujá e atropelar o vendedor ambulante Edinaldo Paulo da Silva, de 48 anos, que morreu no local. O impacto arremessou o homem por cima do muro de um prédio. Câmeras de monitoramento registraram o acidente. O veículo continha latas de bebidas e o condutor apresentava sinais de embriaguez.",
+      "porQueImporta": "O caso destaca a gravidade de dirigir embriagado em vias públicas e a necessidade de fiscalização adequada.",
       "categoria": "Acidente de trânsito",
       "categoriaSlug": "acidente-de-transito",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/21/acidente-com-caminhao-atinge-casa-fiacao-eletrica-e-interdita-avenida-em-cordeiropolis-fotos.ghtml"
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/motorista-embriagado-invade-ciclofaixa-atropela-e-mata-vendedor-ambulante-em-guaruja-no-litoral-paulista.ghtml"
         }
       ],
-      "updatedAt": "2026-12-21T19:27:07.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/nHP1XIS2KTYAqYiTBCuDDfQikeI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/s/xEHgOdTX27BJxGDAmk5A/whatsapp-image-2026-12-21-at-16.01.59.jpeg"
+      "updatedAt": "2026-12-22T01:11:00.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/WUPKTUDLcX3vKdS57AxCgf4kU1s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/c/gBW7CoTH2Bdr2XDuoTxg/globo-canal-4-20261221-2000-frame-114046.jpeg"
     },
     {
-      "clusterId": "5d718346b894e83b",
-      "slug": "2d8834a1798c131a",
-      "titulo": "Prédio comercial na Asa Sul evacuado após princípio de incêndio",
-      "resumo": "Um prédio comercial na Asa Sul, na 614 Sul, foi evacuado depois de um princípio de incêndio. Aproximadamente 300 pessoas tiveram que deixar o edifício. Duas pessoas foram levadas ao hospital por inalação de fumaça.",
-      "porQueImporta": "O incidente pode representar risco à segurança pública e à saúde dos ocupantes.",
-      "categoria": "Incêndio",
-      "categoriaSlug": "incendio",
+      "clusterId": "ec75f2c01b1bbc96",
+      "slug": "a7133a96b3239994",
+      "titulo": "Mato Grosso do Sul em emergência por enchentes",
+      "resumo": "Em Mato Grosso do Sul, 45 cidades estão em estado de emergência devido a enchentes que bloquearam 39 pontos de rodovias. A cheia do Rio Dourados inundou o bairro Navegantes, em Fátima do Sul, e deixou 76 moradores desabrigados. Uma mulher permanece desaparecida e barcos se tornaram o principal meio de transporte. Carregadeiras e caminhonetes foram usadas para transportar moradores e suprimentos.",
+      "porQueImporta": "A magnitude da inundação compromete a mobilidade e a segurança de milhares de pessoas na região.",
+      "categoria": "Enchente",
+      "categoriaSlug": "enchente",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/em-mato-grosso-do-sul-45-cidades-estao-em-emergencia-por-causa-das-enchentes.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-22T01:03:24.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/LKAewIdH1m92dYFtcEksYlhcl-w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/v/p3HeAkQhasBlBSSIXbyA/globo-canal-4-20261221-2000-frame-103935.jpeg"
+    },
+    {
+      "clusterId": "bfe5fc99fc8af4fc",
+      "slug": "215d520ef4c1517c",
+      "titulo": "Moradores do Rio de Janeiro sofrem com falta de luz mais de 48 horas após tempestade",
+      "resumo": "A tempestade que atingiu o Rio de Janeiro no sábado (19) derrubou árvores e causou danos em 251 locais, incluindo a destruição de oito carros em uma rua. Dois dias depois, moradores e comerciantes ainda enfrentam falta de energia elétrica, com relatos de 40 horas sem luz em um condomínio da Zona Norte. O calor intenso, próximo a 40°C, agrava a situação, prejudicando o comércio e dificultando o uso de equipamentos elétricos para tratamentos de saúde.",
+      "porQueImporta": "A interrupção prolongada de energia compromete a segurança, saúde e economia local durante um período de calor extremo.",
+      "categoria": "Tempestade",
+      "categoriaSlug": "tempestade",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/21/moradores-e-comerciantes-do-rio-ainda-sofrem-com-falta-de-luz-mais-de-48-horas-apos-temporal.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-22T00:46:51.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/kMqepqUAWCYV4Bj2640a1bPDghU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/x/09XrIzS7eNwDMhAn1qlg/globo-canal-4-20261221-2000-frame-103344.jpeg"
+    },
+    {
+      "clusterId": "c260bc783b7860b1",
+      "slug": "ef62b35c9b4afe64",
+      "titulo": "Dois homens ficam soterrados após desmoronamento de barranco durante obra em Maracanaú",
+      "resumo": "Dois homens ficaram soterrados por um desmoronamento de barranco durante uma obra de saneamento em Maracanaú, na Região Metropolitana de Fortaleza. A ocorrência foi registrada por volta das 16h. Um dos homens foi retirado por populares, enquanto o Corpo de Bombeiros Militar do Ceará continuava a trabalhar para resgatar o segundo. Até a publicação, a segunda vítima ainda não havia sido localizada.",
+      "porQueImporta": "O incidente destaca riscos de obras em áreas de risco e a necessidade de medidas de segurança adequadas.",
+      "categoria": "Deslizamento",
+      "categoriaSlug": "deslizamento",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/21/dois-homens-ficam-soterrados-apos-desmoronamento-de-barranco-durante-obra-na-grande-fortaleza.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-22T00:45:45.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/Ayp1zhPe4-J2NDiPNO-gymvgccQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/t/M9BkFRQIAv1FzFaRzGaw/caso-37-.jpg"
+    },
+    {
+      "clusterId": "eef104997e4901d0",
+      "slug": "cbd7229bf855fcf3",
+      "titulo": "Turista de 40 anos morre afogada em praia de Fernando de Noronha",
+      "resumo": "Uma turista de 40 anos se afogou enquanto tomava banho de mar na Praia do Cachorro, em Fernando de Noronha. Os bombeiros a socorreram, mas ela não resistiu. O incidente ocorreu durante a prática de banho de mar. Não há informações adicionais sobre causas ou circunstâncias.",
+      "porQueImporta": "O caso destaca os riscos de afogamento em praias, mesmo em locais turísticos conhecidos.",
+      "categoria": "Acidente aquático",
+      "categoriaSlug": "acidente-aquatico",
       "sources": [
         {
           "name": "Metrópoles",
-          "url": "https://www.metropoles.com/distrito-federal/predio-comercial-na-asa-sul-e-evacuado-apos-principio-de-incendio"
+          "url": "https://www.metropoles.com/sao-paulo/turista-de-40-anos-morre-afogada-em-praia-de-fernando-de-noronha"
         }
       ],
-      "updatedAt": "2026-12-21T19:23:51.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/12/cbmdf-incedio-asa-sul1.jpeg"
+      "updatedAt": "2026-12-22T00:01:38.000Z",
+      "imageUrl": "https://images.metroimg.com/2026/12/praia-cachorro-noronha.jpg"
     },
     {
-      "clusterId": "9a851ad0407e2563",
-      "slug": "a2e963005993a737",
-      "titulo": "IA recriará final da Sul-Americana entre Chapecoense e Atlético Nacional dez anos após tragédia",
-      "resumo": "Uma iniciativa de inteligência artificial irá simular a partida que nunca foi disputada entre Chapecoense e Atlético Nacional na Sul-Americana de 2016. O modelo usará dados dos elencos da época para gerar um jogo virtual. A simulação tem como objetivo arrecadar recursos para os familiares das vítimas do acidente aéreo que matou jogadores e membros da equipe da Chapecoense.",
-      "porQueImporta": "A ação visa apoiar financeiramente as famílias das vítimas do desastre aéreo.",
-      "categoria": "Acidente aéreo",
-      "categoriaSlug": "acidente-aereo",
-      "sources": [
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/esportes/futebol/chapecoense/ia-recriara-final-da-sul-americana-entre-chapecoense-e-atletico-nacional-dez-anos-apos-tragedia/"
-        }
-      ],
-      "updatedAt": "2026-12-21T19:16:37.000Z"
-    },
-    {
-      "clusterId": "8a7326fc8ef17137",
-      "slug": "805e2a998218c6c5",
-      "titulo": "Motociclista morre após bater na lateral de caminhão de coleta de lixo na BR-153",
-      "resumo": "Um motociclista de 54 anos, identificado como Francisco Pereira da Silva, morreu depois de colidir com a lateral de um caminhão de coleta de lixo no perímetro urbano da BR-153, em Araguaína, Tocantins. O acidente ocorreu quando o motociclista tentou fazer uma rotatória que dá acesso ao Distrito Agroindustrial. A vítima não resistiu aos ferimentos e faleceu no local.",
-      "porQueImporta": "O incidente destaca a importância da segurança viária em áreas de tráfego intenso e a necessidade de atenção ao manobrar em rotatórias.",
+      "clusterId": "5a83194b7dd4dc5b",
+      "slug": "ebe4daa96df32371",
+      "titulo": "Idoso morre após acidente de moto em Prado",
+      "resumo": "Um idoso de 76 anos perdeu o controle da motocicleta ao passar ao lado de um caminhão em Prado, no extremo sul da Bahia. Ele caiu e foi atropelado pelo caminhão. Foi socorrido pelo SAMU e levado à UPA de Prado, mas não resistiu aos ferimentos e morreu durante a cirurgia.",
+      "porQueImporta": "O caso destaca a importância da segurança no trânsito e os riscos de acidentes envolvendo motocicletas.",
       "categoria": "Acidente de trânsito",
       "categoriaSlug": "acidente-de-transito",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/to/tocantins/noticia/2026/12/21/motociclista-bate-na-lateral-de-caminhao-de-coleta-de-lixo-e-morre-na-br-153.ghtml"
+          "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/21/idoso-morre-em-acidente-de-moto-em-prado-no-extremo-sul-da-bahia.ghtml"
         }
       ],
-      "updatedAt": "2026-12-21T18:51:09.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/DgXR-qMfr55cbL9u01-pta1fO94=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/P/JAuuubQOAoUFcH89MZYQ/foto-e-montagem-vertical-2026-12-21t154805.937.jpg"
+      "updatedAt": "2026-12-21T23:52:41.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/zFfp_kIfWhH9fMFbQZN1o5KYLh4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/W/oWnfpfQlGhz94I2X2IDg/whatsapp-image-2026-12-21-at-20.49.53.jpeg"
     },
     {
-      "clusterId": "1b7bf437810e7458",
-      "slug": "7bf949b0aee3c996",
-      "titulo": "Mato Grosso do Sul mobiliza arrecadação de alimentos, água e colchões para famílias atingidas por chuvas",
-      "resumo": "O estado de Mato Grosso do Sul registrou 65 municípios afetados por fortes chuvas, resultando em alagamentos e enchentes. Campanhas de arrecadação foram lançadas para coletar cestas básicas, água potável, colchões, roupas de cama e produtos de higiene. As doações podem ser entregues em quartéis da Polícia Militar, destacamentos do Corpo de Bombeiros e pontos de coleta em Campo Grande e cidades do interior. O coordenador da Defesa Civil estadual, coronel Hugo Djan Leite, destacou a necessidade urgente desses itens.",
-      "porQueImporta": "A iniciativa visa atender às necessidades básicas das famílias afetadas, mitigando os impactos das chuvas.",
-      "categoria": "Enchente",
-      "categoriaSlug": "enchente",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/21/ms-arrecada-alimentos-agua-e-colchoes-para-familias-atingidas-pelas-chuvas-veja-como-ajudar.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-21T18:42:13.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/c9vOYt4F6RRe7DQyVUVSI6mmup4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/7/MBKpT7Tpu5PNAImYqSAQ/estrgos-ms.jpg"
-    },
-    {
-      "clusterId": "2c8afe8505a57d5b",
-      "slug": "fdc88a15656d107d",
-      "titulo": "Dois homens morrem e mulher fica ferida em acidente próximo à BR-226, em Timon",
-      "resumo": "Um acidente frontal entre duas motocicletas na Avenida Tiúba, próximo ao contorno rodoviário da BR-226, resultou na morte de Reginaldo da Conceição da Costa e Daniel de Brito Oliveira. Amanda Micaele da Silva Brito, esposa de Daniel, ficou gravemente ferida enquanto estava na garupa de uma das motos. O incidente ocorreu em Timon, no leste do Maranhão.",
-      "porQueImporta": "O acidente destaca a necessidade de atenção e segurança nas rodovias estaduais.",
+      "clusterId": "8e940d37679a3f12",
+      "slug": "6f83d9be3ef1361e",
+      "titulo": "Carro capota e deixa pessoa ferida na Via Dutra em Itatiaia",
+      "resumo": "Um veículo capotou na Via Dutra, km 322, em Itatiaia, no Rio de Janeiro, na tarde de segunda-feira. O acidente ocorreu às 17h50 na pista sentido São Paulo. A vítima recebeu atendimento e foi encaminhada ao Hospital Municipal Dr. Manoel Martins de Barros com ferimentos leves.",
+      "porQueImporta": "O incidente destaca a necessidade de atenção à segurança viária na Via Dutra.",
       "categoria": "Acidente de trânsito",
       "categoriaSlug": "acidente-de-transito",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/ma/maranhao/noticia/2026/12/21/dois-homens-morrem-e-mulher-fica-ferida-em-acidente-proximo-a-br-226-em-timon.ghtml"
+          "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/21/carro-capota-e-deixa-uma-pessoa-ferida-na-via-dutra-em-itatiaia.ghtml"
         }
       ],
-      "updatedAt": "2026-12-21T18:41:15.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/SGTSnXGkjghZ0UYJBQ193BrWh_E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/o/LoagbaQmSAAzx9gQzuDQ/montagens-1920-x-1080-px-11-.png"
-    },
-    {
-      "clusterId": "7d9773dfecd53eb9",
-      "slug": "695eac600df3eb27",
-      "titulo": "Enxurrada arrasta irmãos, destrói casas e deixa mulher desaparecida em MS",
-      "resumo": "A cheia do Rio Dourados causou inundação no Assentamento Amparo, em Dourados, Mato Grosso do Sul, na madrugada de segunda-feira. O fluxo de água arrastou moradores e destruiu casas, resultando em quatro resgates pelo Corpo de Bombeiros. Uma mulher de 53 anos, Elza Maria Vieira, permanece desaparecida. O irmão, Valdeci, relatou o desespero vivido durante o evento.",
-      "porQueImporta": "O incidente destaca a vulnerabilidade de assentamentos a enchentes repentinas e a necessidade de medidas de prevenção e resposta rápida.",
-      "categoria": "Enchente",
-      "categoriaSlug": "enchente",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/21/mulher-desaparece-apos-temporal-levar-casa-em-assentamento-de-ms-derrubou-tudo-diz-irmao-de-vitima.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-21T18:40:27.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/I2Se2pv8M3wO0cujdVOY9ESMz6E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/q/lg4vzARLGAfQ30n7gLMw/design-sem-nome.jpg"
+      "updatedAt": "2026-12-21T23:31:59.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/cxVBFyVGM-uPz25XDHloXWA8PEo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/t/IIFQJnS2GN3V9yNm5xAQ/whatsapp-image-2026-12-21-at-20.30.14.jpeg"
     }
   ],
   "categorias": [
-    {
-      "slug": "acidente-de-transito",
-      "label": "Acidente de trânsito",
-      "stories": [
-        {
-          "clusterId": "1c3ad6e67c85ece4",
-          "slug": "139f716ce8f87f3b",
-          "titulo": "Caminhão atinge casa e fiação elétrica em Cordeirópolis",
-          "resumo": "Um caminhão perdeu o controle na Avenida Aristeu Marcicano, atingindo uma casa e a fiação elétrica. O motorista foi socorrido e levado à UPA local. Não houve feridos. A avenida permanece interditada até a retirada do veículo e liberação segura do trânsito.",
-          "porQueImporta": "O acidente bloqueou uma via importante e pode causar interrupções no abastecimento elétrico da região.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/21/acidente-com-caminhao-atinge-casa-fiacao-eletrica-e-interdita-avenida-em-cordeiropolis-fotos.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-21T19:27:07.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/nHP1XIS2KTYAqYiTBCuDDfQikeI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/s/xEHgOdTX27BJxGDAmk5A/whatsapp-image-2026-12-21-at-16.01.59.jpeg"
-        },
-        {
-          "clusterId": "8a7326fc8ef17137",
-          "slug": "805e2a998218c6c5",
-          "titulo": "Motociclista morre após bater na lateral de caminhão de coleta de lixo na BR-153",
-          "resumo": "Um motociclista de 54 anos, identificado como Francisco Pereira da Silva, morreu depois de colidir com a lateral de um caminhão de coleta de lixo no perímetro urbano da BR-153, em Araguaína, Tocantins. O acidente ocorreu quando o motociclista tentou fazer uma rotatória que dá acesso ao Distrito Agroindustrial. A vítima não resistiu aos ferimentos e faleceu no local.",
-          "porQueImporta": "O incidente destaca a importância da segurança viária em áreas de tráfego intenso e a necessidade de atenção ao manobrar em rotatórias.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/to/tocantins/noticia/2026/12/21/motociclista-bate-na-lateral-de-caminhao-de-coleta-de-lixo-e-morre-na-br-153.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-21T18:51:09.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/DgXR-qMfr55cbL9u01-pta1fO94=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/P/JAuuubQOAoUFcH89MZYQ/foto-e-montagem-vertical-2026-12-21t154805.937.jpg"
-        },
-        {
-          "clusterId": "2c8afe8505a57d5b",
-          "slug": "fdc88a15656d107d",
-          "titulo": "Dois homens morrem e mulher fica ferida em acidente próximo à BR-226, em Timon",
-          "resumo": "Um acidente frontal entre duas motocicletas na Avenida Tiúba, próximo ao contorno rodoviário da BR-226, resultou na morte de Reginaldo da Conceição da Costa e Daniel de Brito Oliveira. Amanda Micaele da Silva Brito, esposa de Daniel, ficou gravemente ferida enquanto estava na garupa de uma das motos. O incidente ocorreu em Timon, no leste do Maranhão.",
-          "porQueImporta": "O acidente destaca a necessidade de atenção e segurança nas rodovias estaduais.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/ma/maranhao/noticia/2026/12/21/dois-homens-morrem-e-mulher-fica-ferida-em-acidente-proximo-a-br-226-em-timon.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-21T18:41:15.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/SGTSnXGkjghZ0UYJBQ193BrWh_E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/o/LoagbaQmSAAzx9gQzuDQ/montagens-1920-x-1080-px-11-.png"
-        },
-        {
-          "clusterId": "823a2a02111c97d8",
-          "slug": "90824fea16c91237",
-          "titulo": "Motociclista bate em carro na contramão e filma a própria queda em rodovia do RJ",
-          "resumo": "Um motociclista na Rodovia 142, em Casimiro de Abreu, bateu em um carro que vinha na contramão. O acidente foi registrado pelo próprio motociclista, que filmava a viagem. Dois carros estavam na contramão; ao perceber a proximidade, um voltou para a faixa e o outro desvia para o acostamento. O motociclista desviou para o mesmo lado, resultando no impacto, mas não ficou ferido.",
-          "porQueImporta": "O incidente destaca a importância da atenção e do comportamento seguro em rodovias com tráfego em contramão.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/21/motociclista-bate-em-carro-na-contramao-e-filma-a-propria-queda-em-rodovia-do-rj-video.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-21T18:20:21.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/KN-ZpwfaqWKv9RgSi_agJtmshVI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/R/LLCF38RkiBSBkWiBN78A/whatsapp-image-2026-12-21-at-15.09.22.jpeg"
-        },
-        {
-          "clusterId": "ee3fa7b4b7afcadf",
-          "slug": "594ccd7e2a06e2f9",
-          "titulo": "Acidente na BR-232 envolvendo quatro carros deixa um morto e outros feridos",
-          "resumo": "Na manhã de segunda-feira, um acidente na BR-232, em São José do Belmonte, envolveu quatro veículos: um Polo, um Tiggo, um Palio e uma Fiorino. O motorista do Polo não resistiu aos ferimentos e morreu no local. Os demais veículos tiveram seus ocupantes feridos.",
-          "porQueImporta": "O sinistro resultou em fatalidade e feridos, destacando a necessidade de atenção à segurança viária na região.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/21/acidente-na-br-232-envolvendo-quatro-carros-deixa-um-morto-e-outros-feridos-em-sao-jose-do-belmonte.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-21T18:12:19.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/ZRmzmUdvoo2Pd-ha2UQlu5eZ6xA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/s/LRaSKiS8u2k0BaTyjaFg/natal-caruaru-iluminado-4-.png"
-        },
-        {
-          "clusterId": "1796efa799b2e867",
-          "slug": "82d8de1eb81f0190",
-          "titulo": "Empresário morre após ser atropelado por UTV na praia de Boa Vista",
-          "resumo": "Alexandre Portela Soares Filho, 34 anos, morreu na madrugada de segunda-feira (21) depois de ser atropelado por um UTV na praia do Gnomo, no bairro Caçari, zona Leste de Boa Vista. O acidente aconteceu na tarde do domingo (20). Nenhuma pessoa foi presa em relação ao ocorrido.",
-          "porQueImporta": "O incidente destaca riscos de uso de veículos utilitários em áreas de lazer e a necessidade de fiscalização de segurança nas praias.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/21/empresario-morre-apos-ser-atropelado-por-utv-em-praia-de-boa-vista-1.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-21T18:12:15.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/8m37UMHZqj2TfnoYadgLPbT4_Cs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/s/0dxrkVTaykeOeQSWk3Zg/alexandreportela.jpg"
-        }
-      ]
-    },
     {
       "slug": "geral",
       "label": "Geral",
       "stories": [
         {
-          "clusterId": "4b105f42d8e99c6b",
-          "slug": "1d20664eb457d695",
-          "titulo": "Músico alegre e dedicado: quem era Rodolfo Sanches, que morreu após carro capotar no interior de SP",
-          "resumo": "Músico morre em capotamento de carro em estrada de Itobi Músico talentoso, engraçado e alegre. Assim, familiares e amigos descreveram Rodolfo Duarte Sanches, conhecido como \"Rody\", nas redes sociais. A morte do músico em um grave acidente comoveu a região de São João da Boa Vista (SP), neste domingo (20). Rodolfo morreu após o carro que dirigia capotar na estrada Vicinal Padre Gino Righetti, que liga Itobi a Vargem Grande do Sul (SP). 📱 Siga o g1 São Carlos e Araraquara no Instagram A vítima trabalhava como músico percussionista e era muito conhecido em cidades da região de São João. \"Que…",
+          "clusterId": "1d04e5998d381680",
+          "slug": "dcdaa71f5d1046bf",
+          "titulo": "São Paulo registra 34,4°C no primeiro dia do verão",
+          "resumo": "A capital atingiu 34,4°C na tarde de segunda-feira, 21 de dezembro, 6°C acima da média de dezembro. O Instituto Nacional de Meteorologia prevê que a temperatura pode subir até 36°C até sábado, 26 de dezembro. O estado deve enfrentar a primeira onda de calor da estação, com temperaturas podendo chegar a 7°C a partir de quarta-feira, 23, até 1º de janeiro.",
+          "porQueImporta": "O aumento de temperatura pode afetar a saúde pública e a demanda por energia.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/21/sp-chega-a-344oc-no-primeiro-dia-do-verao-e-termometros-podem-bater-36oc-nesta-semana.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-21T23:22:29.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/bbx4dXZc1yFE4hU2nWaXw4kP-w8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/w/n/yUAR7ARYOhSboU7KmXIA/enq20231111013.jpg"
+        },
+        {
+          "clusterId": "6494c48c7c35d627",
+          "slug": "685ae5d1b62acac7",
+          "titulo": "Suspeitos de vazar vídeo íntimo de mulher são alvos de busca e apreensão no Pará",
+          "resumo": "Na manhã de segunda-feira, a Polícia Civil executou mandados de busca e apreensão em Belém e Cametá contra dois homens suspeitos de ter vazado um vídeo íntimo de uma mulher. A divulgação teria ocorrido depois que a vítima entregou o celular e as senhas de acesso aos arquivos pessoais para os investigados. A operação, chamada de 'Operação Égide', foi conduzida pela Delegacia de Atendimento à Mulher de Cametá com apoio da Divisão de Repressão ao Crime Organizado.",
+          "porQueImporta": "O caso destaca a violação de privacidade e a necessidade de investigação de crimes digitais envolvendo conteúdo íntimo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/pa/para/noticia/2026/12/21/suspeitos-de-vazar-video-intimo-de-mulher-sao-alvos-de-busca-e-apreensao-no-para.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-21T23:21:31.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/kQvxYNIzh_aLbBi8GYuHzM6TJxo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/v/MBoCnTRpKWVINBpAKCmw/busca.jpeg"
+        },
+        {
+          "clusterId": "93408f6a2ed7adb9",
+          "slug": "38e44ff31ba78c1b",
+          "titulo": "Temporal em Franca, SP, danifica parte de estrutura da obra que deveria evitar enchentes em avenidas",
+          "resumo": "Comerciantes sofrem com novas chuvas em Franca, SP Menos de uma semana após a Prefeitura de Franca (SP) rescindir o contrato com uma das empresas responsáveis pelas obras antienchente, a cidade voltou a sofrer com enxurradas e alagamentos entre a noite de sábado (19) e a madrugada de domingo (20). Segundo dados do Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden), foram 30 milímetros de chuva em uma hora, o suficiente para causar estragos e deixar famílias desabrigadas temporariamente. O temporal ainda danificou parte da estrutura de uma das obras que deveria…",
           "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
           "categoria": "Geral",
           "categoriaSlug": "geral",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/21/musico-alegre-e-dedicado-quem-era-rodolfo-sanches-que-morreu-apos-carro-capotar-no-interior-de-sp.ghtml"
+              "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/21/temporal-em-franca-sp-danifica-parte-de-estrutura-da-obra-que-deveria-evitar-enchentes-em-avenidas.ghtml"
             }
           ],
-          "updatedAt": "2026-12-21T19:29:46.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/ZAQgyIkYZY_pkLOgse0d5a5k5ec=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/U/nAHHFeTEGvLBmIc4AbQA/tamanho-post-materia-24-.jpg"
+          "updatedAt": "2026-12-21T23:03:28.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/1fYJZBEAi6D5qFKXqoGfQfJEqiI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/n/A2PO9dQASOC9I0XX1qFg/design-sem-nome-1-.png"
         },
         {
-          "clusterId": "5835247f58cb6044",
-          "slug": "be06b41776b08961",
-          "titulo": "Técnico de enfermagem morre afogado próximo ao Caminho de Moisés, em Maceió",
-          "resumo": "Homem morre após afogamento em Maceió v Um homem morreu e outro foi socorrido após se afogarem no mar da Ponta Verde, próximo ao Caminho de Moisés, em Maceió, no sábado (12). A vítima que morreu foi identificada como José Wilson Davi Miranda Feitosa, de 37 anos. Os dois participavam de uma confraternização em um catamarã. 📱Participe do canal do g1 Alagoas A vítima que morreu foi identificada como José Wilson Davi Miranda Feitosa, técnico de enfermagem do Hospital Regional da Mata, em União dos Palmares. O corpo dele foi localizado na manhã de domingo (13). O Hospital Geral do Estado (HGE),…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/21/tecnico-de-enfermagem-morre-afogado-proximo-ao-caminho-de-moises-em-maceio.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-21T18:08:36.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/AxfTKP2J8VlpSeUheClYE7-VmeU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/y/nFyZRzTgiANlTg2XmoXg/captura-de-tela-2026-12-21-144724.png"
-        },
-        {
-          "clusterId": "014b060d1d5d8969",
-          "slug": "4656632f51086e3f",
-          "titulo": "Dois homens morrem afogados em Itaobim; buscas por segunda vítima continuam",
-          "resumo": "Local onde um dos afogamentos ocorreu Corpo de Bombeiros Dois homens se afogaram em Itaobim, no Vale do Jequitinhonha, neste sábado (19). Um deles, de 35 anos, morreu após entrar no córrego São Roque. O outro, de 23, desapareceu nas águas do Rio Jequitinhonha e ainda era procurado pelo Corpo de Bombeiros nesta segunda-feira (21). O primeiro caso aconteceu por volta das 11h, no bairro São Cristóvão. Segundo os bombeiros, o homem tomava banho no córrego com outras pessoas quando entrou em uma parte mais profunda e se afogou. Testemunhas relataram que ele pode ter passado mal enquanto estava na…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/21/dois-homens-morrem-afogados-em-itaobim-buscas-por-segunda-vitima-continuam.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-21T18:02:30.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/f-0mScs1hCLfCMHHaKgY9DpcQv4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/W/Bne99pSvOJhT8TbAvUVA/whatsapp-image-2026-12-21-at-14.35.10-1-2-.jpeg"
-        },
-        {
-          "clusterId": "6452919350d42011",
-          "slug": "3223b9e95894472b",
-          "titulo": "Vídeo: Moradores do Jardim Pantanal fazem roda de oração em meio à enchente",
-          "resumo": "Região foi uma das mais afetadas pelas fortes chuvas que atingiram o estado na última semana; bairro continua com ruas alagadas",
+          "clusterId": "66d0f9c08d6b825a",
+          "slug": "58db2edf98b044fe",
+          "titulo": "Onda de calor sufocante com até 7°C acima da média vai varrer o Natal e virar o ano no Brasil; veja mapa das regiões",
+          "resumo": "Previsão indica temperaturas até 7°C acima da média em diversas regiões do Brasil a partir desta quarta-feira (23), se estendendo até o dia primeiro de janeiro de 2027",
           "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
           "categoria": "Geral",
           "categoriaSlug": "geral",
           "sources": [
             {
               "name": "CNN Brasil",
-              "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-moradores-do-jardim-pantanal-fazem-roda-de-oracao-em-meio-a-enchente/"
+              "url": "https://www.cnnbrasil.com.br/nacional/brasil/onda-de-calor-sufocante-com-ate-7c-acima-da-media-vai-varrer-o-natal-virar-o-ano-no-brasil-veja-mapa-das-regioes/"
             }
           ],
-          "updatedAt": "2026-12-21T15:07:09.000Z"
+          "updatedAt": "2026-12-21T22:54:03.000Z"
+        },
+        {
+          "clusterId": "b680a94ce56eb1f8",
+          "slug": "9da872aac5c841e6",
+          "titulo": "VÍDEO: telhado de casa fica pendurado em fiação elétrica após temporal e deixa moradores sem luz em BH",
+          "resumo": "Telhado de casa fica pendurado em fiação elétrica após temporal em BH O telhado de uma casa se soltou e ficou pendurado na fiação elétrica após uma ventania e forte chuva atingirem o bairro Ventosa, na Região Oeste de Belo Horizonte, neste domingo (20). Equipes do Corpo de Bombeiros e da Companhia Energética de Minas Gerais (Cemig) trabalham, nesta segunda-feira (21), na retirada da estrutura (veja vídeo acima). ✅ Clique aqui para seguir o canal do g1 Minas no WhatsApp A ocorrência foi registrada na Estrada do Cercadinho, próximo à Escola Osvaldo Cruz. Segundo os bombeiros, duas equipes atuam…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/21/video-telhado-de-casa-fica-pendurado-em-fiacao-eletrica-apos-temporal-e-deixa-moradores-sem-luz-em-bh.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-21T22:45:41.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/JkFAFC80Z1KiMIXUCVCr1RCtwbk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/A/RoRv0HT9OeF78XIhfwVQ/design-sem-nome-2026-12-21t192731.604.jpg"
+        },
+        {
+          "clusterId": "f79b473e03867537",
+          "slug": "3734d0e91b130815",
+          "titulo": "Quatro pessoas morrem em Juiz de Fora após desabamentos de imóveis",
+          "resumo": "Uma criança de 10 anos e o padrasto de 35 morreram em um desmoronamento na Rua José Lourenço, no Bairro Borboleta",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/quatro-pessoas-morrem-em-juiz-de-fora-apos-desabamentos-de-imoveis/"
+            }
+          ],
+          "updatedAt": "2026-12-21T22:27:53.000Z"
         },
         {
           "clusterId": "491f0c06a79389c2",
@@ -372,65 +298,155 @@
       ]
     },
     {
-      "slug": "enchente",
-      "label": "Enchente",
+      "slug": "acidente-de-transito",
+      "label": "Acidente de trânsito",
       "stories": [
         {
-          "clusterId": "1b7bf437810e7458",
-          "slug": "7bf949b0aee3c996",
-          "titulo": "Mato Grosso do Sul mobiliza arrecadação de alimentos, água e colchões para famílias atingidas por chuvas",
-          "resumo": "O estado de Mato Grosso do Sul registrou 65 municípios afetados por fortes chuvas, resultando em alagamentos e enchentes. Campanhas de arrecadação foram lançadas para coletar cestas básicas, água potável, colchões, roupas de cama e produtos de higiene. As doações podem ser entregues em quartéis da Polícia Militar, destacamentos do Corpo de Bombeiros e pontos de coleta em Campo Grande e cidades do interior. O coordenador da Defesa Civil estadual, coronel Hugo Djan Leite, destacou a necessidade urgente desses itens.",
-          "porQueImporta": "A iniciativa visa atender às necessidades básicas das famílias afetadas, mitigando os impactos das chuvas.",
-          "categoria": "Enchente",
-          "categoriaSlug": "enchente",
+          "clusterId": "3d6dd0f7482991b4",
+          "slug": "72d39af3b4efd2b5",
+          "titulo": "Mulher aguarda resgate de pé dentro de carro após acidente em SP",
+          "resumo": "Uma mulher ficou parada dentro de um carro que havia se virado de lado após perder o controle, em São Paulo. Ela relatou aos bombeiros que não sofreu ferimentos. Os socorristas retiraram a vítima do veículo sem danos. O incidente ocorreu em um local de trânsito na cidade.",
+          "porQueImporta": "O caso demonstra a importância da resposta rápida dos serviços de emergência em acidentes de trânsito.",
+          "categoria": "Acidente de trânsito",
+          "categoriaSlug": "acidente-de-transito",
           "sources": [
             {
-              "name": "G1",
-              "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/21/ms-arrecada-alimentos-agua-e-colchoes-para-familias-atingidas-pelas-chuvas-veja-como-ajudar.ghtml"
+              "name": "Metrópoles",
+              "url": "https://www.metropoles.com/sao-paulo/mulher-aguarda-resgate-de-pe-dentro-de-carro-apos-acidente-em-sp"
             }
           ],
-          "updatedAt": "2026-12-21T18:42:13.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/c9vOYt4F6RRe7DQyVUVSI6mmup4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/7/MBKpT7Tpu5PNAImYqSAQ/estrgos-ms.jpg"
+          "updatedAt": "2026-12-22T01:36:13.000Z",
+          "imageUrl": "https://images.metroimg.com/2026/12/mulher-resgate-pe.jpg"
         },
         {
-          "clusterId": "7d9773dfecd53eb9",
-          "slug": "695eac600df3eb27",
-          "titulo": "Enxurrada arrasta irmãos, destrói casas e deixa mulher desaparecida em MS",
-          "resumo": "A cheia do Rio Dourados causou inundação no Assentamento Amparo, em Dourados, Mato Grosso do Sul, na madrugada de segunda-feira. O fluxo de água arrastou moradores e destruiu casas, resultando em quatro resgates pelo Corpo de Bombeiros. Uma mulher de 53 anos, Elza Maria Vieira, permanece desaparecida. O irmão, Valdeci, relatou o desespero vivido durante o evento.",
-          "porQueImporta": "O incidente destaca a vulnerabilidade de assentamentos a enchentes repentinas e a necessidade de medidas de prevenção e resposta rápida.",
-          "categoria": "Enchente",
-          "categoriaSlug": "enchente",
+          "clusterId": "9d4e0bd13a4ee592",
+          "slug": "7a47ed06881fa986",
+          "titulo": "Motorista embriagado invade ciclofaixa e mata vendedor ambulante em Guarujá",
+          "resumo": "Um motorista argentino de 29 anos foi preso após invadir a ciclovia de Guarujá e atropelar o vendedor ambulante Edinaldo Paulo da Silva, de 48 anos, que morreu no local. O impacto arremessou o homem por cima do muro de um prédio. Câmeras de monitoramento registraram o acidente. O veículo continha latas de bebidas e o condutor apresentava sinais de embriaguez.",
+          "porQueImporta": "O caso destaca a gravidade de dirigir embriagado em vias públicas e a necessidade de fiscalização adequada.",
+          "categoria": "Acidente de trânsito",
+          "categoriaSlug": "acidente-de-transito",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/21/mulher-desaparece-apos-temporal-levar-casa-em-assentamento-de-ms-derrubou-tudo-diz-irmao-de-vitima.ghtml"
+              "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/motorista-embriagado-invade-ciclofaixa-atropela-e-mata-vendedor-ambulante-em-guaruja-no-litoral-paulista.ghtml"
             }
           ],
-          "updatedAt": "2026-12-21T18:40:27.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/I2Se2pv8M3wO0cujdVOY9ESMz6E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/q/lg4vzARLGAfQ30n7gLMw/design-sem-nome.jpg"
+          "updatedAt": "2026-12-22T01:11:00.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/WUPKTUDLcX3vKdS57AxCgf4kU1s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/c/gBW7CoTH2Bdr2XDuoTxg/globo-canal-4-20261221-2000-frame-114046.jpeg"
+        },
+        {
+          "clusterId": "5a83194b7dd4dc5b",
+          "slug": "ebe4daa96df32371",
+          "titulo": "Idoso morre após acidente de moto em Prado",
+          "resumo": "Um idoso de 76 anos perdeu o controle da motocicleta ao passar ao lado de um caminhão em Prado, no extremo sul da Bahia. Ele caiu e foi atropelado pelo caminhão. Foi socorrido pelo SAMU e levado à UPA de Prado, mas não resistiu aos ferimentos e morreu durante a cirurgia.",
+          "porQueImporta": "O caso destaca a importância da segurança no trânsito e os riscos de acidentes envolvendo motocicletas.",
+          "categoria": "Acidente de trânsito",
+          "categoriaSlug": "acidente-de-transito",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/21/idoso-morre-em-acidente-de-moto-em-prado-no-extremo-sul-da-bahia.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-21T23:52:41.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/zFfp_kIfWhH9fMFbQZN1o5KYLh4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/W/oWnfpfQlGhz94I2X2IDg/whatsapp-image-2026-12-21-at-20.49.53.jpeg"
+        },
+        {
+          "clusterId": "8e940d37679a3f12",
+          "slug": "6f83d9be3ef1361e",
+          "titulo": "Carro capota e deixa pessoa ferida na Via Dutra em Itatiaia",
+          "resumo": "Um veículo capotou na Via Dutra, km 322, em Itatiaia, no Rio de Janeiro, na tarde de segunda-feira. O acidente ocorreu às 17h50 na pista sentido São Paulo. A vítima recebeu atendimento e foi encaminhada ao Hospital Municipal Dr. Manoel Martins de Barros com ferimentos leves.",
+          "porQueImporta": "O incidente destaca a necessidade de atenção à segurança viária na Via Dutra.",
+          "categoria": "Acidente de trânsito",
+          "categoriaSlug": "acidente-de-transito",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/21/carro-capota-e-deixa-uma-pessoa-ferida-na-via-dutra-em-itatiaia.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-21T23:31:59.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/cxVBFyVGM-uPz25XDHloXWA8PEo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/t/IIFQJnS2GN3V9yNm5xAQ/whatsapp-image-2026-12-21-at-20.30.14.jpeg"
+        },
+        {
+          "clusterId": "89aa03e684ff8c39",
+          "slug": "78d7c0f051fd5382",
+          "titulo": "Menino de 6 anos atropelado na porta de casa em Capanema",
+          "resumo": "Um menino de 6 anos foi atropelado na porta de sua casa em Capanema, Pará, na noite de sábado. O motorista, identificado como Carlos, fugiu sem prestar socorro. A criança sofreu ferimentos e foi internada na UPA de Capanema, depois transferida para o Hospital Metropolitano de Urgência e Emergência em Ananindeua.",
+          "porQueImporta": "O caso destaca a gravidade de acidentes de trânsito e a necessidade de responsabilização dos condutores.",
+          "categoria": "Acidente de trânsito",
+          "categoriaSlug": "acidente-de-transito",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/pa/para/noticia/2026/12/21/menino-de-6-anos-e-atropelado-na-porta-de-casa-na-frente-do-pai-em-capanema.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-21T23:06:54.000Z"
         }
       ]
     },
     {
-      "slug": "tempestade",
-      "label": "Tempestade",
+      "slug": "enchente",
+      "label": "Enchente",
       "stories": [
         {
-          "clusterId": "f219285454b292f8",
-          "slug": "6443fff565994c90",
-          "titulo": "RJ registra 101 ocorrências relacionadas às chuvas desde a 0h deste domingo e emite novo alerta para esta segunda-feira",
-          "resumo": "Desde a meia-noite de domingo, o Estado do Rio de Janeiro registrou 101 ocorrências ligadas às chuvas, das quais 97 foram cortes de árvores e quatro foram deslizamentos e desabamentos. Na capital, os Bombeiros atenderam 57 chamados de corte de árvores. Os registros também ocorreram na Baixada Fluminense, Região Metropolitana, Região Serrana e Noroeste Fluminense.",
-          "porQueImporta": "A alta quantidade de incidentes indica risco aumentado à segurança pública e à infraestrutura urbana.",
-          "categoria": "Tempestade",
-          "categoriaSlug": "tempestade",
+          "clusterId": "ec75f2c01b1bbc96",
+          "slug": "a7133a96b3239994",
+          "titulo": "Mato Grosso do Sul em emergência por enchentes",
+          "resumo": "Em Mato Grosso do Sul, 45 cidades estão em estado de emergência devido a enchentes que bloquearam 39 pontos de rodovias. A cheia do Rio Dourados inundou o bairro Navegantes, em Fátima do Sul, e deixou 76 moradores desabrigados. Uma mulher permanece desaparecida e barcos se tornaram o principal meio de transporte. Carregadeiras e caminhonetes foram usadas para transportar moradores e suprimentos.",
+          "porQueImporta": "A magnitude da inundação compromete a mobilidade e a segurança de milhares de pessoas na região.",
+          "categoria": "Enchente",
+          "categoriaSlug": "enchente",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/21/rj-registra-101-ocorrencias-relacionadas-as-chuvas-desde-a-0h-deste-domingo-e-emite-novo-alerta-para-esta-segunda-feira.ghtml"
+              "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/em-mato-grosso-do-sul-45-cidades-estao-em-emergencia-por-causa-das-enchentes.ghtml"
             }
           ],
-          "updatedAt": "2026-12-21T19:43:40.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/s1d-VWTL9n-gqr8Oow5y-ZNV4Ec=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/G/TNAqlFTqWugR3aSyzN2g/imagem-cortada-2026-12-20t152504.475.jpg"
+          "updatedAt": "2026-12-22T01:03:24.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/LKAewIdH1m92dYFtcEksYlhcl-w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/v/p3HeAkQhasBlBSSIXbyA/globo-canal-4-20261221-2000-frame-103935.jpeg"
+        },
+        {
+          "clusterId": "34168b77f93b7b61",
+          "slug": "6e480ffe9885c250",
+          "titulo": "SP amplia bombeamento do Tietê para o Pinheiros contra enchentes",
+          "resumo": "O estado de São Paulo anunciou a ampliação do bombeamento do rio Tietê para o rio Pinheiros, medida que visa aumentar a reversão de fluxo dos rios em situações de risco. A ação, que já era restrita a emergências, será aplicada de forma mais ampla. Especialistas criticam o anúncio, questionando sua eficácia e a necessidade de ajustes técnicos.",
+          "porQueImporta": "A medida pode reduzir o risco de inundações em áreas urbanas de São Paulo.",
+          "categoria": "Enchente",
+          "categoriaSlug": "enchente",
+          "sources": [
+            {
+              "name": "Metrópoles",
+              "url": "https://www.metropoles.com/sao-paulo/contra-enchentes-sp-vai-ampliar-bombeamento-do-tiete-para-o-pinheiros"
+            }
+          ],
+          "updatedAt": "2026-12-21T23:27:36.000Z",
+          "imageUrl": "https://images.metroimg.com/2026/12/rio-pinheiros.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "naufragio",
+      "label": "Naufrágio",
+      "stories": [
+        {
+          "clusterId": "45046e5f074e7437",
+          "slug": "91eaa95c4fcc0080",
+          "titulo": "Buscas por crianças desaparecidas após naufrágio no Rio Solimões são encerradas",
+          "resumo": "O Corpo de Bombeiros Militar do Amazonas encerrou as buscas por três crianças que desapareceram após o naufrágio de uma lancha no Rio Solimões, na zona rural de São Paulo de Olivença. O acidente ocorreu na quarta-feira (16) perto da comunidade ribeirinha de Boa Esperança, quando a embarcação transportava passageiros entre São Paulo de Olivença e Campo Alegre. As buscas foram concluídas no fim de semana, sem localizar os menores.",
+          "porQueImporta": "O encerramento das buscas indica que não há evidências de sobreviventes, afetando a comunidade local e a segurança nas rotas ribeirinhas.",
+          "categoria": "Naufrágio",
+          "categoriaSlug": "naufragio",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/21/buscas-por-criancas-desaparecidas-apos-naufragio-no-rio-solimoes-sao-encerradas-no-amazonas.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-22T01:42:33.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/GfqZpIgetuYn7EUqF3sRN5E1kfQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/S/ynWQLKSm2l2M3ia4jJnQ/buscas-por-desaparecidos-em-spo.png"
         }
       ]
     },
@@ -439,44 +455,90 @@
       "label": "Incêndio florestal",
       "stories": [
         {
-          "clusterId": "f1b8842d6e69de41",
-          "slug": "ed9301ef6b459880",
-          "titulo": "Incêndio atinge mais de 130 hectares e mata três animais em fazenda no Piauí",
-          "resumo": "Um incêndio começou na madrugada de domingo, 20, em uma fazenda na localidade Marinheiros, em União, Piauí, e se espalhou por mais de 130 hectares. O fogo teria sido iniciado após a queima de uma roça em uma propriedade vizinha. Ventos fortes contribuíram para a propagação das chamas ao longo do dia. Três animais foram mortos pelo incêndio.",
-          "porQueImporta": "O fogo representa uma perda significativa de área agrícola e de vida animal, além de representar risco ambiental e econômico para a região.",
+          "clusterId": "8f3414a7602cd6ce",
+          "slug": "cd9fc1f471ebf009",
+          "titulo": "Incêndio atinge comunidade de Aninga, Parintins",
+          "resumo": "Um incêndio atingiu a comunidade de Aninga, nos arredores de Parintins, no interior do Amazonas, destruindo cerca de 500 mil metros quadrados de vegetação e ameaçando propriedades dos moradores. A chama também comprometeu uma ponte de madeira que dá acesso a uma pequena capela local. O Corpo de Bombeiros e a Defesa Civil continuam monitorando a área, enquanto os moradores permanecem em alerta.",
+          "porQueImporta": "O fogo representa risco à vida e à infraestrutura local, além de afetar o meio ambiente da região.",
           "categoria": "Incêndio florestal",
           "categoriaSlug": "incendio-florestal",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/21/incendio-mata-animais-fazenda-pi.ghtml"
+              "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/21/apos-fogo-atingir-comunidade-moradores-seguem-em-alerta-e-ponte-fica-comprometida-em-parintins.ghtml"
             }
           ],
-          "updatedAt": "2026-12-21T19:36:10.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/g2qLsDidejbj9NsJ7ruSzTHUuXM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/c/twbZriSziNqh5DFFyixQ/screenshot-140.png"
+          "updatedAt": "2026-12-22T01:20:37.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/tu9lVp1E8R6dV6341kgjSAWq4xA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/5/rcZKofTNaM5mnDxWmlBQ/20261220-130158.jpg.jpeg"
         }
       ]
     },
     {
-      "slug": "incendio",
-      "label": "Incêndio",
+      "slug": "tempestade",
+      "label": "Tempestade",
       "stories": [
         {
-          "clusterId": "5d718346b894e83b",
-          "slug": "2d8834a1798c131a",
-          "titulo": "Prédio comercial na Asa Sul evacuado após princípio de incêndio",
-          "resumo": "Um prédio comercial na Asa Sul, na 614 Sul, foi evacuado depois de um princípio de incêndio. Aproximadamente 300 pessoas tiveram que deixar o edifício. Duas pessoas foram levadas ao hospital por inalação de fumaça.",
-          "porQueImporta": "O incidente pode representar risco à segurança pública e à saúde dos ocupantes.",
-          "categoria": "Incêndio",
-          "categoriaSlug": "incendio",
+          "clusterId": "bfe5fc99fc8af4fc",
+          "slug": "215d520ef4c1517c",
+          "titulo": "Moradores do Rio de Janeiro sofrem com falta de luz mais de 48 horas após tempestade",
+          "resumo": "A tempestade que atingiu o Rio de Janeiro no sábado (19) derrubou árvores e causou danos em 251 locais, incluindo a destruição de oito carros em uma rua. Dois dias depois, moradores e comerciantes ainda enfrentam falta de energia elétrica, com relatos de 40 horas sem luz em um condomínio da Zona Norte. O calor intenso, próximo a 40°C, agrava a situação, prejudicando o comércio e dificultando o uso de equipamentos elétricos para tratamentos de saúde.",
+          "porQueImporta": "A interrupção prolongada de energia compromete a segurança, saúde e economia local durante um período de calor extremo.",
+          "categoria": "Tempestade",
+          "categoriaSlug": "tempestade",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/21/moradores-e-comerciantes-do-rio-ainda-sofrem-com-falta-de-luz-mais-de-48-horas-apos-temporal.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-22T00:46:51.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/kMqepqUAWCYV4Bj2640a1bPDghU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/x/09XrIzS7eNwDMhAn1qlg/globo-canal-4-20261221-2000-frame-103344.jpeg"
+        }
+      ]
+    },
+    {
+      "slug": "deslizamento",
+      "label": "Deslizamento",
+      "stories": [
+        {
+          "clusterId": "c260bc783b7860b1",
+          "slug": "ef62b35c9b4afe64",
+          "titulo": "Dois homens ficam soterrados após desmoronamento de barranco durante obra em Maracanaú",
+          "resumo": "Dois homens ficaram soterrados por um desmoronamento de barranco durante uma obra de saneamento em Maracanaú, na Região Metropolitana de Fortaleza. A ocorrência foi registrada por volta das 16h. Um dos homens foi retirado por populares, enquanto o Corpo de Bombeiros Militar do Ceará continuava a trabalhar para resgatar o segundo. Até a publicação, a segunda vítima ainda não havia sido localizada.",
+          "porQueImporta": "O incidente destaca riscos de obras em áreas de risco e a necessidade de medidas de segurança adequadas.",
+          "categoria": "Deslizamento",
+          "categoriaSlug": "deslizamento",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/21/dois-homens-ficam-soterrados-apos-desmoronamento-de-barranco-durante-obra-na-grande-fortaleza.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-22T00:45:45.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/Ayp1zhPe4-J2NDiPNO-gymvgccQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/t/M9BkFRQIAv1FzFaRzGaw/caso-37-.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "acidente-aquatico",
+      "label": "Acidente aquático",
+      "stories": [
+        {
+          "clusterId": "eef104997e4901d0",
+          "slug": "cbd7229bf855fcf3",
+          "titulo": "Turista de 40 anos morre afogada em praia de Fernando de Noronha",
+          "resumo": "Uma turista de 40 anos se afogou enquanto tomava banho de mar na Praia do Cachorro, em Fernando de Noronha. Os bombeiros a socorreram, mas ela não resistiu. O incidente ocorreu durante a prática de banho de mar. Não há informações adicionais sobre causas ou circunstâncias.",
+          "porQueImporta": "O caso destaca os riscos de afogamento em praias, mesmo em locais turísticos conhecidos.",
+          "categoria": "Acidente aquático",
+          "categoriaSlug": "acidente-aquatico",
           "sources": [
             {
               "name": "Metrópoles",
-              "url": "https://www.metropoles.com/distrito-federal/predio-comercial-na-asa-sul-e-evacuado-apos-principio-de-incendio"
+              "url": "https://www.metropoles.com/sao-paulo/turista-de-40-anos-morre-afogada-em-praia-de-fernando-de-noronha"
             }
           ],
-          "updatedAt": "2026-12-21T19:23:51.000Z",
-          "imageUrl": "https://images.metroimg.com/2026/12/cbmdf-incedio-asa-sul1.jpeg"
+          "updatedAt": "2026-12-22T00:01:38.000Z",
+          "imageUrl": "https://images.metroimg.com/2026/12/praia-cachorro-noronha.jpg"
         }
       ]
     },
@@ -499,29 +561,6 @@
             }
           ],
           "updatedAt": "2026-12-21T19:16:37.000Z"
-        }
-      ]
-    },
-    {
-      "slug": "seca",
-      "label": "Seca",
-      "stories": [
-        {
-          "clusterId": "5ef0844ac1d6da2f",
-          "slug": "7c2af856683671c4",
-          "titulo": "Governo federal distribui mais de 5 mil cestas de alimentos a indígenas do oeste do Pará",
-          "resumo": "O governo federal enviou 5.388 cestas de alimentos a famílias indígenas de 83 aldeias no oeste do Pará. A distribuição visa aliviar os efeitos da seca e das queimadas que têm prejudicado a subsistência e a produção de alimentos dos povos tradicionais. Os alimentos são enviados de Santarém e transportados de barco para áreas de difícil acesso.",
-          "porQueImporta": "A ajuda busca mitigar os impactos de desastres naturais sobre comunidades vulneráveis.",
-          "categoria": "Seca",
-          "categoriaSlug": "seca",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/21/indigenas-afetados-por-seca-e-queimadas-no-oeste-do-para-recebem-mais-de-5-mil-cestas-de-alimentos.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-21T18:30:36.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/UUSjmTGOFHoRG_m4Or0ctDGJoSc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/X/sZv2NiSae6wcWmIbTreg/flbg1zyuvizy7chifzye1t3qwnhydxsrbahsnnzn.webp"
         }
       ]
     }
