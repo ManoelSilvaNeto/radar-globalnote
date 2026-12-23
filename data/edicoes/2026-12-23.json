@@ -1,191 +1,179 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T18:05:03.517Z",
+  "generatedAt": "2026-12-23T23:24:20.344Z",
   "home": [
     {
-      "clusterId": "a25acce5e36b79ae",
-      "slug": "bce2de14e3231357",
-      "titulo": "Onda de calor atinge 15 estados e o DF com alerta de grande perigo",
-      "resumo": "O Instituto Nacional de Meteorologia emitiu alerta de grande perigo para 15 estados e o Distrito Federal, com previsão de temperaturas 5°C a 7°C acima da média. Termômetros podem chegar a 42°C no Piauí e 40°C em várias cidades. O aviso cobre mais de 2 mil municípios e permanece válido até segunda-feira (28). O calor intenso deve persistir até o Ano‑Novo.",
-      "porQueImporta": "A alta temperatura representa risco à saúde pública em milhões de pessoas.",
+      "clusterId": "4b7baf15a7401b33",
+      "slug": "67b14a0ce137099d",
+      "titulo": "Onda de calor leva Piracicaba a alerta vermelho durante Natal",
+      "resumo": "Piracicaba (SP) registrou temperaturas de até 36ºC, acima da média mensal, durante o feriado de Natal. O Instituto Nacional de Meteorologia (Inmet) emitiu alerta vermelho, classificando a região como de grande perigo. A previsão indica que a combinação de calor intenso e chuvas irregulares pode manter condições quentes e secas nos próximos dias.",
+      "porQueImporta": "O alerta vermelho indica risco elevado à saúde pública e à segurança, exigindo precauções das autoridades e da população.",
       "categoria": "Geral",
       "categoriaSlug": "geral",
       "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/23/inmet-emite-alerta-de-grande-perigo-para-onda-de-calor-em-todo-o-rj-durante-o-natal.ghtml"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-brasil/onda-de-calor-atinge-15-estados-e-o-df-e-pode-bater-recordes/"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/agenda-verde/inmet-emite-alerta-vermelho-de-onda-de-calor-para-17-estados-veja-as-areas-afetadas/"
-        }
-      ],
-      "updatedAt": "2026-12-23T17:59:24.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/Sl7kL6kp33iSTYJ_Y9Fq7xfuyOk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/D/TxOOg1S6GAdkmA3d4UXg/calor-inmet.png"
-    },
-    {
-      "clusterId": "83904ae675effec0",
-      "slug": "c84ed8142763b2fb",
-      "titulo": "Deslizamento de terra causa morte e resgate em Franco da Rocha",
-      "resumo": "Um deslizamento de terra na encosta de Franco da Rocha derrubou um sobrado de três andares, resultando em duas mortes e deixando uma adolescente de 17 anos, Heloísa, resgatada com vida. A vítima resgatada estava consciente e encaminhada ao pronto‑socorro com suspeita de fratura. A mãe da adolescente, Renata, e a avó materna também foram vítimas, sendo uma delas desaparecida. O incidente ocorreu na madrugada de quarta-feira.",
-      "porQueImporta": "O evento destaca a vulnerabilidade de áreas de risco na Grande São Paulo e a necessidade de monitoramento e prevenção de deslizamentos.",
-      "categoria": "Deslizamento",
-      "categoriaSlug": "deslizamento",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/quem-sao-as-vitimas-do-deslizamento-de-terra-que-derrubou-sobrado-de-tres-andares-na-grande-sp.ghtml"
-        },
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/brasil/duas-pessoas-morrem-em-deslizamento-de-terra-na-grande-sao-paulo/"
-        }
-      ],
-      "updatedAt": "2026-12-23T17:27:26.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/h_qWLIOg9mVDdT64I4L61NcgXgo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/1/ki81blT06j3Zg6LUGc0A/fotojet-171-.jpg"
-    },
-    {
-      "clusterId": "99a48b673df9976a",
-      "slug": "419e53a5e64456ce",
-      "titulo": "Deslizamento de terra no sul do Peru deixa 35 mortos",
-      "resumo": "Um deslizamento de terra atingiu a Rodovia Interoceânica no sul do Peru, bloqueando a rota entre Puno e Madre de Dios. O evento, associado ao fenômeno El Niño, resultou em 35 mortes, segundo autoridades peruanas. Autoridades e moradores continuam buscando corpos no local.",
-      "porQueImporta": "O aumento no número de vítimas destaca a gravidade dos impactos climáticos na região.",
-      "categoria": "Deslizamento",
-      "categoriaSlug": "deslizamento",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/22/deslizamento-de-terra-no-sul-do-peru-deixa-mais-de-20-mortos.ghtml"
-        },
         {
           "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/numero-de-mortos-em-deslizamento-de-terra-no-sul-do-peru-sobe/"
+          "url": "https://www.cnnbrasil.com.br/nacional/brasil/onda-de-calor-sufocante-que-vai-varrer-o-natal-em-boa-parte-do-brasil-gera-alerta-vermelho-para-ate-5oc-acima-da-media-em-5-dias/"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/23/onda-de-calor-piracicaba-tem-alerta-vermelho-e-temperaturas-de-ate-36oc-no-natal.ghtml"
         }
       ],
-      "updatedAt": "2026-12-23T14:46:49.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/gP9Q9H8MGK7JM7IaftuX9i9cH3E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/m/b6gOkbSFGFZv37wQCTUQ/2026-12-22t175941z-1-lynxmpembl1hx-rtroptp-4-peru-weather.jpg"
+      "updatedAt": "2026-12-23T20:57:09.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/3xC57cU7wsrxTAzcuIS4oj2IwhU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/4/C/BegnAUSu6iCovCl9EPjQ/alta-temperatura-ficou-acima-da-media-para-o-mes-em-piracicaba.jpg"
     },
     {
-      "clusterId": "51f99e731286fe5c",
-      "slug": "d1c9890fb046cc6a",
-      "titulo": "Moradores de 10 municípios de Mato Grosso do Sul podem sacar até R$ 6,2 mil do FGTS após enchentes",
-      "resumo": "Moradores de 10 municípios de Mato Grosso do Sul atingidos por enchentes podem solicitar o saque-calamidade do FGTS, retirando até R$ 6.220 de cada conta, limitado ao saldo disponível. O benefício destina-se a trabalhadores que enfrentaram necessidade pessoal, urgente e grave em decorrência de desastres naturais, como alagamentos, deslizamentos de terra e chuvas intensas que atingiram suas residências.",
-      "porQueImporta": "O acesso a recursos financeiros imediatos ajuda os afetados a lidar com os danos e a recuperar suas atividades.",
-      "categoria": "Enchente",
-      "categoriaSlug": "enchente",
+      "clusterId": "b6839bade576c521",
+      "slug": "b1f1ba93970317a5",
+      "titulo": "Polícia investiga atropelamento de cadela em Nova Friburgo",
+      "resumo": "Uma cadela da raça Pitbull, de 2 anos, morreu após ser atropelada em Lumiar, Nova Friburgo. A tutora, Rayanne Araújo, afirma que o atropelamento foi intencional e que o incidente foi registrado por câmera de segurança. O vídeo mostra a cadela sendo atingida na rua. A Polícia Civil abriu investigação sobre o caso.",
+      "porQueImporta": "O caso destaca a necessidade de atenção à segurança de animais de estimação em áreas rurais.",
+      "categoria": "Acidente de trânsito",
+      "categoriaSlug": "acidente-de-transito",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/23/moradores-de-10-cidades-de-ms-podem-sacar-ate-r-62-mil-do-fgts-apos-enchentes-veja-passo-a-passo.ghtml"
+          "url": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/23/video-apos-ver-imagem-de-camera-de-seguranca-tutora-diz-que-homem-atropelou-cadela-de-proposito-policia-investiga.ghtml"
         }
       ],
-      "updatedAt": "2026-12-23T17:48:40.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/jp_gWLEqVCdW36qCiihiVKMcAy8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/C/j/W7ie1BQtKTYQORCHzLPA/app-fgts.png"
+      "updatedAt": "2026-12-23T23:14:24.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/kxx7j5Ca8mnhuz97GFlVVz1UIKY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/0/QosJsWSqyEpllhiFHfNg/cachorra.png"
     },
     {
-      "clusterId": "cc7c0e3564956e0f",
-      "slug": "9a6283d14405509a",
-      "titulo": "Rompimento de barragem agrava cheia do rio Dourados em MS",
-      "resumo": "A Usina São João atingiu o distrito de Dourados, provocando uma cheia no rio Dourados. A prefeitura identificou pequenas barragens rompidas na região, que contribuíram para o aumento do nível da água. O evento ocorreu em Mato Grosso do Sul, onde a infraestrutura de barragens foi comprometida.",
-      "porQueImporta": "O rompimento aumentou o risco de inundações e danos à comunidade local.",
-      "categoria": "Enchente",
-      "categoriaSlug": "enchente",
-      "sources": [
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-brasil/rompimento-de-barragem-agrava-cheia-do-rio-dourados-em-ms/"
-        }
-      ],
-      "updatedAt": "2026-12-23T17:47:12.000Z"
-    },
-    {
-      "clusterId": "d418c4898868e2aa",
-      "slug": "bb2c055e2c824998",
-      "titulo": "João Fonseca desiste do ATP de Brisbane por lesão no joelho",
-      "resumo": "O tenista brasileiro João Fonseca cancelou sua participação no torneio ATP de Brisbane após sofrer lesão no joelho. A lesão ainda não está totalmente recuperada, e ele planeja retornar às quadras no Australian Open, em janeiro. A decisão impede que o atleta competa na primeira etapa do circuito australiano.",
-      "porQueImporta": "A ausência de João Fonseca no ATP de Brisbane pode afetar a representação brasileira em torneios internacionais e o preparo para o Australian Open.",
-      "categoria": "Geral",
-      "categoriaSlug": "geral",
+      "clusterId": "df7469582725ede3",
+      "slug": "d2ee3c8eea4147bb",
+      "titulo": "Desabamento de casa em Franco da Rocha",
+      "resumo": "Uma casa de três andares caiu em Franco da Rocha, deixando a região em estado de choque. Moradores relatam que os primeiros andares eram usados como moradia e o terceiro como área de lazer. Imagens aéreas mostram os estragos causados pelo desabamento. A ocorrência gerou preocupação entre os vizinhos e autoridades locais.",
+      "porQueImporta": "O incidente destaca a necessidade de fiscalização e manutenção de construções em áreas urbanas.",
+      "categoria": "Acidente",
+      "categoriaSlug": "acidente",
       "sources": [
         {
           "name": "Metrópoles",
-          "url": "https://www.metropoles.com/esportes/tenis-joao-fonseca-desiste-do-atp-de-brisbane-devido-a-lesao-no-joelho"
+          "url": "https://www.metropoles.com/sao-paulo/imagem-aerea-mostra-estragos-apos-desabamento-de-casa-em-franco-da-rocha"
         }
       ],
-      "updatedAt": "2026-12-23T17:41:07.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/08/joao-fonseca-montreal-canada-3.jpg"
+      "updatedAt": "2026-12-23T23:12:14.000Z",
+      "imageUrl": "https://images.metroimg.com/2026/12/whatsapp-image-2026-12-23-at-19-19-39-1.jpeg"
     },
     {
-      "clusterId": "166666ebe0dc1f0d",
-      "slug": "e6cd0f6416eb039c",
-      "titulo": "Defesa Civil alerta para onda de calor no Natal e última semana de 2026",
-      "resumo": "A Defesa Civil de São Paulo emitiu alerta para onda de calor entre 23 e 27 de dezembro, com temperaturas de até 39°C em algumas regiões. As máximas na capital devem ficar entre 34°C e 36°C, intensificando-se na véspera e no dia de Natal. A cidade registrou a maior temperatura do ano na terça-feira (22).",
-      "porQueImporta": "O aumento de calor pode elevar riscos de saúde e incêndios.",
-      "categoria": "Tempestade",
-      "categoriaSlug": "tempestade",
+      "clusterId": "af4a9b21b3b8afd9",
+      "slug": "b99d22ab2cf7999b",
+      "titulo": "Acidente entre carro e caminhão em Teodoro Sampaio",
+      "resumo": "Um motorista de 43 anos perdeu o controle de seu carro e colidiu na traseira de um caminhão estacionado em Teodoro Sampaio, SP, na noite de terça-feira (22). O impacto, registrado por câmeras de segurança, causou destruição na frente e lateral esquerda do veículo. O acidente resultou na morte do motorista.",
+      "porQueImporta": "O caso destaca a importância da atenção ao dirigir em alta velocidade e a necessidade de fiscalização de veículos estacionados em vias públicas.",
+      "categoria": "Acidente de trânsito",
+      "categoriaSlug": "acidente-de-transito",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/defesa-civil-alerta-para-onda-de-calor-no-natal-e-ultima-semana-de-2026-com-temperaturas-de-ate-39c-no-estado-de-sp.ghtml"
+          "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/23/video-mostra-batida-entre-carro-e-caminhao-que-matou-motorista-em-teodoro-sampaio.ghtml"
         }
       ],
-      "updatedAt": "2026-12-23T17:34:13.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/wPwh0PmhSoIUaFJ0pqkIEniyiDc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/K/pAewnnTOmjJBdA1XTWAQ/48-retro-2023-onda-de-calor-em-sao-paulo.jpg"
+      "updatedAt": "2026-12-23T23:11:16.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/D6bAXcDB-nGN31AWZqyYs31-BkM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/Y/hJhNwAROAd2Altu6fjAg/acidente-51-.png"
     },
     {
-      "clusterId": "67362a173327d3fc",
-      "slug": "ef8c9622737f0e1d",
-      "titulo": "Temporais causam estragos no Rio Grande do Sul",
-      "resumo": "Temporais atingiram o Rio Grande do Sul desde domingo, afetando 8.094 pessoas em nove ocorrências distribuídas em oito municípios. Foram registradas 330 casas danificadas e 60 destelhadas. Em Alegrete, cerca de 3.000 clientes ficaram sem energia elétrica.",
-      "porQueImporta": "O evento demonstra a intensidade e extensão dos impactos dos temporais na região, afetando a infraestrutura e a vida das pessoas.",
-      "categoria": "Tempestade",
-      "categoriaSlug": "tempestade",
+      "clusterId": "5c8785e7d072af04",
+      "slug": "aa6f19167b52e636",
+      "titulo": "Temporais provocam alagamentos e queda de árvores em cidades do Sul de MG",
+      "resumo": "Chuvas fortes e ventania causaram alagamento em uma das principais ruas de entrada de Bom Repouso e derrubaram árvores em estradas rurais. A chuva durou cerca de uma hora e meia, e o nível da água ainda não diminuiu, obrigando motoristas a usar acesso alternativo. As autoridades pediram cautela e monitoramento das condições.",
+      "porQueImporta": "O evento pode comprometer a mobilidade e a segurança das comunidades locais.",
+      "categoria": "Enchente",
+      "categoriaSlug": "enchente",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/23/temporais-estragos-pessoas-afetadas-rs.ghtml"
+          "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/23/temporais-provocam-alagamentos-e-queda-de-arvores-em-cidades-do-sul-de-mg.ghtml"
         }
       ],
-      "updatedAt": "2026-12-23T17:30:40.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/e2ZOrX7xQSls2C2Vh3xRXHMBZIM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/D/wcCe5RRBG9PAUfD7bPeQ/1223-1-1-.jpg"
+      "updatedAt": "2026-12-23T23:04:23.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/Y-xRiNasBzLeGYy2AHRechCRxx4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/7/kdMwsuSMix1BMBmBXNFg/chuva-bom-repouso.jpg"
     },
     {
-      "clusterId": "5ca6718173d3f95e",
-      "slug": "0829c1c0576efb2e",
-      "titulo": "Homem fica 30 minutos soterrado após desmoronamento de barranco em Registro",
-      "resumo": "Um homem de 27 anos ficou soterrado por cerca de 30 minutos depois que um barranco desabou em Registro, interior de São Paulo. O Corpo de Bombeiros foi acionado na tarde de terça-feira (22) na Rua Yoshico Samitsu, bairro Serrote. O resgate foi realizado com a vítima consciente, que recebeu atendimento na Unidade de Pronto Atendimento local. O homem sofreu ferimento corto‑contuso na perna esquerda e contusões nas costelas.",
-      "porQueImporta": "O incidente demonstra a importância da resposta rápida dos bombeiros em situações de desmoronamento de barrancos, salvando vidas e reduzindo lesões.",
-      "categoria": "Deslizamento",
-      "categoriaSlug": "deslizamento",
+      "clusterId": "91c9dcc447546c16",
+      "slug": "3e23cbb728d05588",
+      "titulo": "Circuito das Águas Paulista espera 500 mil visitantes no fim de ano",
+      "resumo": "O Circuito das Águas Paulista projeta receber cerca de 500 mil visitantes entre 20 de dezembro de 2026 e 4 de janeiro de 2027. A expectativa inclui turistas que ficam hospedados e aqueles que visitam apenas o dia. A projeção estimou que a região movimentará aproximadamente R$ 220 milhões na economia local. A taxa de ocupação de hotéis e pousadas deve ficar entre 75% e 85%.",
+      "porQueImporta": "A movimentação econômica prevista demonstra o impacto financeiro das festas de fim de ano na região.",
+      "categoria": "Geral",
+      "categoriaSlug": "geral",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/23/homem-fica-30-minutos-soterrado-apos-desmoronamento-e-e-resgatado-com-vida-em-sp-video.ghtml"
+          "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/23/festas-de-fim-de-ano-circuito-das-aguas-espera-500-mil-visitantes-e-projeta-movimentar-r-220-mi-com-hoteis-e-restaurantes.ghtml"
         }
       ],
-      "updatedAt": "2026-12-23T17:18:40.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/IaY1j-MLjG5tGeD7MWfOWQRqRwk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/v/BherKOThCaenOFeTwwag/homem-soterrado.jpg"
+      "updatedAt": "2026-12-23T23:03:37.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/MaA2kgCxZJ7aq6a5dgGs1PQZ7Io=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/P/I/A6EpwpTlu7rgDWxSJpVg/dsc-0079.jpg"
     },
     {
-      "clusterId": "a6c5086d7fb340fd",
-      "slug": "7bc304c5b91b061e",
-      "titulo": "Obra ao lado de casa soterrada na Grande SP era irregular, diz prefeita",
-      "resumo": "Prefeita de Franco da Rocha afirma que obra ao lado de casa soterrada nesta terça era irregular e responsável foi notificado em julho",
+      "clusterId": "a2fcc837b50f3f8a",
+      "slug": "8b960aba9c31e92f",
+      "titulo": "Cidades do Paraná registram mais de 40ºC e batem recorde de temperatura do ano; veja quais são",
+      "resumo": "Cidades do Paraná registram temperaturas elevadas e recordes de calor Cidades do Paraná bateram recorde de temperatura nesta quinta-feira (23). Em Guaraqueçaba, no litoral, os termômetros marcaram 41,6ºC, registrando a maior temperatura do Paraná em 2026 até agora. ✅ Siga o canal do g1 PR no WhatsApp Em Antonina, também no litoral, a temperatura chegou a 40,3°C por volta das 14h. Segundo o Sistema de Tecnologia e Monitoramento Ambiental do Paraná (Simepar), após o calor, por volta das 17h, a cidade foi atingida por uma tempestade típica de verão, com volume de 17 mm de chuva em apenas 15…",
       "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
       "categoria": "Geral",
       "categoriaSlug": "geral",
       "sources": [
         {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/sao-paulo/obra-ao-lado-de-casa-soterrada-na-grande-sp-era-irregular-diz-prefeita"
+          "name": "G1",
+          "url": "https://g1.globo.com/pr/parana/noticia/2026/12/23/cidades-do-parana-recorde-de-temperatura-do-ano.ghtml"
         }
       ],
-      "updatedAt": "2026-12-23T17:12:28.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/12/desabamento-franco-da-rocha.jpg"
+      "updatedAt": "2026-12-23T22:56:31.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/kpgIKvAaNuMn5cbWtJEdIQPtbWI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/M/bnqKILTY6JKn74b6QxFQ/snapshot-20261223194434.jpg"
+    },
+    {
+      "clusterId": "074585343484952a",
+      "slug": "00b88fb4a4318607",
+      "titulo": "Lagoa em Bragança seca e afeta reprodução de espécies amazônicas",
+      "resumo": "Uma lagoa que serve de berçário natural para peixes, caranguejos e siris secou completamente pela primeira vez em Bragança, no Pará, durante a estiagem. Filhotes foram encontrados mortos em terra rachada. A lagoa tem área equivalente a 17 campos de futebol e está localizada na maior faixa contínua de manguezais do planeta. O fenômeno El Niño agravou a estiagem.",
+      "porQueImporta": "A seca compromete a reprodução de espécies nativas e pode impactar ecossistemas de manguezais.",
+      "categoria": "Seca",
+      "categoriaSlug": "seca",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/pa/para/noticia/2026/12/23/lagoa-seca-pela-primeira-vez-em-braganca-e-afeta-reproducao-de-especies-no-para.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-23T22:26:36.000Z"
+    },
+    {
+      "clusterId": "1d16e99435cecabb",
+      "slug": "d66e0b3f1ed57050",
+      "titulo": "Motociclista morre em acidente com carro em Birigui",
+      "resumo": "Um motociclista morreu em um acidente com um carro na Rua Gonçalo Ibanhes, em Birigui, SP, por volta das 12h10. A vítima estava inconsciente quando a equipe da Guarda Civil Municipal chegou ao local. O veículo envolvido era um SUV. O condutor do automóvel havia parado para atender a situação.",
+      "porQueImporta": "O incidente destaca a necessidade de atenção e segurança nas vias urbanas.",
+      "categoria": "Acidente de trânsito",
+      "categoriaSlug": "acidente-de-transito",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/23/motociclista-morre-em-acidente-com-carro-em-rua-de-birigui.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-23T22:25:18.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/d48E9bohmyd3B_2bbnibYZCxz3Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/e/GjgtLdThaBYBB5K4XCfA/design-sem-nome-2026-12-23t192015.113.jpg"
+    },
+    {
+      "clusterId": "867a787a8ec93d28",
+      "slug": "389827c790a17e89",
+      "titulo": "Acidente entre caminhão e quatro carros deixa três feridos na BR-040, em Sete Lagoas",
+      "resumo": "Três pessoas ficaram feridas em colisão entre um caminhão e quatro carros na BR-040, em Sete Lagoas, Minas Gerais, por volta das 16h30. Entre as vítimas estão dois adultos e uma criança, que ficaram presos às ferragens. O Corpo de Bombeiros retirou os feridos dos veículos. O acidente ocorreu na tarde de quarta-feira.",
+      "porQueImporta": "O incidente destaca a necessidade de atenção às condições de tráfego e segurança nas rodovias estaduais.",
+      "categoria": "Acidente de trânsito",
+      "categoriaSlug": "acidente-de-transito",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/23/acidente-entre-caminhao-e-quatro-carros-deixa-tres-feridos-na-br-040-em-sete-lagoas.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-23T22:05:22.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/TYofHgpotmNhWA-_gCa__J8Di7w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/7/nd1zxwThmu0GG7d8RQOw/0-00-jor-acidente-caminhao-via-cristais-4.mxf.png"
     }
   ],
   "categorias": [
@@ -194,314 +182,211 @@
       "label": "Geral",
       "stories": [
         {
-          "clusterId": "a25acce5e36b79ae",
-          "slug": "bce2de14e3231357",
-          "titulo": "Onda de calor atinge 15 estados e o DF com alerta de grande perigo",
-          "resumo": "O Instituto Nacional de Meteorologia emitiu alerta de grande perigo para 15 estados e o Distrito Federal, com previsão de temperaturas 5°C a 7°C acima da média. Termômetros podem chegar a 42°C no Piauí e 40°C em várias cidades. O aviso cobre mais de 2 mil municípios e permanece válido até segunda-feira (28). O calor intenso deve persistir até o Ano‑Novo.",
-          "porQueImporta": "A alta temperatura representa risco à saúde pública em milhões de pessoas.",
+          "clusterId": "4b7baf15a7401b33",
+          "slug": "67b14a0ce137099d",
+          "titulo": "Onda de calor leva Piracicaba a alerta vermelho durante Natal",
+          "resumo": "Piracicaba (SP) registrou temperaturas de até 36ºC, acima da média mensal, durante o feriado de Natal. O Instituto Nacional de Meteorologia (Inmet) emitiu alerta vermelho, classificando a região como de grande perigo. A previsão indica que a combinação de calor intenso e chuvas irregulares pode manter condições quentes e secas nos próximos dias.",
+          "porQueImporta": "O alerta vermelho indica risco elevado à saúde pública e à segurança, exigindo precauções das autoridades e da população.",
           "categoria": "Geral",
           "categoriaSlug": "geral",
           "sources": [
             {
-              "name": "G1",
-              "url": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/23/inmet-emite-alerta-de-grande-perigo-para-onda-de-calor-em-todo-o-rj-durante-o-natal.ghtml"
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/nacional/brasil/onda-de-calor-sufocante-que-vai-varrer-o-natal-em-boa-parte-do-brasil-gera-alerta-vermelho-para-ate-5oc-acima-da-media-em-5-dias/"
             },
             {
-              "name": "Poder360",
-              "url": "https://www.poder360.com.br/poder-brasil/onda-de-calor-atinge-15-estados-e-o-df-e-pode-bater-recordes/"
-            },
-            {
-              "name": "Veja",
-              "url": "https://veja.abril.com.br/agenda-verde/inmet-emite-alerta-vermelho-de-onda-de-calor-para-17-estados-veja-as-areas-afetadas/"
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/23/onda-de-calor-piracicaba-tem-alerta-vermelho-e-temperaturas-de-ate-36oc-no-natal.ghtml"
             }
           ],
-          "updatedAt": "2026-12-23T17:59:24.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/Sl7kL6kp33iSTYJ_Y9Fq7xfuyOk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/D/TxOOg1S6GAdkmA3d4UXg/calor-inmet.png"
+          "updatedAt": "2026-12-23T20:57:09.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/3xC57cU7wsrxTAzcuIS4oj2IwhU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/4/C/BegnAUSu6iCovCl9EPjQ/alta-temperatura-ficou-acima-da-media-para-o-mes-em-piracicaba.jpg"
         },
         {
-          "clusterId": "d418c4898868e2aa",
-          "slug": "bb2c055e2c824998",
-          "titulo": "João Fonseca desiste do ATP de Brisbane por lesão no joelho",
-          "resumo": "O tenista brasileiro João Fonseca cancelou sua participação no torneio ATP de Brisbane após sofrer lesão no joelho. A lesão ainda não está totalmente recuperada, e ele planeja retornar às quadras no Australian Open, em janeiro. A decisão impede que o atleta competa na primeira etapa do circuito australiano.",
-          "porQueImporta": "A ausência de João Fonseca no ATP de Brisbane pode afetar a representação brasileira em torneios internacionais e o preparo para o Australian Open.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "Metrópoles",
-              "url": "https://www.metropoles.com/esportes/tenis-joao-fonseca-desiste-do-atp-de-brisbane-devido-a-lesao-no-joelho"
-            }
-          ],
-          "updatedAt": "2026-12-23T17:41:07.000Z",
-          "imageUrl": "https://images.metroimg.com/2026/08/joao-fonseca-montreal-canada-3.jpg"
-        },
-        {
-          "clusterId": "a6c5086d7fb340fd",
-          "slug": "7bc304c5b91b061e",
-          "titulo": "Obra ao lado de casa soterrada na Grande SP era irregular, diz prefeita",
-          "resumo": "Prefeita de Franco da Rocha afirma que obra ao lado de casa soterrada nesta terça era irregular e responsável foi notificado em julho",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "Metrópoles",
-              "url": "https://www.metropoles.com/sao-paulo/obra-ao-lado-de-casa-soterrada-na-grande-sp-era-irregular-diz-prefeita"
-            }
-          ],
-          "updatedAt": "2026-12-23T17:12:28.000Z",
-          "imageUrl": "https://images.metroimg.com/2026/12/desabamento-franco-da-rocha.jpg"
-        },
-        {
-          "clusterId": "61b69402e03b80f8",
-          "slug": "d1dd516b1a775f14",
-          "titulo": "Enchentes em MS deixam dois mortos e mais de 430 pessoas fora de casa",
-          "resumo": "Temporais atingiram 65 dos 79 municípios do estado, destruíram pontes e estradas e provocaram bloqueios em rodovias",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "Metrópoles",
-              "url": "https://www.metropoles.com/brasil/enchentes-em-ms-deixam-dois-mortos-e-mais-de-430-pessoas-fora-de-casa"
-            }
-          ],
-          "updatedAt": "2026-12-23T17:08:40.000Z",
-          "imageUrl": "https://images.metroimg.com/2026/12/foto-vitimas-enchente.jpg"
-        },
-        {
-          "clusterId": "884cafaf9c8cc3e4",
-          "slug": "d772c55f5485c06a",
-          "titulo": "Mulher cai em buraco que se abriu na calçada em Campinas",
-          "resumo": "Uma mulher caiu em um buraco que se abriu repentinamente na calçada enquanto caminhava com a sobrinha de 8 anos, no Jardim Londres, em Campinas. A menina também caiu, mas ficou fora da erosão, sofrendo escoriações no joelho. O acidente ocorreu no cruzamento das ruas Paulo Eiró e José Carlos Pace. A vítima relatou que o chão cedeu quando subiram na calçada.",
-          "porQueImporta": "O incidente destaca a necessidade de manutenção e fiscalização das calçadas para prevenir acidentes urbanos.",
+          "clusterId": "91c9dcc447546c16",
+          "slug": "3e23cbb728d05588",
+          "titulo": "Circuito das Águas Paulista espera 500 mil visitantes no fim de ano",
+          "resumo": "O Circuito das Águas Paulista projeta receber cerca de 500 mil visitantes entre 20 de dezembro de 2026 e 4 de janeiro de 2027. A expectativa inclui turistas que ficam hospedados e aqueles que visitam apenas o dia. A projeção estimou que a região movimentará aproximadamente R$ 220 milhões na economia local. A taxa de ocupação de hotéis e pousadas deve ficar entre 75% e 85%.",
+          "porQueImporta": "A movimentação econômica prevista demonstra o impacto financeiro das festas de fim de ano na região.",
           "categoria": "Geral",
           "categoriaSlug": "geral",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/23/mulher-e-engolida-por-buraco-que-se-abriu-em-calcada-no-interior-de-sp.ghtml"
+              "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/23/festas-de-fim-de-ano-circuito-das-aguas-espera-500-mil-visitantes-e-projeta-movimentar-r-220-mi-com-hoteis-e-restaurantes.ghtml"
             }
           ],
-          "updatedAt": "2026-12-23T16:13:15.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/LVhzBZP-98gJLY4PwRMeLsaJEfU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/b/UhIMQvRYq81qneIduFPA/rua-antonio-correia-barbosa-1116-fabiano-almeida-.png"
+          "updatedAt": "2026-12-23T23:03:37.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/MaA2kgCxZJ7aq6a5dgGs1PQZ7Io=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/P/I/A6EpwpTlu7rgDWxSJpVg/dsc-0079.jpg"
         },
         {
-          "clusterId": "c70edb6ead4c915d",
-          "slug": "e56710dbfdd1a79f",
-          "titulo": "Vizinho ouviu 'estrondo' quando piscina desabou em prédio no litoral de SP: 'Chegou a tremer'",
-          "resumo": "Piscina de prédio em construção desaba em Mongaguá Vizinhos do prédio onde uma piscina desabou em Mongaguá, no litoral de São Paulo, ouviram o barulho da queda da estrutura sobre dois pavimentos do edifício. Um dos moradores chegou a confundir o som com um trovão. \"Estava deitado no sofá vendo TV e ouvi um estrondo, um barulho que chegou a tremer. Achei que era trovão, mas achei muito estranho, foi um barulho só e parou\", relembrou o aposentado Alfine Fernandes, em entrevista à TV Tribuna, afiliada da Globo. ✅ Clique aqui para seguir o novo canal do g1 Santos no WhatsApp. O incidente ocorreu…",
+          "clusterId": "a2fcc837b50f3f8a",
+          "slug": "8b960aba9c31e92f",
+          "titulo": "Cidades do Paraná registram mais de 40ºC e batem recorde de temperatura do ano; veja quais são",
+          "resumo": "Cidades do Paraná registram temperaturas elevadas e recordes de calor Cidades do Paraná bateram recorde de temperatura nesta quinta-feira (23). Em Guaraqueçaba, no litoral, os termômetros marcaram 41,6ºC, registrando a maior temperatura do Paraná em 2026 até agora. ✅ Siga o canal do g1 PR no WhatsApp Em Antonina, também no litoral, a temperatura chegou a 40,3°C por volta das 14h. Segundo o Sistema de Tecnologia e Monitoramento Ambiental do Paraná (Simepar), após o calor, por volta das 17h, a cidade foi atingida por uma tempestade típica de verão, com volume de 17 mm de chuva em apenas 15…",
           "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
           "categoria": "Geral",
           "categoriaSlug": "geral",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/23/vizinho-ouviu-estrondo-quando-piscina-desabou-em-predio-no-litoral-de-sp-chegou-a-tremer.ghtml"
+              "url": "https://g1.globo.com/pr/parana/noticia/2026/12/23/cidades-do-parana-recorde-de-temperatura-do-ano.ghtml"
             }
           ],
-          "updatedAt": "2026-12-23T16:12:02.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/9e75qHz0b-rQGpg3Rn0L1zsALN4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/6/tA93KFQyagMm8kNkzhiQ/ambulancia-2-.jpg"
+          "updatedAt": "2026-12-23T22:56:31.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/kpgIKvAaNuMn5cbWtJEdIQPtbWI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/M/bnqKILTY6JKn74b6QxFQ/snapshot-20261223194434.jpg"
         },
         {
-          "clusterId": "9a6c6b2c86f9d560",
-          "slug": "e331f7f8896895f5",
-          "titulo": "Incêndio destrói quarto de residência em Manaus",
-          "resumo": "Um incêndio registrado na manhã desta quarta-feira (23) destruiu um quarto de uma residência no bairro Petrópolis, na Zona Centro-Sul de Manaus. Segundo o Corpo de Bombeiros, a ocorrência ainda está em andamento. Imagens feitas dentro da residência mostram móveis, como uma cama, destruídos pelas chamas. Outro registro, feito antes do incêndio, mostra como era o cômodo. 📲 Siga o g1 Amazonas no Instagram Até a última atualização desta reportagem, não havia informações sobre pessoas feridas. Agora no g1 Reportagem em atualização",
+          "clusterId": "0d8dbd853c3e64a4",
+          "slug": "af24268c52e581f1",
+          "titulo": "Balneário de Teodoro Sampaio é liberado após interdição temporária",
+          "resumo": "Municipal de Teodoro Sampaio (SP) foi liberado novamente para visitação, conforme comunicado pela Defesa Civil regional e confirmação da prefeitura nesta quarta-feira (23). A interdição temporária do local ocorreu na terça-feira (15), devido às fortes chuvas registradas nas últimas semanas e à elevação do nível do Rio Paranapanema. A medida preventiva havia sido adotada pela Coordenadoria de Proteção e Defesa Civil do município. 📲 Participe do canal do g1 Presidente Prudente e Região no WhatsApp A Prefeitura de Teodoro Sampaio informou que o balneário foi liberado nesta quarta-feira (23),…",
           "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
           "categoria": "Geral",
           "categoriaSlug": "geral",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/23/incendio-destroi-quarto-de-residencia-em-manaus.ghtml"
+              "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/23/balneario-de-teodoro-sampaio-e-liberado-apos-interdicao-temporaria.ghtml"
             }
           ],
-          "updatedAt": "2026-12-23T16:09:33.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/iAlqc4xZGLgiYnHGDxWg9JqIZiQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/r/PjH0pNTC6ugLfCNAAc9Q/quarto-fica-destruido-apos-incendio.jpg"
+          "updatedAt": "2026-12-23T21:30:58.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/7NPrXIh8B7CxU9v2-In0IIh6Bf8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/7/eFtkwGSmCAufjDpc48RA/pru-policia10milmacos-2-.png"
         },
         {
-          "clusterId": "c5965d34280c6ecf",
-          "slug": "5f4ac509cd349a3d",
-          "titulo": "Pai e filha ficam feridos após carro bater e derrubar poste em Uberlândia",
-          "resumo": "Pai e filha, de 45 e 18 anos, ficaram feridos após o carro em que estavam bater em um poste no bairro Grand Ville, em Uberlândia, nesta quarta-feira (23). Segundo a Polícia Militar (PM), o acidente teria ocorrido após o pai, que dirigia o veículo, sofrer um mal súbito e perder o controle da direção. O homem foi atendido pelo Serviço de Atendimento Móvel de Urgência (Samu). Ele estava consciente, mas relatava dores no tórax. Em seguida, foi encaminhado para a Unidade de Atendimento Integrado (UAI) do bairro Tibery. ✅ Clique aqui para seguir o canal do g1 Triângulo no WhatsApp A filha, que…",
+          "clusterId": "43e8e80528369cc9",
+          "slug": "d8818e5b87c3e6d6",
+          "titulo": "Após uma semana, rapaz recebe alta hospitalar devido vazamento de gás em usina no interior de SP",
+          "resumo": "Suposto vazamento de gás em usina de Narandiba deixa um morto e um ferido O rapaz de 25 anos socorrido devido a um vazamento de gás em uma usina de Narandiba (SP) recebeu alta hospitalar após uma semana internado, passando pela Unidade de Terapia Intensiva (UTI). Segundo o Hospital Regional (HR) de Presidente Prudente, o paciente deu entrada no local por volta das 9h de sexta-feira (11), quando foi atendido por uma equipe multiprofissional. Ele ficou internado na UTI e havia recebido alta da ala na quinta-feira (17). 📲 Participe do canal do g1 Presidente Prudente e Região no WhatsApp No dia…",
           "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
           "categoria": "Geral",
           "categoriaSlug": "geral",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/23/pai-e-filha-ficam-feridos-apos-carro-bater-e-derrubar-poste-em-uberlandia.ghtml"
+              "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/23/apos-uma-semana-rapaz-recebe-alta-hospitalar-devido-vazamento-de-gas-em-usina-no-interior-de-sp.ghtml"
             }
           ],
-          "updatedAt": "2026-12-23T16:07:13.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/cuePVjDZP_eCcD9JH55CWHt-mJM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/3/C52qrXTlmS9QZSrR6s9w/eb-midia-7-.jpg"
+          "updatedAt": "2026-12-23T21:30:50.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/lHQwvq96dvbwc-u30VK3n6OZ0-s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/z/1w1KTyS6Kh4s735fGBXg/usina-1-.png"
         },
         {
-          "clusterId": "a23ae7326727112e",
-          "slug": "bc11ce63c2eaba22",
-          "titulo": "UTV: o que é e quais as regras para circulação do veículo que atropelou e matou empresário em praia de Boa Vista",
-          "resumo": "UTVs circularam perto de empresário morto após ser atropelado em praia de RR A circulação de carros, motos e outros veículos automotores, como o UTV que atropelou e matou o empresário Alexandre Portela Soares Filho, de 34 anos, é proibida por lei nas áreas destinadas a banhistas e frequentadores das praias de Boa Vista. Questionada pelo g1, a Prefeitura de Boa Vista informou que não concedeu autorização excepcional para a circulação de UTVs em praias da cidade. ✅ Clique aqui para seguir o canal do g1 RR no WhatsApp O que é um UTV? 🔎 Um UTV é um \"veículo utilitário multitarefas\", do inglês…",
+          "clusterId": "1c02f3a3201dc9fb",
+          "slug": "2da48e72ccaaf3bb",
+          "titulo": "Onda de calor: Triângulo e Alto Paranaíba entram em alerta de grande perigo, segundo Inmet; temperaturas podem passar dos 40°C",
+          "resumo": "Primeira onda de calor do verão deve atingir 15 estados e o DF a partir desta quarta-feira (23) Um alerta de grande perigo foi emitido para a onda de calor que atinge o Triângulo Mineiro e o Alto Paranaíba, pelo Instituto Nacional de Meteorologia (Inmet). O aviso divulgado nesta quarta-feira (23) é o nível mais alto da escala do Inmet. Estão previstas temperaturas pelo menos 5°C acima da média por mais de cinco dias. O comunicado começou a valer às 12h25 e segue até as 18h de segunda-feira (28). O fenômeno também atinge áreas do Nordeste, Centro-Oeste e Sudeste do país. ✅ Clique aqui e siga o…",
           "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
           "categoria": "Geral",
           "categoriaSlug": "geral",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/23/utv-o-que-e-e-quais-as-regras-para-circulacao-do-veiculo-que-atropelou-e-matou-empresario-em-praia-de-boa-vista.ghtml"
+              "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/23/rio-entra-em-nivel-de-calor-5.ghtml"
             }
           ],
-          "updatedAt": "2026-12-23T16:04:53.000Z",
+          "updatedAt": "2026-12-23T21:08:37.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/xj3dbLHnb4eNpqsOAWfvzQpIBwA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/F/LVAGY8QF2iyTAwVv8yJg/whatsapp-image-2026-12-23-at-18.30.35-1-.jpeg"
+        },
+        {
+          "clusterId": "b0359f1d2de25006",
+          "slug": "3bcc9f6e60bf59ed",
+          "titulo": "Calor de quase 39°C aciona sistema de incêndio de shopping e faz 'chover' em decoração de Natal em Florianópolis",
+          "resumo": "Calor de quase 39°C aciona sistema de combate a incêndio e faz 'chover' em shopping de SC As altas temperaturas registradas em Florianópolis nesta quarta-feira (23) fizeram com que um dispositivo do sistema de combate a incêndio do Floripa Shopping, no Norte da Ilha, fosse acionado automaticamente (assista acima). O estado enfrenta uma onda de calor. Vídeos gravados no local mostram a água liberada pelo sistema de sprinklers (SPK) caindo e deixando parte da decoração de Natal completamente molhada. Segundo a Epagri/Ciram, órgão que monitora as condições de tempo no estado, os termômetros na…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/23/calor-39c-aciona-sistema-combate-incendio-faz-chover-shopping-florianopolis-video.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-23T20:56:22.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/8wUuOp4ddjsiHPE6kAMf4w0RdAI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/k/6OPsPzToO9AUNkz7sJgg/calor-em-shopping-.png"
+        },
+        {
+          "clusterId": "b6bddc1262740521",
+          "slug": "1e812e12b915405e",
+          "titulo": "Chuva forte provoca quedas de árvores em São José e Defesa Civil emite alerta severo",
+          "resumo": "Chuva forte provoca quedas de árvores em São José Julia Monteiro A forte chuva que atingiu São José dos Campos (SP) na tarde desta quarta-feira (23) provocou quedas de árvores e galhos em diferentes pontos da cidade. Segundo a Prefeitura, as ocorrências foram registradas principalmente nas regiões Sul e Sudeste da cidade. Equipes de manutenção foram mobilizadas para atender os chamados, priorizando situações que oferecem riscos à população ou comprometem o trânsito. No cruzamento da Avenida Ângelo Belmiro Pintus com a Avenida Galdêncio Martins Neto, na Zona Sul da cidade, uma árvore caiu em…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/23/chuva-forte-provoca-quedas-de-arvores-em-sao-jose-e-defesa-civil-emite-alerta-severo.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-23T20:55:10.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/A7e-hj0slKcqgqDJWMU2OzRvDiE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/H/B8QjIGQEWwWXqCCooVrg/ft-g1-6-.png"
+        },
+        {
+          "clusterId": "e2e4b1a622088a18",
+          "slug": "d57330d072eb9372",
+          "titulo": "MP cobra que prefeitura de Boa Vista e governo fiscalizem UTVs em praias e ruas após morte de empresário",
+          "resumo": "UTV registrado pela Rede Amazônica em frente à Delegacia de Acidentes de Trânsito (DAT) Vinícius Picanço/ Rede Amazônica O Ministério Público de Roraima (MPRR) cobrou que órgãos de trânsito ligados à prefeitura e ao governo fiscalizem e apreendam UTVs que circulam irregularmente em ruas e balneários de Boa Vista. A recomendação foi feita nesta terça-feira (22), após a morte do empresário Alexandre Portela Soares Filho, de 34 anos, atropelado por um UTV na praia do Gnomo, na capital. O documento é direcionado à Polícia Militar (PM) e à Superintendência Municipal de Trânsito (SMTRAN), à Guarda…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/23/mp-cobra-que-prefeitura-de-boa-vista-e-governo-fiscalizem-utvs-em-praias-e-ruas-apos-morte-de-empresario.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-23T20:53:08.000Z",
           "imageUrl": "https://s2-g1.glbimg.com/D6L3gJfozGSzYp3z_qXYfc18qA4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/l/AoZa9tQiWEq28OdA3W3g/utv.jpeg"
         },
         {
-          "clusterId": "b5a1a63b30c55d31",
-          "slug": "20828c8a05f5d4b7",
-          "titulo": "Empresário que 'voou' sobre duna no litoral cearense se envolve em acidente com duas mortes",
-          "resumo": "Empresário Valécio Granjeiro, que viralizou por 'voar' sobre duna, é suspeito de acidente com duas mortes na BR-116, em Russas, no interior do Ceará. Instagram/ Reprodução O empresário Valécio Nogueira Granjeiro, de 44 anos, que viralizou nas redes sociais após \"voar\" sobre uma duna, é suspeito de envolvimento em um acidente que deixou duas pessoas mortas na BR-116, em Russas, no interior do Ceará, na noite da última segunda-feira (21). Conforme uma fonte policial ouvida pela TV Verdes Mares, Valécio Granjeiro era o condutor do carro que bateu na traseira de uma motocicleta no quilômetro 115…",
+          "clusterId": "0ba064c9714c2321",
+          "slug": "02f0b9d12341c283",
+          "titulo": "Motociclista morre e passageira fica gravemente ferida após carro atingir moto em rodovia de SP",
+          "resumo": "Moto foi atingida por carro na Rodovia Padre Manoel da Nóbrega (SP) Portal CCM - Artesp Um motociclista de 51 anos morreu após ser atingido por um carro na Rodovia Padre Manoel da Nóbrega, em Itanhaém, no litoral de São Paulo. Uma mulher de 40 anos, que estava na garupa da moto, ficou gravemente ferida. O acidente ocorreu nesta terça-feira (22), na altura do km 325, sentido Peruíbe. Segundo o Centro de Controle Operacional (CCO) da Concessionária Novo Litoral (CNL), que administra o trecho, ao mudar de pista, o motorista do carro não percebeu a motocicleta, que trafegava pelo corredor entre…",
           "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
           "categoria": "Geral",
           "categoriaSlug": "geral",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/23/empresario-que-voou-sobre-duna-no-litoral-cearense-se-envolve-em-acidente-com-duas-mortes.ghtml"
+              "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/23/motociclista-morre-e-passageira-fica-gravemente-ferida-apos-carro-atingir-moto-em-rodovia-de-sp.ghtml"
             }
           ],
-          "updatedAt": "2026-12-23T16:03:29.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/GdgUJ4zcbvqdmlAlo70m29aD11U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/m/j/6E1FQgRkey5k8zo7Q7gg/valecio-nogueira-voo-picape-duna.jpeg"
+          "updatedAt": "2026-12-23T20:45:26.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/8w7XigAUMlWRBVszA03mvawSGc4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/w/OlYY7YQHW5E1CSJJnElA/acidente-rodovia-3-.jpg"
         },
         {
-          "clusterId": "4daab8802a4762c5",
-          "slug": "c0d46ff22358bcb2",
-          "titulo": "Tempestade nos EUA causa mais de 200 mil interrupções no fornecimento de energia",
-          "resumo": "Ao menos uma pessoa morreu e outra ficou gravemente ferida após a passagem de um tornado pelo Condado de Jasper, no Texas, informaram as autoridades",
+          "clusterId": "9284144ff57f2caa",
+          "slug": "eccc2be564ad4605",
+          "titulo": "Caseiro é encontrado morto em granja no Conde, na Paraíba",
+          "resumo": "Fernandes/TV Cabo Branco s Um homem de 56 anos foi encontrado morto na manhã desta quarta-feira (23) em uma granja no município do Conde, no Litoral Sul da Paraíba. Ele trabalhava como caseiro da propriedade. De acordo com a perícia, a vítima provavelmente estava no quarto quando foi surpreendida pelos suspeitos. No local, foram encontrados vestígios de pelo menos dois disparos de arma de fogo, além de sinais de arrombamento na janela e na porta do cômodo. O perito René Oliveira também identificou uma perfuração possivelmente provocada por arma longa e uma lesão compatível com golpe de facão…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/23/caseiro-e-encontrado-morto-em-granja-no-conde-na-paraiba.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-23T20:45:24.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/81gGy82Xc1Ic2haGgiQWX99zumk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/x/AHK2wBSo6ZkmPuWmRIrA/morte-conde-.png"
+        },
+        {
+          "clusterId": "5c11bae86bf19301",
+          "slug": "5ecfb928eb0131c4",
+          "titulo": "João Fonseca desiste de Brisbane por lesão no joelho e mira Australian Open",
+          "resumo": "Brasileiro decidiu adiar estreia na temporada de 2027 para se recuperar 100% de problema no joelho esquerdo; Fonseca sofreu com lesões em 2026 e está sem jogar oficialmente desde setembro",
           "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
           "categoria": "Geral",
           "categoriaSlug": "geral",
           "sources": [
             {
               "name": "CNN Brasil",
-              "url": "https://www.cnnbrasil.com.br/internacional/tempestade-nos-eua-causa-mais-de-200-mil-interrupcoes-no-fornecimento-de-energia/"
+              "url": "https://www.cnnbrasil.com.br/esportes/tenis/joao-fonseca-desiste-de-brisbane-por-lesao-no-joelho-e-mira-australian-open/"
             }
           ],
-          "updatedAt": "2026-12-23T16:01:35.000Z"
-        },
-        {
-          "clusterId": "cb256d50df3174af",
-          "slug": "871ae419475e6673",
-          "titulo": "MS1 ESPECIAL: jornal faz cobertura das enchentes em Mato Grosso do Sul",
-          "resumo": "MS1 ESPECIAL: jornal faz cobertura das enchentes em Mato Grosso do Sul MS1 Especial foi à Fátima do Sul (MS) para cobertura das enchentes que afetam a cidade.",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/ms/mato-grosso-do-sul/ao-vivo/ao-vivo-acompanhe-a-cobertura-das-enchentes-em-mato-grosso-do-sul.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-23T16:01:09.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/-K7UUafeo7RW6onxCYoufqWE6k4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/G/kBEXEPSU6f0fn5kAZjZw/ms1-ao-vivo.jpg"
-        },
-        {
-          "clusterId": "e3c5af8d7b1f6d6f",
-          "slug": "62c6ea3976adb8dd",
-          "titulo": "Duas pessoas morrem em batida entre carro e caminhão na BR-262, em MG",
-          "resumo": "Uma batida entre um carro e um caminhão deixou duas pessoas mortas e uma terceira ferida na BR-262, na serra do município de Luz, na manhã desta quarta-feira (23). O acidente aconteceu na altura do km 534. De acordo com a Polícia Rodoviária Federal (PRF), o caminhão seguia no sentido Luz-Araxá, enquanto o carro trafegava na direção contrária. Por motivos ainda desconhecidos, os veículos bateram de frente. ✅ Clique aqui para seguir o canal do g1 Centro-Oeste de Minas no WhatsApp Em decorrência do impacto, o motorista e a passageira do carro morreram no local. Os óbitos foram confirmados pela…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/23/carro-cai-de-viaduto-de-40-metros-de-altura-e-deixa-familia-ferida-na-br-040-em-mg.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-23T15:55:17.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/7v4-zwMgPXBJVB_rPZRTmGsZ-4k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/F/Z4fBWQRCqPEhCMGUDqXg/1-28-.png"
-        },
-        {
-          "clusterId": "8a02d8a824385af8",
-          "slug": "e06b2aae800ad261",
-          "titulo": "Caminhoneiro e passageira morrem após acidente grave na BR-222, no Norte do PI",
-          "resumo": "IML Aric Lages/g1 Um caminhoneiro e uma mulher morreram após se envolverem em um acidente grave na manhã desta quarta-feira (23), em São João da Fronteira, no Norte do Piauí. Segundo informações do Corpo de Bombeiros e da Polícia Militar, os corpos ficaram presos às ferragens do caminhão envolvido na ocorrência. De acordo com a polícia, o veículo transportava macarrão e seguia no sentido Tianguá, rumo ao Ceará. Não há informações sobre a dinâmica do acidente, mas o caminhão teria caído em uma ribanceira. ✅ Siga o canal do g1 Piauí no WhatsApp Imagens registradas por moradores mostram que a…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/23/caminhoneiro-passageira-morrem-acidente-br-222.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-23T15:52:33.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/eS9ZY_ERVSWcYEhEXcHxBLyKSD0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/3/h3IWAkTZmYJiAoAGVIeA/edicao-imagens-g1-15-.jpg"
-        },
-        {
-          "clusterId": "b84393e9bd78892c",
-          "slug": "0ea6f1501ba0fa4e",
-          "titulo": "Paraguai decreta estado de “catástrofe climática” e mobiliza soldados após tempestades mortais",
-          "resumo": "Autoridades nacionais de emergência haviam registrado mais de 200 mil pessoas deslocadas ou que precisariam deixar suas casas devido a danos graves",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://www.cnnbrasil.com.br/internacional/paraguai-decreta-estado-de-catastrofe-climatica-e-mobiliza-soldados-apos-tempestades-mortais/"
-            }
-          ],
-          "updatedAt": "2026-12-23T15:52:29.000Z"
-        },
-        {
-          "clusterId": "02fe8f5bb050798f",
-          "slug": "e65d29f225bf4d97",
-          "titulo": "Homem e criança morrem em capotamento de caminhonete na BR-251",
-          "resumo": "Caminhonete capotou na BR-251 Redes sociais Um homem de 49 anos e uma criança de dois anos morreram, e outras duas pessoas ficaram feridas em um acidente com uma caminhonete na BR-251, em Grão Mogol, na noite desta terça-feira (22). Segundo informações da Polícia Rodoviária Federal (PRF), o veículo, que tracionava uma carretinha, capotou na altura do km 410, depois que o motorista perdeu o controle da direção e invadiu a contramão. 📲Clique aqui para seguir o canal do g1 Grande Minas no WhatsApp A PRF informou que as vítimas eram da mesma família e viajavam de São Paulo para Pernambuco. O…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/23/homem-e-crianca-morrem-em-capotamento-de-caminhonete-na-br-251.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-23T15:49:41.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/hRpvANcLF1dmQsdf0oS42urmhk0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/X/9SarB1TRqGw8uvK4dKbw/251caminhonete.jpeg"
-        },
-        {
-          "clusterId": "37cb30be57b488b0",
-          "slug": "97c61256478b9520",
-          "titulo": "Moradores relatam emergência e desespero com queimadas no Pará: “Guerra climática”",
-          "resumo": "CNN Brasil ouviu três moradores da região de Alter do Chão, em Santarém, que sofrem com perdas e fumaça tóxica, e cobram autoridades",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://www.cnnbrasil.com.br/nacional/norte/pa/moradores-relatam-emergencia-e-desespero-com-queimadas-no-para-guerra-climatica/"
-            }
-          ],
-          "updatedAt": "2026-12-23T13:46:24.000Z"
-        },
-        {
-          "clusterId": "42cdf9be5e0b264c",
-          "slug": "252fa1478f0c3ad6",
-          "titulo": "Tempestade nos EUA mata uma pessoa e gera alertas de tornados para mais de 7 milhões no sul do país",
-          "resumo": "Aviso abrangiu áreas nos estados de Lousiana, Missisipi, Florida e Alabama e permaneceu ativo pela manhã desta quarta-feira (23); temporal atingiu o Condado de Jasper, deixando um morto e feridos na região",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://www.cnnbrasil.com.br/internacional/eua-emitem-alerta-para-milhoes-de-pessoas-no-sul-do-pais-apos-tornado-atingir-o-texas/"
-            }
-          ],
-          "updatedAt": "2026-12-23T12:16:12.000Z"
+          "updatedAt": "2026-12-23T18:19:41.000Z"
         },
         {
           "clusterId": "3568380f15ab7e6e",
@@ -540,32 +425,220 @@
       ]
     },
     {
+      "slug": "acidente-de-transito",
+      "label": "Acidente de trânsito",
+      "stories": [
+        {
+          "clusterId": "b6839bade576c521",
+          "slug": "b1f1ba93970317a5",
+          "titulo": "Polícia investiga atropelamento de cadela em Nova Friburgo",
+          "resumo": "Uma cadela da raça Pitbull, de 2 anos, morreu após ser atropelada em Lumiar, Nova Friburgo. A tutora, Rayanne Araújo, afirma que o atropelamento foi intencional e que o incidente foi registrado por câmera de segurança. O vídeo mostra a cadela sendo atingida na rua. A Polícia Civil abriu investigação sobre o caso.",
+          "porQueImporta": "O caso destaca a necessidade de atenção à segurança de animais de estimação em áreas rurais.",
+          "categoria": "Acidente de trânsito",
+          "categoriaSlug": "acidente-de-transito",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/23/video-apos-ver-imagem-de-camera-de-seguranca-tutora-diz-que-homem-atropelou-cadela-de-proposito-policia-investiga.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-23T23:14:24.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/kxx7j5Ca8mnhuz97GFlVVz1UIKY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/0/QosJsWSqyEpllhiFHfNg/cachorra.png"
+        },
+        {
+          "clusterId": "af4a9b21b3b8afd9",
+          "slug": "b99d22ab2cf7999b",
+          "titulo": "Acidente entre carro e caminhão em Teodoro Sampaio",
+          "resumo": "Um motorista de 43 anos perdeu o controle de seu carro e colidiu na traseira de um caminhão estacionado em Teodoro Sampaio, SP, na noite de terça-feira (22). O impacto, registrado por câmeras de segurança, causou destruição na frente e lateral esquerda do veículo. O acidente resultou na morte do motorista.",
+          "porQueImporta": "O caso destaca a importância da atenção ao dirigir em alta velocidade e a necessidade de fiscalização de veículos estacionados em vias públicas.",
+          "categoria": "Acidente de trânsito",
+          "categoriaSlug": "acidente-de-transito",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/23/video-mostra-batida-entre-carro-e-caminhao-que-matou-motorista-em-teodoro-sampaio.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-23T23:11:16.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/D6bAXcDB-nGN31AWZqyYs31-BkM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/Y/hJhNwAROAd2Altu6fjAg/acidente-51-.png"
+        },
+        {
+          "clusterId": "1d16e99435cecabb",
+          "slug": "d66e0b3f1ed57050",
+          "titulo": "Motociclista morre em acidente com carro em Birigui",
+          "resumo": "Um motociclista morreu em um acidente com um carro na Rua Gonçalo Ibanhes, em Birigui, SP, por volta das 12h10. A vítima estava inconsciente quando a equipe da Guarda Civil Municipal chegou ao local. O veículo envolvido era um SUV. O condutor do automóvel havia parado para atender a situação.",
+          "porQueImporta": "O incidente destaca a necessidade de atenção e segurança nas vias urbanas.",
+          "categoria": "Acidente de trânsito",
+          "categoriaSlug": "acidente-de-transito",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/23/motociclista-morre-em-acidente-com-carro-em-rua-de-birigui.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-23T22:25:18.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/d48E9bohmyd3B_2bbnibYZCxz3Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/e/GjgtLdThaBYBB5K4XCfA/design-sem-nome-2026-12-23t192015.113.jpg"
+        },
+        {
+          "clusterId": "867a787a8ec93d28",
+          "slug": "389827c790a17e89",
+          "titulo": "Acidente entre caminhão e quatro carros deixa três feridos na BR-040, em Sete Lagoas",
+          "resumo": "Três pessoas ficaram feridas em colisão entre um caminhão e quatro carros na BR-040, em Sete Lagoas, Minas Gerais, por volta das 16h30. Entre as vítimas estão dois adultos e uma criança, que ficaram presos às ferragens. O Corpo de Bombeiros retirou os feridos dos veículos. O acidente ocorreu na tarde de quarta-feira.",
+          "porQueImporta": "O incidente destaca a necessidade de atenção às condições de tráfego e segurança nas rodovias estaduais.",
+          "categoria": "Acidente de trânsito",
+          "categoriaSlug": "acidente-de-transito",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/23/acidente-entre-caminhao-e-quatro-carros-deixa-tres-feridos-na-br-040-em-sete-lagoas.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-23T22:05:22.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/TYofHgpotmNhWA-_gCa__J8Di7w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/7/nd1zxwThmu0GG7d8RQOw/0-00-jor-acidente-caminhao-via-cristais-4.mxf.png"
+        },
+        {
+          "clusterId": "07f805f9e186ca02",
+          "slug": "adebfd8b5a957935",
+          "titulo": "Caminhonete bate em caminhão na MG-444, mulher gravemente ferida",
+          "resumo": "Na manhã de quarta-feira, 23, a caminhonete colidiu frontalmente com um caminhão na MG-444, km 20, em Capetinga, MG. O acidente ocorreu por volta das 9h30, segundo a Polícia Militar Rodoviária. A mulher que estava na caminhonete ficou gravemente ferida e precisou de atendimento médico urgente. O vídeo do acidente foi enviado por um telespectador da EPTV.",
+          "porQueImporta": "O acidente destaca a necessidade de atenção à segurança viária nas rodovias estaduais.",
+          "categoria": "Acidente de trânsito",
+          "categoriaSlug": "acidente-de-transito",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/23/mulher-fica-gravemente-ferida-apos-batida-entre-caminhonete-e-caminhao-na-mg-444-em-capetinga-mg.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-23T21:45:06.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/V1UA3OAmFVkd024Jv-liXeps73Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/f/Lk3TO9RNiKgC5eVa0ZPA/c3d73000-913f-4b48-a205-5d96dc319c43.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "enchente",
+      "label": "Enchente",
+      "stories": [
+        {
+          "clusterId": "5c8785e7d072af04",
+          "slug": "aa6f19167b52e636",
+          "titulo": "Temporais provocam alagamentos e queda de árvores em cidades do Sul de MG",
+          "resumo": "Chuvas fortes e ventania causaram alagamento em uma das principais ruas de entrada de Bom Repouso e derrubaram árvores em estradas rurais. A chuva durou cerca de uma hora e meia, e o nível da água ainda não diminuiu, obrigando motoristas a usar acesso alternativo. As autoridades pediram cautela e monitoramento das condições.",
+          "porQueImporta": "O evento pode comprometer a mobilidade e a segurança das comunidades locais.",
+          "categoria": "Enchente",
+          "categoriaSlug": "enchente",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/23/temporais-provocam-alagamentos-e-queda-de-arvores-em-cidades-do-sul-de-mg.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-23T23:04:23.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/Y-xRiNasBzLeGYy2AHRechCRxx4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/7/kdMwsuSMix1BMBmBXNFg/chuva-bom-repouso.jpg"
+        },
+        {
+          "clusterId": "9cc73682612420fa",
+          "slug": "1f0a9eab57af1c97",
+          "titulo": "Mato Grosso do Sul registra duas mortes em decorrência de enchentes após fortes chuvas",
+          "resumo": "Dois moradores morreram em Mato Grosso do Sul quando as enchentes atingiram a região. As fortes chuvas causaram alagamentos que levaram ao fatal acidente. As autoridades ainda investigam as circunstâncias do ocorrido. A região permanece sob alerta para novas pancadas de chuva.",
+          "porQueImporta": "O episódio destaca a vulnerabilidade das comunidades rurais a eventos climáticos extremos.",
+          "categoria": "Enchente",
+          "categoriaSlug": "enchente",
+          "sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/nacional/centro-oeste/ms/mato-grosso-do-sul-registra-duas-mortes-em-decorrencia-de-enchentes-apos-fortes-chuvas/"
+            }
+          ],
+          "updatedAt": "2026-12-23T22:00:17.000Z"
+        },
+        {
+          "clusterId": "dca2151f7fc586d3",
+          "slug": "2e7f569654ec285a",
+          "titulo": "Deck do Pico do Urubu em Mogi das Cruzes é interditado",
+          "resumo": "O deck do Pico do Urubu, ponto turístico de Mogi das Cruzes, foi interditado preventivamente nesta quarta-feira após fortes chuvas nas últimas semanas comprometerem a estrutura. A decisão foi tomada pela Prefeitura após vistoria da Coordenadoria Municipal de Proteção e Defesa Civil. A medida visa garantir a segurança dos visitantes.",
+          "porQueImporta": "A interdição evita riscos de acidentes em estrutura danificada por chuvas.",
+          "categoria": "Enchente",
+          "categoriaSlug": "enchente",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/23/deck-do-pico-do-urubu-e-interditado-apos-chuvas-comprometerem-estrutura-em-mogi-das-cruzes.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-23T22:00:06.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/1aR5EOjABgAL98TmHbvNYmTex24=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/P/kQNSecSwq7EeRMVUud1Q/whatsapp-image-2026-12-23-at-17.04.18.jpeg"
+        },
+        {
+          "clusterId": "35314ca72e652659",
+          "slug": "1ddbffc832d7c2ad",
+          "titulo": "Estrada José Benedito dos Santos é interditada após fortes chuvas em Guararema",
+          "resumo": "A Estrada Municipal José Benedito dos Santos, em Guararema, foi interditada na manhã de quarta-feira (23) devido a fortes chuvas que atingiram a cidade. A interdição foi realizada de forma preventiva por motivos de segurança, após vistoria de equipes da Secretaria de Segurança Pública, Transporte e Defesa Civil. A prefeitura está avaliando as condições do trecho para definir as próximas ações.",
+          "porQueImporta": "A interdição impede o tráfego, afetando a mobilidade e a logística local.",
+          "categoria": "Enchente",
+          "categoriaSlug": "enchente",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/23/estrada-e-interditada-apos-fortes-chuvas-em-guararema.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-23T21:41:02.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/-A_17Bggam5HKRigvYvonKBM_qc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/T/kdROC4RtAdKnw0v5RM9w/g1-minimo-1505x850.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "acidente",
+      "label": "Acidente",
+      "stories": [
+        {
+          "clusterId": "df7469582725ede3",
+          "slug": "d2ee3c8eea4147bb",
+          "titulo": "Desabamento de casa em Franco da Rocha",
+          "resumo": "Uma casa de três andares caiu em Franco da Rocha, deixando a região em estado de choque. Moradores relatam que os primeiros andares eram usados como moradia e o terceiro como área de lazer. Imagens aéreas mostram os estragos causados pelo desabamento. A ocorrência gerou preocupação entre os vizinhos e autoridades locais.",
+          "porQueImporta": "O incidente destaca a necessidade de fiscalização e manutenção de construções em áreas urbanas.",
+          "categoria": "Acidente",
+          "categoriaSlug": "acidente",
+          "sources": [
+            {
+              "name": "Metrópoles",
+              "url": "https://www.metropoles.com/sao-paulo/imagem-aerea-mostra-estragos-apos-desabamento-de-casa-em-franco-da-rocha"
+            }
+          ],
+          "updatedAt": "2026-12-23T23:12:14.000Z",
+          "imageUrl": "https://images.metroimg.com/2026/12/whatsapp-image-2026-12-23-at-19-19-39-1.jpeg"
+        }
+      ]
+    },
+    {
+      "slug": "seca",
+      "label": "Seca",
+      "stories": [
+        {
+          "clusterId": "074585343484952a",
+          "slug": "00b88fb4a4318607",
+          "titulo": "Lagoa em Bragança seca e afeta reprodução de espécies amazônicas",
+          "resumo": "Uma lagoa que serve de berçário natural para peixes, caranguejos e siris secou completamente pela primeira vez em Bragança, no Pará, durante a estiagem. Filhotes foram encontrados mortos em terra rachada. A lagoa tem área equivalente a 17 campos de futebol e está localizada na maior faixa contínua de manguezais do planeta. O fenômeno El Niño agravou a estiagem.",
+          "porQueImporta": "A seca compromete a reprodução de espécies nativas e pode impactar ecossistemas de manguezais.",
+          "categoria": "Seca",
+          "categoriaSlug": "seca",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/pa/para/noticia/2026/12/23/lagoa-seca-pela-primeira-vez-em-braganca-e-afeta-reproducao-de-especies-no-para.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-23T22:26:36.000Z"
+        }
+      ]
+    },
+    {
       "slug": "deslizamento",
       "label": "Deslizamento",
       "stories": [
         {
-          "clusterId": "83904ae675effec0",
-          "slug": "c84ed8142763b2fb",
-          "titulo": "Deslizamento de terra causa morte e resgate em Franco da Rocha",
-          "resumo": "Um deslizamento de terra na encosta de Franco da Rocha derrubou um sobrado de três andares, resultando em duas mortes e deixando uma adolescente de 17 anos, Heloísa, resgatada com vida. A vítima resgatada estava consciente e encaminhada ao pronto‑socorro com suspeita de fratura. A mãe da adolescente, Renata, e a avó materna também foram vítimas, sendo uma delas desaparecida. O incidente ocorreu na madrugada de quarta-feira.",
-          "porQueImporta": "O evento destaca a vulnerabilidade de áreas de risco na Grande São Paulo e a necessidade de monitoramento e prevenção de deslizamentos.",
-          "categoria": "Deslizamento",
-          "categoriaSlug": "deslizamento",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/quem-sao-as-vitimas-do-deslizamento-de-terra-que-derrubou-sobrado-de-tres-andares-na-grande-sp.ghtml"
-            },
-            {
-              "name": "Veja",
-              "url": "https://veja.abril.com.br/brasil/duas-pessoas-morrem-em-deslizamento-de-terra-na-grande-sao-paulo/"
-            }
-          ],
-          "updatedAt": "2026-12-23T17:27:26.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/h_qWLIOg9mVDdT64I4L61NcgXgo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/1/ki81blT06j3Zg6LUGc0A/fotojet-171-.jpg"
-        },
-        {
-          "clusterId": "99a48b673df9976a",
+          "clusterId": "2f0b037542d7a827",
           "slug": "419e53a5e64456ce",
           "titulo": "Deslizamento de terra no sul do Peru deixa 35 mortos",
           "resumo": "Um deslizamento de terra atingiu a Rodovia Interoceânica no sul do Peru, bloqueando a rota entre Puno e Madre de Dios. O evento, associado ao fenômeno El Niño, resultou em 35 mortes, segundo autoridades peruanas. Autoridades e moradores continuam buscando corpos no local.",
@@ -576,150 +649,10 @@
             {
               "name": "G1",
               "url": "https://g1.globo.com/mundo/noticia/2026/12/22/deslizamento-de-terra-no-sul-do-peru-deixa-mais-de-20-mortos.ghtml"
-            },
-            {
-              "name": "CNN Brasil",
-              "url": "https://www.cnnbrasil.com.br/internacional/numero-de-mortos-em-deslizamento-de-terra-no-sul-do-peru-sobe/"
             }
           ],
-          "updatedAt": "2026-12-23T14:46:49.000Z",
+          "updatedAt": "2026-12-23T18:10:33.000Z",
           "imageUrl": "https://s2-g1.glbimg.com/gP9Q9H8MGK7JM7IaftuX9i9cH3E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/m/b6gOkbSFGFZv37wQCTUQ/2026-12-22t175941z-1-lynxmpembl1hx-rtroptp-4-peru-weather.jpg"
-        },
-        {
-          "clusterId": "5ca6718173d3f95e",
-          "slug": "0829c1c0576efb2e",
-          "titulo": "Homem fica 30 minutos soterrado após desmoronamento de barranco em Registro",
-          "resumo": "Um homem de 27 anos ficou soterrado por cerca de 30 minutos depois que um barranco desabou em Registro, interior de São Paulo. O Corpo de Bombeiros foi acionado na tarde de terça-feira (22) na Rua Yoshico Samitsu, bairro Serrote. O resgate foi realizado com a vítima consciente, que recebeu atendimento na Unidade de Pronto Atendimento local. O homem sofreu ferimento corto‑contuso na perna esquerda e contusões nas costelas.",
-          "porQueImporta": "O incidente demonstra a importância da resposta rápida dos bombeiros em situações de desmoronamento de barrancos, salvando vidas e reduzindo lesões.",
-          "categoria": "Deslizamento",
-          "categoriaSlug": "deslizamento",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/23/homem-fica-30-minutos-soterrado-apos-desmoronamento-e-e-resgatado-com-vida-em-sp-video.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-23T17:18:40.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/IaY1j-MLjG5tGeD7MWfOWQRqRwk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/v/BherKOThCaenOFeTwwag/homem-soterrado.jpg"
-        },
-        {
-          "clusterId": "d66f81e94310299f",
-          "slug": "e7d11061f0c85ab6",
-          "titulo": "Tarcísio se pronuncia sobre desabamento que soterrou família na Grande SP",
-          "resumo": "Tarcísio, governador da Grande São Paulo, afirmou que todos os recursos necessários para o resgate das vítimas do deslizamento estão sendo mobilizados. O desabamento soterrou uma família na região. As equipes de resgate continuam atuando no local.",
-          "porQueImporta": "A intervenção rápida pode salvar vidas e reduzir impactos na comunidade afetada.",
-          "categoria": "Deslizamento",
-          "categoriaSlug": "deslizamento",
-          "sources": [
-            {
-              "name": "Metrópoles",
-              "url": "https://www.metropoles.com/sao-paulo/tarcisio-se-pronuncia-sobre-desabamento-que-soterrou-familia-na-grande-sp"
-            }
-          ],
-          "updatedAt": "2026-12-23T17:01:54.000Z",
-          "imageUrl": "https://images.metroimg.com/2026/12/tarcisio-alto-tiete-2.jpg"
-        }
-      ]
-    },
-    {
-      "slug": "enchente",
-      "label": "Enchente",
-      "stories": [
-        {
-          "clusterId": "51f99e731286fe5c",
-          "slug": "d1c9890fb046cc6a",
-          "titulo": "Moradores de 10 municípios de Mato Grosso do Sul podem sacar até R$ 6,2 mil do FGTS após enchentes",
-          "resumo": "Moradores de 10 municípios de Mato Grosso do Sul atingidos por enchentes podem solicitar o saque-calamidade do FGTS, retirando até R$ 6.220 de cada conta, limitado ao saldo disponível. O benefício destina-se a trabalhadores que enfrentaram necessidade pessoal, urgente e grave em decorrência de desastres naturais, como alagamentos, deslizamentos de terra e chuvas intensas que atingiram suas residências.",
-          "porQueImporta": "O acesso a recursos financeiros imediatos ajuda os afetados a lidar com os danos e a recuperar suas atividades.",
-          "categoria": "Enchente",
-          "categoriaSlug": "enchente",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/23/moradores-de-10-cidades-de-ms-podem-sacar-ate-r-62-mil-do-fgts-apos-enchentes-veja-passo-a-passo.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-23T17:48:40.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/jp_gWLEqVCdW36qCiihiVKMcAy8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/C/j/W7ie1BQtKTYQORCHzLPA/app-fgts.png"
-        },
-        {
-          "clusterId": "cc7c0e3564956e0f",
-          "slug": "9a6283d14405509a",
-          "titulo": "Rompimento de barragem agrava cheia do rio Dourados em MS",
-          "resumo": "A Usina São João atingiu o distrito de Dourados, provocando uma cheia no rio Dourados. A prefeitura identificou pequenas barragens rompidas na região, que contribuíram para o aumento do nível da água. O evento ocorreu em Mato Grosso do Sul, onde a infraestrutura de barragens foi comprometida.",
-          "porQueImporta": "O rompimento aumentou o risco de inundações e danos à comunidade local.",
-          "categoria": "Enchente",
-          "categoriaSlug": "enchente",
-          "sources": [
-            {
-              "name": "Poder360",
-              "url": "https://www.poder360.com.br/poder-brasil/rompimento-de-barragem-agrava-cheia-do-rio-dourados-em-ms/"
-            }
-          ],
-          "updatedAt": "2026-12-23T17:47:12.000Z"
-        }
-      ]
-    },
-    {
-      "slug": "tempestade",
-      "label": "Tempestade",
-      "stories": [
-        {
-          "clusterId": "166666ebe0dc1f0d",
-          "slug": "e6cd0f6416eb039c",
-          "titulo": "Defesa Civil alerta para onda de calor no Natal e última semana de 2026",
-          "resumo": "A Defesa Civil de São Paulo emitiu alerta para onda de calor entre 23 e 27 de dezembro, com temperaturas de até 39°C em algumas regiões. As máximas na capital devem ficar entre 34°C e 36°C, intensificando-se na véspera e no dia de Natal. A cidade registrou a maior temperatura do ano na terça-feira (22).",
-          "porQueImporta": "O aumento de calor pode elevar riscos de saúde e incêndios.",
-          "categoria": "Tempestade",
-          "categoriaSlug": "tempestade",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/defesa-civil-alerta-para-onda-de-calor-no-natal-e-ultima-semana-de-2026-com-temperaturas-de-ate-39c-no-estado-de-sp.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-23T17:34:13.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/wPwh0PmhSoIUaFJ0pqkIEniyiDc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/K/pAewnnTOmjJBdA1XTWAQ/48-retro-2023-onda-de-calor-em-sao-paulo.jpg"
-        },
-        {
-          "clusterId": "67362a173327d3fc",
-          "slug": "ef8c9622737f0e1d",
-          "titulo": "Temporais causam estragos no Rio Grande do Sul",
-          "resumo": "Temporais atingiram o Rio Grande do Sul desde domingo, afetando 8.094 pessoas em nove ocorrências distribuídas em oito municípios. Foram registradas 330 casas danificadas e 60 destelhadas. Em Alegrete, cerca de 3.000 clientes ficaram sem energia elétrica.",
-          "porQueImporta": "O evento demonstra a intensidade e extensão dos impactos dos temporais na região, afetando a infraestrutura e a vida das pessoas.",
-          "categoria": "Tempestade",
-          "categoriaSlug": "tempestade",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/23/temporais-estragos-pessoas-afetadas-rs.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-23T17:30:40.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/e2ZOrX7xQSls2C2Vh3xRXHMBZIM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/D/wcCe5RRBG9PAUfD7bPeQ/1223-1-1-.jpg"
-        }
-      ]
-    },
-    {
-      "slug": "acidente-de-transito",
-      "label": "Acidente de trânsito",
-      "stories": [
-        {
-          "clusterId": "6fe6ca7b25059e96",
-          "slug": "20a2d4569e68f194",
-          "titulo": "Acidente na BR-365 deixa dois mortos e dois feridos",
-          "resumo": "Um engavetamento envolvendo quatro veículos na BR-365, sentido João Pinheiro, em Paracatu, Minas Gerais, resultou em dois homens mortos e dois feridos. O acidente contou com dois caminhões, uma caminhonete e um veículo leve; três veículos estavam parados em um ponto de pare e siga quando um caminhão que vinha atrás não percebeu a fila e bateu na traseira dos demais.",
-          "porQueImporta": "O caso destaca a necessidade de atenção redobrada em pontos de pare e siga em rodovias de grande tráfego.",
-          "categoria": "Acidente de trânsito",
-          "categoriaSlug": "acidente-de-transito",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/23/engavetamento-com-quatro-veiculos-deixa-dois-mortos-e-dois-feridos-na-br-040-em-mg.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-23T16:14:55.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/ZXgkhYDhvBWyy3tB2w5O3Qlyq_s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/B/BjkOvUTrGmhhRvrbBBeA/acidente-na-br-040-1-.png"
         }
       ]
     }
