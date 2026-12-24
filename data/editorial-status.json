@@ -1,14 +1,9 @@
 {
-  "ranAt": "2026-12-23T18:05:03.517Z",
-  "editionDate": "2026-12-23",
-  "hourUtc": 18,
-  "outcome": "generated",
-  "reason": "\"Calor intenso, deslizamentos e enchentes marcam o dia\" (3 parágrafos)",
-  "providers": [
-    "groq",
-    "cerebras"
-  ],
-  "attempts": [
-    "groq: ok"
-  ]
+  "ranAt": "2026-12-24T03:36:16.340Z",
+  "editionDate": "2026-12-24",
+  "hourUtc": 3,
+  "outcome": "skipped",
+  "reason": "fora da janela (3h < 11h UTC)",
+  "providers": [],
+  "attempts": []
 }
