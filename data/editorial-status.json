@@ -1,14 +1,9 @@
 {
-  "ranAt": "2026-12-24T11:50:49.705Z",
-  "editionDate": "2026-12-24",
-  "hourUtc": 11,
-  "outcome": "generated",
-  "reason": "\"Incidentes de risco aumentam em múltiplas frentes, destacando vulnerabilidade em infraestrutura e clima\" (4 parágrafos)",
-  "providers": [
-    "groq",
-    "cerebras"
-  ],
-  "attempts": [
-    "groq: ok"
-  ]
+  "ranAt": "2026-12-25T06:46:55.322Z",
+  "editionDate": "2026-12-25",
+  "hourUtc": 6,
+  "outcome": "skipped",
+  "reason": "fora da janela (6h < 11h UTC)",
+  "providers": [],
+  "attempts": []
 }
