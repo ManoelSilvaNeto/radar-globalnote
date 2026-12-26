@@ -1,9 +1,14 @@
 {
-  "ranAt": "2026-12-26T07:45:45.210Z",
+  "ranAt": "2026-12-26T15:06:08.791Z",
   "editionDate": "2026-12-26",
-  "hourUtc": 7,
-  "outcome": "skipped",
-  "reason": "fora da janela (7h < 11h UTC)",
-  "providers": [],
-  "attempts": []
+  "hourUtc": 15,
+  "outcome": "generated",
+  "reason": "\"Incêndio em lares de idosos e tempestades em todo o país marcam o dia\" (3 parágrafos)",
+  "providers": [
+    "groq",
+    "cerebras"
+  ],
+  "attempts": [
+    "groq: ok"
+  ]
 }
