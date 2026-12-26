@@ -1,15 +1,9 @@
 {
-  "ranAt": "2026-12-25T20:46:01.769Z",
+  "ranAt": "2026-12-26T01:29:29.967Z",
   "editionDate": "2026-12-25",
-  "hourUtc": 20,
-  "outcome": "not-generated",
-  "reason": "IA fora ou validação reprovou",
-  "providers": [
-    "groq",
-    "cerebras"
-  ],
-  "attempts": [
-    "groq: erro — sem cota (429)",
-    "cerebras: erro — Error: cerebras 402: {\"message\":\"Payment required to access this resource. Visit your billing tab.\",\"type\":\"payment_requ"
-  ]
+  "hourUtc": 1,
+  "outcome": "skipped",
+  "reason": "fora da janela (1h < 11h UTC)",
+  "providers": [],
+  "attempts": []
 }
