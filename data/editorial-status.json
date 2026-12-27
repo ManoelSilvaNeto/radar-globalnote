@@ -1,9 +1,14 @@
 {
-  "ranAt": "2026-12-27T06:19:20.943Z",
+  "ranAt": "2026-12-27T13:50:04.919Z",
   "editionDate": "2026-12-27",
-  "hourUtc": 6,
-  "outcome": "skipped",
-  "reason": "fora da janela (6h < 11h UTC)",
-  "providers": [],
-  "attempts": []
+  "hourUtc": 13,
+  "outcome": "generated",
+  "reason": "\"Incêndios em casas de repouso e alertas climáticos dominam o panorama\" (4 parágrafos)",
+  "providers": [
+    "groq",
+    "cerebras"
+  ],
+  "attempts": [
+    "groq: ok"
+  ]
 }
