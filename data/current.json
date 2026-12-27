@@ -1,9 +1,34 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T13:50:04.919Z",
+  "generatedAt": "2026-12-27T19:01:04.117Z",
   "home": [
     {
-      "clusterId": "20cfbf525570ec33",
+      "clusterId": "5922deb5fe8d24c6",
+      "slug": "18324ce1007a085e",
+      "titulo": "Homem ateia fogo em loja no Méier, dois bombeiros morrem",
+      "resumo": "Um homem entrou em uma loja de produtos domésticos no Méier, na Zona Norte do Rio de Janeiro, e ateou fogo, provocando incêndio que matou dois bombeiros e feriu outro. As imagens de câmeras de segurança mostram o suspeito tentando acessar gavetas e deixando um papel em chamas antes de fugir por uma janela. A Polícia Civil está investigando a motivação do ato, que pode ter sido um furto seguido de incêndio. O Corpo de Bombeiros tentou acessar o subsolo da loja, mas não conseguiu localizar o suspeito.",
+      "porQueImporta": "O incidente resultou em fatalidades de profissionais de emergência e destaca riscos de incêndios em estabelecimentos comerciais.",
+      "categoria": "Incêndio",
+      "categoriaSlug": "incendio",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/bombeiro-morre-em-combate-a-incendio-em-loja-na-zona-norte-do-rio-de-janeiro/"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/rj-homem-invade-loja-e-e-suspeito-de-provocar-incendio-que-matou-bombeiros"
+        },
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/27/video-mostra-homem-ateando-fogo-em-loja-no-meier-incendio-matou-bombeiros.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-27T18:22:01.000Z",
+      "imageUrl": "https://images.metroimg.com/2026/12/whatsapp-image-2026-12-27-at-15-05-20-3x2-1.jpg"
+    },
+    {
+      "clusterId": "3449fd9b643000da",
       "slug": "eea7500ef1788df4",
       "titulo": "Incêndio em casa de repouso na zona leste de São Paulo",
       "resumo": "Um incêndio atingiu o Residencial Novo Amanhecer, localizado na Rua Guarapu, na Vila Curuçá, Zona Leste de São Paulo. O fogo teria sido causado por curto‑circuito em um ventilador e foi controlado na madrugada. Cinco idosos ficaram feridos com queimaduras e inalação de fumaça; uma delas morreu no Hospital de São Mateus e outra permanece internada em estado grave no Hospital do Tatuapé. O local abrigava 14 residentes.",
@@ -16,196 +41,163 @@
           "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/casa-de-repouso-pega-fogo-e-deixa-cinco-feridos-na-zona-leste-de-sao-paulo/"
         },
         {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/sao-paulo/morre-vitima-internada-apos-incendio-em-casa-de-repouso-na-zona-leste-de-sp"
-        },
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/27/incendio-em-casa-de-repouso-deixa-um-idoso-morto-e-quatro-feridos-na-zona-leste-de-sp.ghtml"
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/brasil/incendio-em-casa-de-repouso-na-zona-leste-de-sp-deixa-uma-idosa-morta-e-quatro-feridos/"
         }
       ],
-      "updatedAt": "2026-12-27T13:44:07.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/12/incendio-casa-de-repouso-sao-miguel.jpg"
+      "updatedAt": "2026-12-27T18:17:29.000Z",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-28-at-14.59.49.jpeg"
     },
     {
-      "clusterId": "bb4a4fd7268ada5f",
-      "slug": "1ca8ac3ba7ec66dc",
-      "titulo": "Inmet amplia alerta de onda de calor a 10 estados",
-      "resumo": "O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta vermelho de grande perigo para 1.940 municípios de 10 estados e do Distrito Federal, com previsão de temperaturas 5°C acima da média por mais de cinco dias. O aviso entrou em vigor às 8h45 de domingo e permanece válido até as 23h59 de terça-feira (29/12). O principal risco apontado é à saúde, com possibilidade de máximas de até 41°C em algumas cidades.",
-      "porQueImporta": "A onda de calor pode afetar a saúde de quase 100 milhões de brasileiros.",
+      "clusterId": "b3d81e7e6e9f5d94",
+      "slug": "08af8c79c6a78cdb",
+      "titulo": "Onda de calor persiste em Goiás com risco de exaustão e insolação",
+      "resumo": "A onda de calor continua afetando Goiás, com temperaturas elevadas em todas as regiões e possibilidade de pancadas de chuva isoladas. O bloqueio atmosférico responsável pelo calor intenso deve perder força nos próximos dias, mas as chuvas podem voltar com mais regularidade na primeira semana de janeiro. O Centro de Informações Meteorológicas e Hidrológicas de Goiás alerta para sintomas graves, como exaustão pelo calor e insolação, e recomenda medidas de proteção.",
+      "porQueImporta": "O calor extremo pode causar problemas de saúde graves e impactar a rotina das pessoas.",
       "categoria": "Geral",
       "categoriaSlug": "geral",
       "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/27/inmet-estende-aviso-de-onda-de-calor-ate-a-terca-feira-29-para-10-estados-e-o-distrito-federal.ghtml"
+          "url": "https://g1.globo.com/go/goias/noticia/2026/12/27/ate-quando-vai-a-onda-de-calor-em-goias-veja-como-fica-a-previsao-para-a-ultima-semana-do-ano-no-estado.ghtml"
         },
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-brasil/inmet-amplia-alerta-de-onda-de-calor-a-10-estados/"
-        },
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/rio-42o-inmet-mantem-alerta-vermelho-de-onda-de-calor-para-10-estados-e-df"
+          "name": "BBC Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/cwyvrmn343mo?at_medium=RSS&at_campaign=rss"
         }
       ],
-      "updatedAt": "2026-12-27T13:42:01.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/eAV7dP2QlKmr5CNDRQFLJKlgWFU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/M/w7i4tPR6GqOTY8H3ZDDA/67412030-1004.jpg"
+      "updatedAt": "2026-12-27T16:45:08.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/FbEAzP6t1aYCHpvA-dbu0h_Najw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/7/hAdoo3QUaO57X2VVpaBw/copia-de-copia-de-copia-de-padrao-foto-g1-goias-1-.jpg"
     },
     {
-      "clusterId": "4aadc467d26b9f17",
-      "slug": "5fd1dcae07588140",
-      "titulo": "Incêndio na Casa de Repouso Lírio do Campo mata 14 idosos em Porto Belo",
-      "resumo": "Um incêndio atingiu a Casa de Repouso Lírio do Campo, em Porto Belo, no Litoral Norte de Santa Catarina, matando 14 idosos e ferindo 10 pessoas. O fogo teria se iniciado por volta das 19h30 de sexta-feira (25) e pode ter sido agravado por cilindros de oxigênio. O município decretou situação de emergência e a perícia investiga a origem do fogo e as condições de segurança da estrutura. Cinco dos feridos receberam alta, enquanto dois continuam internados.",
-      "porQueImporta": "O incidente destaca a necessidade de fiscalização e segurança em estabelecimentos de cuidado a idosos.",
+      "clusterId": "a17794237a292abd",
+      "slug": "f2fd39fd7f089822",
+      "titulo": "Incêndio em casa de repouso em Porto Belo causa 14 mortes",
+      "resumo": "Um incêndio na Casa de Repouso Lírios do Campo, em Porto Belo, Santa Catarina, resultou na morte de 14 idosos na noite de Natal. Vizinhos arriscaram-se para resgatar sobreviventes, alguns dos quais foram levados à UPA local. A perícia ainda investiga a origem do fogo e as condições de segurança do estabelecimento.",
+      "porQueImporta": "O episódio destaca a necessidade de fiscalização e medidas de segurança em casas de repouso.",
       "categoria": "Incêndio",
       "categoriaSlug": "incendio",
       "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/27/porto-belo-decreta-situacao-de-emergencia-apos-incendio-que-matou-idosos-porto-belo.ghtml"
-        },
         {
           "name": "Veja",
           "url": "https://veja.abril.com.br/brasil/incendio-em-porto-belo-o-que-ainda-falta-esclarecer-sobre-a-tragedia-que-matou-14-idosos/"
-        }
-      ],
-      "updatedAt": "2026-12-27T13:41:47.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/NwkQw-lBUTo0R6MebCZg0i3NK9M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/s/JJBqj1SbukEAKLcQd2BQ/image-62-.png"
-    },
-    {
-      "clusterId": "9ed0e2ee48f392f0",
-      "slug": "73194cf7d4c201c9",
-      "titulo": "Incêndio em casa de repouso deixa 14 mortos em Porto Belo",
-      "resumo": "Um incêndio atingiu uma casa de repouso em Porto Belo, Santa Catarina, resultando em 14 óbitos, todos idosos residentes do local. Os sobreviventes foram encaminhados à rede hospitalar regional. O Corpo de Bombeiros realizou transferência aérea de um homem gravemente queimado que estava ajudando no resgate.",
-      "porQueImporta": "O evento destaca a vulnerabilidade de idosos em estabelecimentos de cuidados e a necessidade de medidas de segurança eficazes.",
-      "categoria": "Incêndio",
-      "categoriaSlug": "incendio",
-      "sources": [
-        {
-          "name": "Veja",
-          "url": "https://veja.abril.com.br/brasil/quem-sao-as-vitimas-fatais-do-incendio-em-casa-de-repouso-de-sc/"
         },
-        {
-          "name": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/nacional/sul/sc/prefeitura-decreta-emergencia-em-area-de-incendio-com-14-mortos-em-casa-de-repouso-em-sc/"
-        }
-      ],
-      "updatedAt": "2026-12-27T12:56:26.000Z",
-      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-15.13.10.jpeg"
-    },
-    {
-      "clusterId": "bfdede7b04319718",
-      "slug": "3d79dacc7594f750",
-      "titulo": "Incêndio no Terminal São Mateus causado por queda de balão",
-      "resumo": "Um balão caiu sobre o Terminal São Mateus, na Zona Leste de São Paulo, provocando incêndio na manhã de domingo. O Corpo de Bombeiros foi acionado às 7h36 e enviou cinco viaturas ao local. O terminal, que atende 30 linhas de ônibus, foi evacuado e ainda estava em combate ao fogo. Não houve registro de vítimas.",
-      "porQueImporta": "O incidente afetou um importante ponto de transporte público na capital.",
-      "categoria": "Incêndio",
-      "categoriaSlug": "incendio",
-      "sources": [
         {
           "name": "G1",
-          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/27/queda-de-balao-provoca-incendio-no-terminal-sao-mateus-na-zona-leste-de-sp.ghtml"
-        },
+          "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/27/vizinhos-relatam-corrente-ajuda-para-salvar-idosos-incendio-sc-14-morreram.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-27T16:33:05.000Z",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/google-casa-de-repouso-lirio-do-campo.jpg"
+    },
+    {
+      "clusterId": "d8d4c098d06820e7",
+      "slug": "55944d354df937bf",
+      "titulo": "Incêndio no Terminal São Mateus após queda de balão",
+      "resumo": "Um balão caiu sobre o Terminal São Mateus, provocando incêndio que afetou cerca de 300 m² da estrutura na Zona Leste de São Paulo. O local foi evacuado e as equipes de combate ao fogo foram acionadas. O terminal, que atende 15 a 30 linhas de ônibus, passou a atender passageiros no lado externo.",
+      "porQueImporta": "O incidente interrompeu o transporte de milhares de passageiros e exigiu mobilização de equipes de emergência.",
+      "categoria": "Incêndio",
+      "categoriaSlug": "incendio",
+      "sources": [
         {
           "name": "CNN Brasil",
           "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-terminal-de-onibus-pega-fogo-apos-queda-de-balao-na-zona-leste-de-sao-paulo/"
-        }
-      ],
-      "updatedAt": "2026-12-27T12:15:55.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/5CyqHONR_YNWVWl2yHze4BVF2go=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/3/JOQnytTvydgvGsPRbbRg/fotojet-2026-12-27t091049.441.jpg"
-    },
-    {
-      "clusterId": "dd7e9b69b81ece8e",
-      "slug": "48cbaeee237fea90",
-      "titulo": "Treze mortes na Bolívia por onda de calor associada ao El Niño",
-      "resumo": "Treze pessoas morreram na Bolívia devido a uma onda de calor ligada ao El Niño. O presidente Rodrigo Paz relatou que o país enfrenta simultaneamente calor extremo no sul e enchentes no norte. A situação destaca a vulnerabilidade regional a eventos climáticos extremos. O número de vítimas reflete a gravidade das condições de calor intenso.",
-      "porQueImporta": "O caso evidencia os impactos diretos das mudanças climáticas na saúde pública e na infraestrutura dos países sul-americanos.",
-      "categoria": "Tempestade",
-      "categoriaSlug": "tempestade",
-      "sources": [
+        },
         {
           "name": "Veja",
-          "url": "https://veja.abril.com.br/mundo/treze-morrem-na-bolivia-por-onda-de-calor-associada-ao-el-nino-diz-presidente/"
-        },
-        {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-internacional/onda-de-calor-associada-ao-el-nino-deixa-13-mortos-na-bolivia/"
+          "url": "https://veja.abril.com.br/brasil/queda-de-balao-provoca-incendio-no-terminal-sao-mateus-veja-o-que-se-sabe/"
         }
       ],
-      "updatedAt": "2026-12-27T11:34:18.000Z",
-      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/bolivia-bermejo-fronteira-argentina.jpg"
+      "updatedAt": "2026-12-27T15:31:51.000Z",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/IMG_8900.webp"
     },
     {
-      "clusterId": "1ef63607db6b6640",
-      "slug": "dc12c5c286161d70",
-      "titulo": "Tsunami meteorológico e tempestade de areia atingem Praia do Cardoso",
-      "resumo": "Na Praia do Cardoso, em Laguna, foram registrados ventos de até 100 km/h, provocando um tsunami meteorológico e uma tempestade de areia em 48 horas. Banhistas ficaram assustados com a onda de areia e a força dos ventos. As autoridades alertaram para a atenção dos frequentadores da praia.",
-      "porQueImporta": "O evento pode causar riscos à saúde e à segurança dos banhistas e impactar o turismo local.",
-      "categoria": "Tempestade",
-      "categoriaSlug": "tempestade",
-      "sources": [
-        {
-          "name": "Metrópoles",
-          "url": "https://www.metropoles.com/brasil/praia-de-sc-registra-2o-tsunami-meteorologico-e-tempestade-de-areia-em-48h"
-        }
-      ],
-      "updatedAt": "2026-12-27T13:46:41.000Z",
-      "imageUrl": "https://images.metroimg.com/2026/12/tsunami-sc.jpeg"
-    },
-    {
-      "clusterId": "d83b84a867fd11c1",
-      "slug": "0016203efde0f009",
-      "titulo": "El Niño provoca deslizamentos e mortes na América do Sul",
-      "resumo": "O fenômeno El Niño já causou centenas de mortos e dezenas de milhares de desabrigados na América Latina. No Equador, 17 pessoas morreram em deslizamentos de terra associados às fortes chuvas, e 20 ficaram desaparecidas. O impacto também afeta o Peru e o Paraguai.",
-      "porQueImporta": "O aumento de desastres naturais compromete a segurança e a infraestrutura das comunidades afetadas.",
-      "categoria": "Deslizamento",
-      "categoriaSlug": "deslizamento",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/26/el-nino-na-america-do-sul-deslizamentos-e-chuvas-no-equador-deixam-17-mortos.ghtml"
-        },
-        {
-          "name": "DW Brasil",
-          "url": "https://www.dw.com/pt-br/el-niño-deixa-rastro-de-destruição-na-américa-latina/a-80299362?maca=bra-rss-br-all-1030-rdf"
-        }
-      ],
-      "updatedAt": "2026-12-26T21:39:00.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/pf1RHZhVUvqssNgcxATeGsz6s8Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/c/SowmAZQMG5XmF3eK065w/2026-12-21t040139z-1324320559-rc2rbpakzqrf-rtrmadp-3-ecuador-floods.jpg"
-    },
-    {
-      "clusterId": "210361da1d307e5e",
-      "slug": "a16ab4930e16dc54",
-      "titulo": "Chuva e ventos fortes causam quedas de árvores e destelhamentos em Angra dos Reis",
-      "resumo": "No sábado, 26, chuva com ventos fortes provocou quedas de árvores e destelhamentos de residências nos bairros Bracuí e Ariró, em Angra dos Reis. A Defesa Civil relatou bloqueio de ruas e veículos impossibilitados de transitar. Não houve feridos.",
-      "porQueImporta": "O evento comprometeu a mobilidade urbana e a segurança das residências locais.",
-      "categoria": "Tempestade",
-      "categoriaSlug": "tempestade",
-      "sources": [
-        {
-          "name": "G1",
-          "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/27/chuva-e-ventos-fortes-provocam-quedas-de-arvores-e-destelhamentos-em-angra-dos-reis.ghtml"
-        }
-      ],
-      "updatedAt": "2026-12-27T13:34:50.000Z",
-      "imageUrl": "https://s2-g1.glbimg.com/rGVuGrfsrgvnYsrh6ZzvhHdX7to=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/5/B3AdSySGi1EKXV3CPicA/image-2-1-.png"
-    },
-    {
-      "clusterId": "7e0ffcbe6e27de37",
-      "slug": "0830c3f8d751fc22",
-      "titulo": "Presidente da Abrasel alerta que comer vai ficar mais caro em 2027",
-      "resumo": "O presidente da Abrasel afirmou que os preços dos alimentos nos restaurantes devem subir em 2027 devido a fatores como fim da política 6 X 1, reforma tributária e aumento de juros. Ele descreveu a situação como uma “tempestade perfeita” que pode afetar o setor de bares e restaurantes. A entidade que representa o comércio de alimentação destaca a necessidade de atenção por parte dos consumidores e dos empreendedores.",
-      "porQueImporta": "O aumento previsto pode elevar o custo de vida e afetar o poder de compra dos consumidores.",
+      "clusterId": "500d74a74d259825",
+      "slug": "edb5d8b2c8c3d67d",
+      "titulo": "Inmet emite alerta vermelho para calor extremo em quase 2 mil cidades",
+      "resumo": "O Instituto Nacional de Meteorologia (Inmet) emitiu alerta vermelho para quase 2 mil cidades em 10 estados, indicando temperaturas entre 34°C e 35°C neste domingo, 27. A onda de calor, associada ao fenômeno El Niño, deve persistir até os primeiros dias de janeiro. O órgão também alertou para possíveis tempestades no fim de semana.",
+      "porQueImporta": "O alerta indica risco de saúde pública e impactos em infraestrutura devido ao calor extremo.",
       "categoria": "Geral",
       "categoriaSlug": "geral",
       "sources": [
         {
-          "name": "Poder360",
-          "url": "https://www.poder360.com.br/poder-economia/presidente-da-abrasel-diz-que-comer-vai-ficar-mais-caro-em-2027/"
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/brasil/inmet-coloca-onze-estados-brasileiros-em-alerta-para-onda-de-calor/"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/brasil/inmet-emite-alerta-vermelho-para-calor-extremo-em-quase-2-mil-cidades-em-10-estados-veja-quais/"
         }
       ],
-      "updatedAt": "2026-12-27T13:31:16.000Z"
+      "updatedAt": "2026-12-27T15:29:03.000Z",
+      "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/54318293152_172e5e72bb_k.jpg"
+    },
+    {
+      "clusterId": "e1d0cf5f4afe0529",
+      "slug": "83aba0fc53c9f2eb",
+      "titulo": "Suspeito morre em acidente após matar mulher a facadas",
+      "resumo": "Um homem de 43 anos, Elizeu Saraiva da Costa, matou uma mulher a facadas na frente do filho na noite de sábado. O crime foi investigado como feminicídio. Em seguida, o suspeito colidiu contra um caminhão e morreu.",
+      "porQueImporta": "O caso envolve violência doméstica e fatalidade em trânsito, destacando riscos de violência e acidentes de rua.",
+      "categoria": "Geral",
+      "categoriaSlug": "geral",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/distrito-federal/na-mira/apos-matar-mulher-a-facadas-na-frete-do-filho-suspeito-morre-em-acidente"
+        }
+      ],
+      "updatedAt": "2026-12-27T18:44:30.000Z",
+      "imageUrl": "https://images.metroimg.com/2026/12/mtt.jpg"
+    },
+    {
+      "clusterId": "7f2a9d4b2e111e51",
+      "slug": "be657bdcb5082b80",
+      "titulo": "Acidente entre ônibus e carro derruba poste de semáforo em BH",
+      "resumo": "Um ônibus da linha 9202 e um carro colidiram na Rua Domingos Vieira, no bairro Santa Efigênia, em Belo Horizonte. O carro teria avançado a sinalização, atingindo a lateral do coletivo. O impacto derrubou o poste do semáforo. Ninguém ficou ferido.",
+      "porQueImporta": "O acidente demonstra risco de acidentes de trânsito em áreas urbanas, afetando a infraestrutura viária.",
+      "categoria": "Acidente de trânsito",
+      "categoriaSlug": "acidente-de-transito",
+      "sources": [
+        {
+          "name": "G1",
+          "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/27/acidente-entre-onibus-carro-bairro-santa-efigenia-bh.ghtml"
+        }
+      ],
+      "updatedAt": "2026-12-27T18:40:17.000Z",
+      "imageUrl": "https://s2-g1.glbimg.com/zaitQzWTPC9m70WERp5fDvPSX6I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/L/oJuBihToK3gUYP5f8Vwg/captura-de-tela-2026-12-27-152744.png"
+    },
+    {
+      "clusterId": "17610d61d85d613d",
+      "slug": "1699da6ef593b640",
+      "titulo": "Possível ciclone-bomba ameaça tempestades, neve e ventania nos EUA",
+      "resumo": "Um fenômeno chamado nor'easter pode gerar rajadas de vento de até 113 km/h e provocar cortes de energia no litoral. Chuvas acumuladas entre 50 e 100 milímetros devem atingir o Meio-Atlântico e a Nova Inglaterra. A tempestade pode causar neve e ventania em regiões costeiras.",
+      "porQueImporta": "O evento pode afetar a infraestrutura e a segurança de comunidades costeiras.",
+      "categoria": "Tempestade",
+      "categoriaSlug": "tempestade",
+      "sources": [
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/possivel-ciclone-bomba-ameaca-tempestades-neve-e-ventania-nos-eua/"
+        }
+      ],
+      "updatedAt": "2026-12-27T18:32:21.000Z"
+    },
+    {
+      "clusterId": "60d24fc18dc2873a",
+      "slug": "163e28ed4378bd42",
+      "titulo": "Mãe, filha e nora morrem em acidente entre caminhão e caminhonete no RS",
+      "resumo": "Um acidente envolvendo um caminhão e uma caminhonete no Rio Grande do Sul resultou na morte de uma mãe, sua filha e a nora da família. O motorista do caminhão abandonou o local sem prestar socorro. As autoridades identificaram o condutor, mas seu paradeiro permanece desconhecido.",
+      "porQueImporta": "O incidente destaca a gravidade de acidentes de trânsito e a importância da responsabilidade dos motoristas.",
+      "categoria": "Acidente de trânsito",
+      "categoriaSlug": "acidente-de-transito",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/mae-filha-e-nora-morrem-em-acidente-entre-caminhao-e-caminhonete-no-rs"
+        }
+      ],
+      "updatedAt": "2026-12-27T18:27:16.000Z",
+      "imageUrl": "https://images.metroimg.com/2026/12/mae-filha-e-nora-morrem-em-acidente-entre-caminhao-e-caminhonete-no-rs-2.jpg"
     }
   ],
   "categorias": [
@@ -214,79 +206,383 @@
       "label": "Geral",
       "stories": [
         {
-          "clusterId": "bb4a4fd7268ada5f",
-          "slug": "1ca8ac3ba7ec66dc",
-          "titulo": "Inmet amplia alerta de onda de calor a 10 estados",
-          "resumo": "O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta vermelho de grande perigo para 1.940 municípios de 10 estados e do Distrito Federal, com previsão de temperaturas 5°C acima da média por mais de cinco dias. O aviso entrou em vigor às 8h45 de domingo e permanece válido até as 23h59 de terça-feira (29/12). O principal risco apontado é à saúde, com possibilidade de máximas de até 41°C em algumas cidades.",
-          "porQueImporta": "A onda de calor pode afetar a saúde de quase 100 milhões de brasileiros.",
+          "clusterId": "b3d81e7e6e9f5d94",
+          "slug": "08af8c79c6a78cdb",
+          "titulo": "Onda de calor persiste em Goiás com risco de exaustão e insolação",
+          "resumo": "A onda de calor continua afetando Goiás, com temperaturas elevadas em todas as regiões e possibilidade de pancadas de chuva isoladas. O bloqueio atmosférico responsável pelo calor intenso deve perder força nos próximos dias, mas as chuvas podem voltar com mais regularidade na primeira semana de janeiro. O Centro de Informações Meteorológicas e Hidrológicas de Goiás alerta para sintomas graves, como exaustão pelo calor e insolação, e recomenda medidas de proteção.",
+          "porQueImporta": "O calor extremo pode causar problemas de saúde graves e impactar a rotina das pessoas.",
           "categoria": "Geral",
           "categoriaSlug": "geral",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/27/inmet-estende-aviso-de-onda-de-calor-ate-a-terca-feira-29-para-10-estados-e-o-distrito-federal.ghtml"
+              "url": "https://g1.globo.com/go/goias/noticia/2026/12/27/ate-quando-vai-a-onda-de-calor-em-goias-veja-como-fica-a-previsao-para-a-ultima-semana-do-ano-no-estado.ghtml"
             },
             {
-              "name": "Poder360",
-              "url": "https://www.poder360.com.br/poder-brasil/inmet-amplia-alerta-de-onda-de-calor-a-10-estados/"
+              "name": "BBC Brasil",
+              "url": "https://www.bbc.com/portuguese/articles/cwyvrmn343mo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "updatedAt": "2026-12-27T16:45:08.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/FbEAzP6t1aYCHpvA-dbu0h_Najw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/7/hAdoo3QUaO57X2VVpaBw/copia-de-copia-de-copia-de-padrao-foto-g1-goias-1-.jpg"
+        },
+        {
+          "clusterId": "500d74a74d259825",
+          "slug": "edb5d8b2c8c3d67d",
+          "titulo": "Inmet emite alerta vermelho para calor extremo em quase 2 mil cidades",
+          "resumo": "O Instituto Nacional de Meteorologia (Inmet) emitiu alerta vermelho para quase 2 mil cidades em 10 estados, indicando temperaturas entre 34°C e 35°C neste domingo, 27. A onda de calor, associada ao fenômeno El Niño, deve persistir até os primeiros dias de janeiro. O órgão também alertou para possíveis tempestades no fim de semana.",
+          "porQueImporta": "O alerta indica risco de saúde pública e impactos em infraestrutura devido ao calor extremo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "Veja",
+              "url": "https://veja.abril.com.br/brasil/inmet-coloca-onze-estados-brasileiros-em-alerta-para-onda-de-calor/"
             },
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/nacional/brasil/inmet-emite-alerta-vermelho-para-calor-extremo-em-quase-2-mil-cidades-em-10-estados-veja-quais/"
+            }
+          ],
+          "updatedAt": "2026-12-27T15:29:03.000Z",
+          "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/54318293152_172e5e72bb_k.jpg"
+        },
+        {
+          "clusterId": "e1d0cf5f4afe0529",
+          "slug": "83aba0fc53c9f2eb",
+          "titulo": "Suspeito morre em acidente após matar mulher a facadas",
+          "resumo": "Um homem de 43 anos, Elizeu Saraiva da Costa, matou uma mulher a facadas na frente do filho na noite de sábado. O crime foi investigado como feminicídio. Em seguida, o suspeito colidiu contra um caminhão e morreu.",
+          "porQueImporta": "O caso envolve violência doméstica e fatalidade em trânsito, destacando riscos de violência e acidentes de rua.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
             {
               "name": "Metrópoles",
-              "url": "https://www.metropoles.com/brasil/rio-42o-inmet-mantem-alerta-vermelho-de-onda-de-calor-para-10-estados-e-df"
+              "url": "https://www.metropoles.com/distrito-federal/na-mira/apos-matar-mulher-a-facadas-na-frete-do-filho-suspeito-morre-em-acidente"
             }
           ],
-          "updatedAt": "2026-12-27T13:42:01.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/eAV7dP2QlKmr5CNDRQFLJKlgWFU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/M/w7i4tPR6GqOTY8H3ZDDA/67412030-1004.jpg"
+          "updatedAt": "2026-12-27T18:44:30.000Z",
+          "imageUrl": "https://images.metroimg.com/2026/12/mtt.jpg"
         },
         {
-          "clusterId": "7e0ffcbe6e27de37",
-          "slug": "0830c3f8d751fc22",
-          "titulo": "Presidente da Abrasel alerta que comer vai ficar mais caro em 2027",
-          "resumo": "O presidente da Abrasel afirmou que os preços dos alimentos nos restaurantes devem subir em 2027 devido a fatores como fim da política 6 X 1, reforma tributária e aumento de juros. Ele descreveu a situação como uma “tempestade perfeita” que pode afetar o setor de bares e restaurantes. A entidade que representa o comércio de alimentação destaca a necessidade de atenção por parte dos consumidores e dos empreendedores.",
-          "porQueImporta": "O aumento previsto pode elevar o custo de vida e afetar o poder de compra dos consumidores.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "Poder360",
-              "url": "https://www.poder360.com.br/poder-economia/presidente-da-abrasel-diz-que-comer-vai-ficar-mais-caro-em-2027/"
-            }
-          ],
-          "updatedAt": "2026-12-27T13:31:16.000Z"
-        },
-        {
-          "clusterId": "fa47419738ad5ad6",
-          "slug": "34a6f31f85108a94",
-          "titulo": "Mulher de 27 anos é morta a facadas pelo companheiro em Alta Floresta",
-          "resumo": "Uma mulher de 27 anos, identificada como Gislaine de Souza dos Santos, foi morta a facadas na noite de sábado em Alta Floresta, Mato Grosso. O suspeito é o companheiro dela, 43 anos, que fugiu após o ataque. O filho de 7 anos presenciou o crime. A polícia chegou ao local após ser informada por um motociclista.",
-          "porQueImporta": "O caso destaca a violência doméstica e a necessidade de proteção às vítimas e crianças.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/27/mulher-e-morta-a-facadas-pelo-companheiro-na-frente-do-filho-de-7-anos-em-mt.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-27T13:14:55.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/H4VaiWH1u2XARZLaPH9VSfy7rjk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/T/becOMkRoqA2C0RhFKfWQ/foto-g1-100-.png"
-        },
-        {
-          "clusterId": "06ff3eb2be507620",
-          "slug": "a1e21a08a68e2bbb",
-          "titulo": "Homem fantasiado de 'Fofão' é conduzido à delegacia após subir em base policial e quebrar teto, em João Pessoa",
-          "resumo": "Homem fantasiado de 'Fofão\" é conduzido pela polícia após subir em guarita, na Paraíba Um homem identificado como Andrew Mello, que estava fantasiado de \"Fofão\", foi conduzido para a Delegacia de Polícia Civil, após subir no teto de uma base da Polícia Militar e quebrá-lo, na noite do sábado (26), na orla de João Pessoa. Veja o vídeo acima. ✅ Clique aqui para seguir o canal do g1 PB no WhatsApp Imagens registradas por pessoas que passavam no local no momento registraram quando o homem estava dançando durante uma apresentação de um grupo de paródia da \"Carreta Furacão\", cujo original foi…",
+          "clusterId": "36da364c480cfda8",
+          "slug": "e84a039f0770576b",
+          "titulo": "Acidente com capotamento e batida traseira deixa quatro pessoas feridas na Fernão Dias, em MG",
+          "resumo": "Capotamento seguido de batida traseira deixa quatro pessoas feridas na Fernão Dias, em MG Um acidente envolvendo dois carros deixou quatro pessoas feridas na manhã deste domingo (27), na Rodovia Fernão Dias (BR-381), em Careaçu (MG). A batida causou congestionamento no trecho. 📲 Siga a página do g1 Sul de Minas no Instagram Segundo a concessionária Motiva Minas_SP, a ocorrência envolveu um capotamento seguido de uma batida traseira, na altura do km 820, no sentido São Paulo. De acordo com a concessionária, seis pessoas estavam envolvidas no acidente. Quatro tiveram ferimentos moderados e…",
           "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
           "categoria": "Geral",
           "categoriaSlug": "geral",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/27/homem-fantasiado-de-fofao-e-conduzido-a-delegacia-apos-subir-em-base-policial-e-quebrar-teto-em-joao-pessoa.ghtml"
+              "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/27/acidente-fernao-dias-careacu-mg.ghtml"
             }
           ],
-          "updatedAt": "2026-12-27T12:47:56.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/V6xu_iPX2mUcnZkzrcRfBWkwE_c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/t/JZWuA8S5acFjs2lT5H0w/whatsapp-image-2026-12-27-at-09.43.06-2-1-.jpeg"
+          "updatedAt": "2026-12-27T17:46:56.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/pXwDr6hEhexonGPqLeQlSC5dVfk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/Z/C9hFY5Sj6a8xdagfQMTQ/acidente-careacu2.png"
+        },
+        {
+          "clusterId": "6b68ed48ad9377b6",
+          "slug": "409354f0c94ce53a",
+          "titulo": "FOTOS: onda de calor com sensação térmica de 42°C faz capixabas e turistas lotarem praias para se refrescar no verão",
+          "resumo": "Gazeta O domingo de muito sol quente e muito calor fez os capixabas e turistas lotarem as praias ao longo do litoral. Em Vila Velha, na Grande Vitória, a faixa de areia da Praia da Sereira, no bairro Praia da Costa, ficou tomada de gente, com cada centímetro sendo muito disputado por banhistas e guarda-sol (veja a galeria de fotos mais abaixo). Os termômetros chegaram a quase 40°C na Grande Vitória, com sensação térmica ainda mais elevada, de 42°C. Para refrescar, no Parque da Prainha, na mesma cidade, várias pessoas, principalmente crianças, aproveitaram as águas dos chafarizes para se…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/fotos-onda-de-calor-com-sensacao-termica-de-42c-faz-capixabas-e-turistas-lotarem-praias-para-se-refrescar.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-27T17:33:37.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/aLVCYiadt3hSdIzt0ZesOacv8k0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/R/d2gQ2yR4OXdBsKKLnKYQ/thumb-fotos-38-.jpg"
+        },
+        {
+          "clusterId": "2a73791845b8ca81",
+          "slug": "960be844b0668f23",
+          "titulo": "Jovem de 18 anos morre e outro fica ferido em acidente de moto na PI-354, no Centro-Norte do Piauí",
+          "resumo": "Instituto de Medicina Legal (IML) em Teresina Laura Moura / g1 Cícero Henrique Alves Lopes, de 18 anos, morreu em um acidente de motocicleta na madrugada deste domingo (27), na PI-354, entre os municípios de Barro Duro e Olho d'Água do Piauí. Outro jovem, Natiel Rodrigues de Sousa, também de 18 anos, estava no veículo e ficou ferido. LEIA TAMBÉM: Jovem de 25 anos morre após acidente de motocicleta no interior do Piauí Segundo informações do Grupamento de Polícia Militar (GPM) de Barro Duro, os primeiros levantamentos indicam que o condutor perdeu o controle da motocicleta, provocando a queda…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/27/jovem-de-25-anos-morre-apos-acidente.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-27T17:17:59.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/9vBF9b5DJxKnI7YtEMof-GrNXDY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/S/5li7c3SBAxWSMzaAg9jA/design-sem-nome-8-.png"
+        },
+        {
+          "clusterId": "ddd56b7d2dc29eb7",
+          "slug": "1b9fa7b7e656eb19",
+          "titulo": "VÍDEO: cachorro 'caramelo' se refresca em fonte de praça durante onda de calor no interior de SP",
+          "resumo": "Cachorro ‘caramelo’ se refresca em fonte de praça de Rio Preto, SP 🐕 Um cachorro \"caramelo\" foi flagrado aproveitando a água da fonte da Praça Rui Barbosa, em São José do Rio Preto(SP), para se refrescar do calor intenso na quarta-feira (24), véspera de Natal. O vídeo foi gravado pelo morador Éd Mendonça, de 54 anos, que passava pelo local com a mãe enquanto comprava os presentes para a ceia natalina quando viu uma movimentação de pessoas rindo e tirando foto. Veja acima. 📲 Participe do canal do g1 Rio Preto e Araçatuba no WhatsApp Segundo ele, dois cachorros que acompanhavam um morador em…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/27/video-cachorro-caramelo-se-refresca-em-fonte-de-praca-durante-onda-de-calor-no-interior-de-sp.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-27T17:06:36.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/oRl1RPiqn-mTZbvBFFSMa4GZX6c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/b/HX1wmZSYuUj15SYlZAUQ/g1-2026-12-26t153539.904.jpg"
+        },
+        {
+          "clusterId": "8504151eb3b67822",
+          "slug": "0d5693f9ef187eae",
+          "titulo": "Acidentes deixam mortos e feridos em rodovias de Sergipe",
+          "resumo": "Acidentes deixam mortos e feridos em rodovias de Sergipe BPRv/Divulgação Duas pessoas morreram e uma ficou ferida em dois acidentes em rodovias de Sergipe neste final de semana. Um dos acidentes aconteceu na noite deste sábado (26), na SE-265, em Itaporanga d’Ajuda. Segundo o Batalhão de Polícia Rodoviária Estadual (BPRv), um carro tentou fazer uma conversão à esquerda sem respeitar a preferência de uma moto que vinha no sentido contrário. Os veículos colidiram. ✅ Clique aqui para seguir o canal do g1 SE no WhatsApp O motociclista, de 25 anos, morreu no local. Já o passageiro da moto, de 57…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/27/acidentes-deixam-mortos-e-feridos-em-rodovias-de-sergipe.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-27T17:03:38.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/qbEZdbyVcDnVNBws-RJ77p5RM5Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/H/9uCZBMTJm9h3q9yFQCQw/colagem-1798390825559.jpg"
+        },
+        {
+          "clusterId": "5f84d5d33185dbac",
+          "slug": "605e4a1744cfef70",
+          "titulo": "Chuva de granizo surpreende moradores de Aiuaba, no interior do Ceará",
+          "resumo": "Chuva de granizo surpreende moradores de Aiuaba, no interior do Ceará Uma chuva de granizo surpreendeu moradores da localidade de Jerá, na zona rural de Aiuaba, no Sertão dos Inhamuns, no interior do Ceará. A chuva de \"pedras de gelo\" ocorreu no fim da tarde deste sábado (26) e chamou a atenção de quem estava na região. Siga o canal do g1 Ceará no WhatsApp O fenômeno foi registrado nas proximidades do distrito de Bom Nome. Em um vídeo feito por moradores durante a ocorrência, uma das pessoas brinca com a situação e diz a outra que “não é o mundo se acabando”, enquanto demonstra surpresa com a…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/27/chuva-de-granizo-surpreende-moradores-de-aiuaba-no-interior-do-ceara.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-27T16:58:29.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/lqRHaVgXOCiEbnmbILRd0SjnG5g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/c/NJY4BWQyGmrf4w6pCAdw/chuva-granizo-ceara.jpg"
+        },
+        {
+          "clusterId": "44c8736c141a5fd2",
+          "slug": "3af9714fe7eec5da",
+          "titulo": "Tumulto em show de rapper francês deixa dezenas de mortos em Camarões",
+          "resumo": "Multidão tentava entrar em estádio na capital do país para assistir a apresentação do rapper Tiakola. Incidente provocou mais de 20 mortes e deixou feridos. Espetáculo foi cancelado após a tragédia.",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "DW Brasil",
+              "url": "https://www.dw.com/pt-br/tumulto-em-show-de-rapper-francês-deixa-dezenas-de-mortos-em-camarões/a-80301552?maca=bra-rss-br-all-1030-rdf"
+            }
+          ],
+          "updatedAt": "2026-12-27T16:54:00.000Z"
+        },
+        {
+          "clusterId": "304044bee94e7868",
+          "slug": "3504c59cbd4c940d",
+          "titulo": "Chuva coloca São Paulo em alerta para alagamentos neste domingo; veja a situação em cada região",
+          "resumo": "Alerta foi encerrado em todas as regiões até as 13h11, mas previsão indica novas pancadas de chuva à tarde e à noite",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "Veja",
+              "url": "https://veja.abril.com.br/brasil/chuva-coloca-sao-paulo-em-alerta-para-alagamentos-neste-domingo-veja-a-situacao-em-cada-regiao/"
+            }
+          ],
+          "updatedAt": "2026-12-27T16:43:17.000Z",
+          "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/GettyImages-2207241042.jpg"
+        },
+        {
+          "clusterId": "5bd0429934330155",
+          "slug": "bac495d6834f4aca",
+          "titulo": "Menino de 5 anos morre após sofrer acidente enquanto andava a cavalo na BA",
+          "resumo": "Menino de 5 anos morre após sofrer acidente enquanto andava a cavalo na BA Redes Sociais Um menino de 5 anos morreu, após sofrer um acidente enquanto andava a cavalo, na cidade de Wanderley, no oeste da Bahia. O sepultamento aconteceu neste domingo (27). Segundo informações apuradas pela TV Oeste, afiliada da Rede Bahia na região, familiares contaram que a vítima ficou pendurada em um fio atravessado na propriedade da família, na zona rural do município. A situação aconteceu na quinta-feira (25). A criança foi encontrada depois que notaram a demora para o retorno dela para casa. Lucas Gabriel…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/27/menino-morre-na-ba.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-27T16:40:21.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/ajEKy90UQU4jQq0T6Isyf_WaZSk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/k/xJBcUtTf6lRpTOZqrrXw/acidente-aconteceu-em-trecho-da-ba-262-no-sudoeste-do-estado.-2026-12-27t130943.922.jpg"
+        },
+        {
+          "clusterId": "3fab6493aa4f99f1",
+          "slug": "6288bf7394597188",
+          "titulo": "Homem é preso por incendiar casa da ex por não aceitar fim da relação",
+          "resumo": "Homem é preso após incendiar casa da ex-companheira por não aceitar fim do relacionamento; Um homem de 40 anos foi preso por incendiar a casa da ex-companheira por não aceitar o fim do relacionamento. O crime aconteceu no bairro Messejana, em Fortaleza, na última sexta-feira (25), e ele foi capturado neste sábado (26) no mesmo bairro. O nome do preso não foi informado. A vítima não estava na residência no momento do incêndio e ninguém ficou ferido. As chamas foram controladas pelo Corpo de Bombeiros do Ceará. Após o incêndio, a mulher ficou desabrigada com os dois filhos, de nove e dez anos.…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/27/homem-e-preso-por-incendiar-casa-da-ex-por-nao-aceitar-fim-da-relacao.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-27T16:23:08.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/V1ABwq35SJqsCSZN3WnXUzUk8MA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/6/JVOxgQTaSFJ0ljUAUyAQ/colagem-1798385649431.jpg"
+        },
+        {
+          "clusterId": "7d4c79af41d227b3",
+          "slug": "050dc57ba4a4e9de",
+          "titulo": "Calor extremo pode mudar o efeito de remédios e aumentar riscos para idosos; entenda",
+          "resumo": "Até quando vai a onda de calor em Goiás? O clínico geral prescreve 50 miligramas de um betabloqueador, duas vezes ao dia, para uma pessoa de 70 anos com insuficiência cardíaca crônica e arritmias. Normalmente, isso ajuda o paciente. Mas o que acontece quando lá fora faz quase 40 graus, como nas ondas de calor extremo do Brasil? Esta é uma pergunta com a qual especialistas têm se confrontado cada vez mais diante das mudanças climáticas. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 A temperatura externa desempenha um papel importante na dosagem de medicamentos. Para manter a…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/saude/noticia/2026/12/27/calor-idosos-remedios.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-27T16:17:37.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/50NDuQYY4h5C_npaO5G6hdcV9Hc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/I/H/lSI4hJTyqMVGpYhAFLRw/adobestock-362364932-1-.jpeg"
+        },
+        {
+          "clusterId": "bccb77c297b3fe93",
+          "slug": "95cc836201f6cdfb",
+          "titulo": "Litoral de SP registra 76 ocorrências de afogamento e 124 pessoas salvas em quatro dias",
+          "resumo": "Vídeo mostra resgate de turistas do mar no litoral de SP O Grupamento de Bombeiros Marítimo (GBMar) registrou 76 ocorrências de afogamento entre os dias 23 e 26 de dezembro de 2026, em municípios do litoral de São Paulo. No período, 124 pessoas foram salvas pelas equipes. Também foram contabilizados dois óbitos por afogamento e uma pessoa desaparecida nas águas. Segundo o balanço divulgado pela corporação, Guarujá concentrou o maior número de ocorrências, com 29 registros e 53 vítimas salvas nos quatro dias. Em Bertioga, foram oito ocorrências, com 17 pessoas salvas e uma pessoa desaparecida.…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/27/gbmar-registra-124-pessoas-salvas-de-afogamentos-em-quatro-dias-no-litoral-de-sp.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-27T16:16:00.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/ZSucflxg51vlwB_qfopJJKowtwo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/K/ROT7vWSUGUpAH5Gm0fJg/resgate-turistas.jpg"
+        },
+        {
+          "clusterId": "efaa4c58c635fab4",
+          "slug": "f5ccb244abb488a2",
+          "titulo": "Motorista dorme ao volante, ônibus destrói poste e menino fica ferido em Boa Vista",
+          "resumo": "Um ônibus do transporte público bateu em um poste de energia e deixou um menino de 8 anos ferido na noite de sábado (26), no bairro Jardim Tropical, Zona Oeste de Boa Vista. O acidente ocorreu por volta das 21h56, e o motorista, de 47 anos, contou à Polícia Militar (PM) que dormiu ao volante. Ao g1, a Prefeitura de Boa Vista orientou que a reportagem procurasse a empresa Cidade de Boa Vista, com quem divide a responsabilidade pelo transporte coletivo da capital. O veículo, seguia pela Rua Pedro Aldemar Bantim no sentido do bairro Raiar do Sol. Segundo o pai da criança ferida, de 36 anos, o…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/27/motorista-dorme-ao-volante-onibus-destroi-poste-e-menino-fica-ferido-em-boa-vista.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-27T16:04:59.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/YmVBekke7scQWoowNSVfWmKmh7I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/c/njNS2rQtADwRDuPbWYnA/onibus-1-.png"
+        },
+        {
+          "clusterId": "5df8ccba1bed54b7",
+          "slug": "fa7b9db98b9cf1ee",
+          "titulo": "Defesa Civil alerta para onda de calor de até 42°C e temporais com ventos de 75 km/h no estado de SP até a virada do ano",
+          "resumo": "Defesa Civil de SP coloca interior do estado em emergência por causa do calor A Defesa Civil do Estado de São Paulo divulgou um boletim especial neste sábado (26) alertando para a persistência da onda de calor intenso entre este domingo (27) e quinta-feira (31), dia da virada do ano de 2026 para 2027. As temperaturas máximas devem alcançar pelo menos 35°C em praticamente todo o estado, podendo chegar a 42°C em pontos isolados das regiões Oeste e Noroeste. Além do calor extremo, a previsão indica risco de temporais entre domingo (27) e segunda-feira (28), devido à passagem de uma frente fria.…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/27/defesa-civil-alerta-para-onda-de-calor-de-ate-42c-e-temporais-com-ventos-de-75-kmh-no-estado-de-sp-ate-a-virada-do-ano.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-27T15:53:16.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/CC5LGU0p6vabOnPT1jFZMUhJ7Fo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/l/cNBA8LTjCNdDx0RwU94w/whatsapp-image-2026-12-27-at-10.02.28.jpeg"
+        },
+        {
+          "clusterId": "23e8143955c3cf68",
+          "slug": "c7bfdab44e13184c",
+          "titulo": "Chuva forte coloca regiões de SP em estado de atenção para alagamentos neste domingo; há risco de granizo e ventos fortes",
+          "resumo": "Céu nublado em Santo Amaro, na Zona Sul de São Paulo. Letícia Dauer/g1 A cidade de São Paulo entrou em estado de atenção para alagamentos às 11h15 deste domingo (27), devido às fortes chuvas provocadas pela passagem de uma frente fria e pela combinação de calor e umidade na atmosfera. Parte da cidade encerrou o estado de atenção por volta de 12h40, mas na Zona Norte as chuvas continuam colocando a área em risco. Segundo o Centro de Gerenciamento de Emergências Climáticas (CGE) da Prefeitura de São Paulo, as áreas de instabilidade provocam pancadas de chuva de até forte intensidade na capital…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/27/chuva-forte-coloca-regioes-de-sp-em-estado-de-atencao-para-alagamentos-neste-domingo-ha-risco-de-granizo-e-ventos-fortes.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-27T15:36:42.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/gji91gQ8no6H7k-9ZCtnqM-QYMY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/C/6X5ryzRIiGFP1C4N3DOQ/whatsapp-image-2026-11-07-at-13.44.20.jpeg"
+        },
+        {
+          "clusterId": "7d915cfb720771d4",
+          "slug": "737b6585f0f2814b",
+          "titulo": "Acidente entre carro e bicicleta deixa mulher ferida em Resende",
+          "resumo": "Um acidente envolvendo um carro e uma bicicleta deixou uma mulher ferida na manhã deste domingo (27) em Resende(RJ). O caso aconteceu na Avenida Coronel Professor Antônio Esteves, no bairro Morada da Colina, por volta de 9h. Segundo o Corpo de Bombeiros, a vítima, de 43 anos, foi socorrida com ferimentos leves e encaminhada para o Hospital de Emergência de Resende. O g1 entrou em contato com a unidade médica para atualizar o estado de saúde da vítima e aguarda retorno. Vídeos em alta no g1 ✅Clique aqui e entre no canal do g1 no WhatsApp Até a publicação desta reportagem, a dinâmica do…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/27/acidente-deixa-mulher-ferida-em-resende.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-27T15:34:30.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/AzMZa2_GrhGU8DYwjIpBOvxyt9s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/m/Q/T4yjdnRtucJvYifmDrfg/whatsapp-image-2025-04-03-at-07.48.04-1-1-.jpeg"
+        },
+        {
+          "clusterId": "bcecd81804c5fcc3",
+          "slug": "190277244ab35c56",
+          "titulo": "Temporal causa danos à rede elétrica e moradores relatam falta de energia em Teresina",
+          "resumo": "Moradores de diferentes bairros de Teresina relataram falta de energia elétrica após a forte chuva que atingiu a capital na madrugada deste domingo (27). Segundo os relatos, algumas regiões estão sem energia desde as primeiras horas da manhã. A Equatorial Piauí informou ao g1 que a chuva causou danos à rede elétrica e que as equipes foram reforçadas para restabelecer o fornecimento, mas os reparos podem demorar mais que o normal devido aos estragos provocados pelo temporal (veja a íntegra da nota ao fim da reportagem). ✅ Siga o canal do g1 Piauí no WhatsApp As reclamações foram feitas nos…",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/27/teresina-falta-energia-chuva.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-27T15:21:24.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/UfFtGMqjRofsUWjYU69oNVCGrWM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/6/xPQoqdRUaxB0guvWDExA/a-distribuidora-realizou-aproximadamente-195-mil-acoes-de-inspecao-em-todo-o-maranhao.png"
+        },
+        {
+          "clusterId": "4c887f77aa8282e0",
+          "slug": "b326e1348c0857c6",
+          "titulo": "Vídeo: litoral de Santa Catarina registra tsunami meteorológico e tempestade de areia",
+          "resumo": "Imagens publicadas na internet mostram banhistas saindo da praia após virada do tempo e formação de \"muralha de nuvem\"; Defesa Civil registrou quase 100 km/h no Litoral Sul catarinense e não houve registro de vítimas",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/nacional/sul/sc/video-litoral-de-santa-catarina-registra-tsunami-meteorologico-e-tempestade-de-areia/"
+            }
+          ],
+          "updatedAt": "2026-12-27T15:21:01.000Z"
+        },
+        {
+          "clusterId": "be52745fc007b82b",
+          "slug": "d4511db6d319d484",
+          "titulo": "Prefeitura decreta emergência em área de incêndio com 14 mortos em casa de repouso em SC",
+          "resumo": "Vítimas fatais são idosos que residiam no estabelecimento, e sobreviventes foram encaminhados à rede hospitalar da região; bombeiros fizeram transferência aérea de homem que sofreu queimaduras ao ajudar no resgate",
+          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
+          "categoria": "Geral",
+          "categoriaSlug": "geral",
+          "sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/nacional/sul/sc/prefeitura-decreta-emergencia-em-area-de-incendio-com-14-mortos-em-casa-de-repouso-em-sc/"
+            }
+          ],
+          "updatedAt": "2026-12-27T13:57:14.000Z"
         },
         {
           "clusterId": "eb23f6f93caa3705",
@@ -305,240 +601,20 @@
           "updatedAt": "2026-12-27T12:47:19.000Z"
         },
         {
-          "clusterId": "c09b80a8958b2270",
-          "slug": "a84ace2d3617dbf0",
-          "titulo": "Busca por desaparecidos em barragem afeta fornecimento de água na Baixada",
-          "resumo": "Previsão de normalização do abastecimento de água é de até 48h; corpos de criança e de adolescente foram encontrados em barragem em Cubatão",
+          "clusterId": "b51203d94cc4cb88",
+          "slug": "3ec1e5c2656a726f",
+          "titulo": "El Niño deixa rastro de destruição na América Latina",
+          "resumo": "Fenômeno climático ainda nem atingiu seu pico e já deixou centenas de mortos e dezenas de milhares de desabrigados na região.",
           "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
           "categoria": "Geral",
           "categoriaSlug": "geral",
           "sources": [
             {
-              "name": "Metrópoles",
-              "url": "https://www.metropoles.com/sao-paulo/busca-por-desaparecidos-em-barragem-afeta-fornecimento-de-agua-na-baixada"
+              "name": "DW Brasil",
+              "url": "https://www.dw.com/pt-br/el-niño-deixa-rastro-de-destruição-na-américa-latina/a-80299362?maca=bra-rss-br-all-1030-rdf"
             }
           ],
-          "updatedAt": "2026-12-27T12:27:03.000Z",
-          "imageUrl": "https://images.metroimg.com/2026/11/Foto-torneira-pingando-agua-2.jpg"
-        },
-        {
-          "clusterId": "b176a3157525e9c5",
-          "slug": "0f9a4a7351f944dc",
-          "titulo": "Polícia Civil investiga atropelamento que deixou uma mulher morta e seis feridos em MG",
-          "resumo": "Caminhonete que bateu contra o muro de uma residência após atropelamento e que deixou uma mulher morta e seis pessoas feridas em Ouro Preto. Redes sociais A Polícia Civil de Minas Gerais (PCMG) investiga as circunstâncias de um atropelamento que deixou uma mulher de 51 anos morta e outras seis pessoas feridas na noite de sexta-feira (25), no Morro Santana, em Ouro Preto, na Região Central do estado. Segundo a corporação, há relatos de que o motorista, de 56 anos, teria usado uma caminhonete para atingir intencionalmente as vítimas após uma discussão. O suspeito foi ouvido na noite de sábado…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/27/policia-civil-investiga-atropelamento-que-deixou-uma-mulher-morta-e-seis-feridos-em-mg.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-27T12:21:55.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/eaaxrr01QCWEEMlYDJvbC_BuSEc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/X/sv7BVtT0qOvlMNaCiJeA/0-04-jor-atropela-natal-ouro-preto.mxf.png"
-        },
-        {
-          "clusterId": "5fe8d3faaaa8e160",
-          "slug": "179ea81ebcb29472",
-          "titulo": "Bombeiros retomam buscas por dois jovens que desapareceram após afogamento em João Monlevade",
-          "resumo": "Rio Santa Bárbara e Estrada de Pacas, em João Monlevade, região onde dois jovens desapareceram após afogamento. Google Street View O Corpo de Bombeiros retomou, na manhã deste domingo (27), as buscas por dois jovens, de 20 e 27 anos, que desapareceram após um afogamento em um balneário na zona rural de João Monlevade, na Região Central de Minas Gerais. Segundo os militares, a ocorrência foi registrada às 16h43 de sábado (26), na região da Estrada de Pacas, no Rio Santa Bárbara. Os bombeiros foram acionados para apoiar o Serviço de Atendimento Móvel de Urgência (Samu) nas buscas pelas vítimas.…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/27/bombeiros-retomam-buscas-por-dois-jovens-que-desapareceram-apos-afogamento-em-joao-monlevade.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-27T12:01:48.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/UlL-_20QnKPq2qGvXfChKUNcVAk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/v/Dr0zoQTJizVFJPP1phlQ/colagem-1798372806323.jpg"
-        },
-        {
-          "clusterId": "e0e69b2423cae878",
-          "slug": "93a2e92a6ea0da00",
-          "titulo": "Você viu? Pai e filha morrem em voçoroca, canoístas salvam tartaruga, greve de ônibus e mais",
-          "resumo": "Confira o resumo de algumas das principais notícias divulgadas pelo g1 Maranhão entre os dias 20 e 26 de dezembro. ✅ Clique aqui para seguir o novo canal do g1 Maranhão no WhatsApp Domingo (20) Bebê e outras três pessoas morrem em colisão frontal entre carro e ônibus na BR-222 Reprodução/Redes Sociais Quatro pessoas, entre elas um bebê, morreram em uma batida de frente entre um carro e um ônibus na tarde deste domingo (20), na BR-222, em Bom Jesus das Selvas, no Maranhão. Segundo informações preliminares da Polícia Rodoviária Federal (PRF), o acidente aconteceu por volta das 16h48, no km 536…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/ma/maranhao/noticia/2026/12/27/voce-viu-resumo-da-semana-no-maranhao-de-20-a-26-de-dezembro.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-27T11:56:48.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/SKg3gzuVd-a2ShMb15J4M4uydFo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/r/ORI45ETPitzwwXWJs2Qg/montagens-1920-x-1080-px-7-.png"
-        },
-        {
-          "clusterId": "5ee5901fb5cd9508",
-          "slug": "a3162eb5ed4c0b2c",
-          "titulo": "Com dois ciclones em 4 dias, Paraná recebe alerta laranja de tempestades com ventos de até 100 km/h em 289 cidades; veja quais e a previsão",
-          "resumo": "Paraná deve ter temporais e pequena trégua do calor neste domingo (27) Após um ciclone extratropical se formar entre o Rio Grande do Sul e o Uruguai neste sábado (26) e um segundo estar prestes a aparecer na quarta-feira (30) mais ao sul do continente, o Paraná recebeu um alerta laranja de tempestades para este domingo (27). Ele avisa sobre a possibilidade de ventos intensos de até 100 km/h, chuvas fortes com acumulados de até 60 mm/h ou 100 mm/dia e até mesmo a possibilidade de queda de granizo em 289 cidades de todo o estado, exceto do noroeste. Veja a lista completa de municípios mais…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/27/ciclone-alerta-tempestade-previsao-do-tempo-parana.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-27T11:09:22.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/_oeUiJzgNNnrSpmdyuuRT7ZEoyw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/f/86qiA9ReyFRk8zmhjYiw/gerson-macedo.jpg"
-        },
-        {
-          "clusterId": "ce1aa57d13973ec9",
-          "slug": "241b76e87ce84eb7",
-          "titulo": "Acidente entre ônibus e moto deixa dois mortos e feridos em Canindé, no Ceará",
-          "resumo": "Acidente entre ônibus e moto deixa dois mortos e feridos em Canindé Um acidente envolvendo um ônibus da empresa Princesa dos Inhamuns e uma motocicleta deixou duas pessoas mortas e 27 feridas na noite deste sábado (26), na BR-020, em Canindé, no interior do Ceará. A colisão frontal aconteceu no quilômetro 299 da rodovia, por volta das 20h05. Siga o canal do g1 Ceará no WhatsApp De acordo com a Polícia Rodoviária Federal (PRF), uma das vítimas era o condutor da motocicleta, que morreu carbonizado após o veículo pegar fogo. A outra vítima era uma passageira do ônibus, que foi arremessada para…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/ce/ceara/noticia/2026/12/27/acidente-entre-onibus-e-moto-deixa-dois-mortos-e-feridos-em-caninde-no-ceara.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-27T11:06:19.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/EV0cr1_d9myLPAYcZ_uPmsCarY8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/O/hVTvCnRZC7pP2SfYVPtw/acidente-frame-davi-caninde.jpg"
-        },
-        {
-          "clusterId": "dadc4c8019709e93",
-          "slug": "d68317a68c4a8689",
-          "titulo": "Quatro da mesma família morrem na BR-116 e ex-policial é preso nos EUA: veja as mais lidas",
-          "resumo": "O acidente que matou quatro pessoas da mesma família na BR-116, em Jampruca, foi a notícia mais lida da semana no g1 Vales . Em seguida, ficou a reportagem sobre a prisão, nos Estados Unidos, de um ex-policial civil condenado por matar dois adolescentes em Governador Valadares. Outras três notícias da cidade completam o ranking. 📲 Clique aqui para seguir o canal do g1 Vales no WhatsApp A seguir, confira os destaques mais lidos da semana: Pai, mãe, filho de 2 anos e avó morrem em acidente entre dois carros e carreta na BR-116, em Jampruca Quatro pessoas da mesma família morrem em acidente em…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/27/quatro-da-mesma-familia-morrem-na-br-116-e-ex-policial-e-preso-nos-eua-veja-as-mais-lidas.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-27T10:23:06.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/fnF1zsMVKhUJIAsTlSRSGM7_AB8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/h/gQIhe1QAKThADIPHw6cg/carol-56-.png"
-        },
-        {
-          "clusterId": "991d1fbbd5869648",
-          "slug": "5f85f041dca36d6f",
-          "titulo": "Acidentes com mortes nas rodovias da região e apreensão de 50 quilos de drogas; veja as notícias mais lidas da semana",
-          "resumo": "Acidentes graves registrados nas rodovias do Norte de Minas e uma operação policial que resultou na apreensão de cerca de 50 quilos de drogas em Montes Claros estão entre as notícias mais lidas da semana no g1 Grande Minas. Veja os destaques: Ônibus cai em ribanceira e deixa uma pessoa morta e feridos na BR-135 Ônibus cai em ribanceira e deixa uma pessoa morta e feridos na BR-135 Segundo o Corpo de Bombeiros, o veículo saiu da pista, caiu em uma ribanceira de aproximadamente oito metros de altura e capotou. Já a Polícia Militar Rodoviária informou que o ônibus passou direto em uma curva, caiu…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/27/acidentes-com-mortes-nas-rodovias-da-regiao-e-apreensao-de-50-quilos-de-drogas-veja-as-noticias-mais-lidas-da-semana.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-27T10:12:56.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/hRpvANcLF1dmQsdf0oS42urmhk0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/X/9SarB1TRqGw8uvK4dKbw/251caminhonete.jpeg"
-        },
-        {
-          "clusterId": "0c893360329d27b1",
-          "slug": "f7589f070c357a11",
-          "titulo": "Com casas ainda debaixo d'água, MS tem previsão de mais chuva; veja situação das enchentes",
-          "resumo": "Enchentes em MS deixam quase mil pessoas fora de casa na véspera de Natal Mato Grosso do Sul chega ao último domingo do ano (27) ainda sob os impactos das enchentes que atingiram 65 dos 79 municípios do estado. Enquanto moradores de algumas cidades começam a retornar às casas e avaliar os prejuízos, outros ainda aguardam a água baixar. Rodovias permanecem interditadas e há previsão de novas pancadas de chuva em municípios do estado. A sequência de temporais provocou resgates de moradores ilhados, destruição de pontes, danos em barragens e problemas no abastecimento de água, além de prejuízos…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/27/com-casas-ainda-debaixo-dagua-ms-tem-previsao-de-mais-chuva-veja-situacao-das-enchentes.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-27T10:00:01.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/jN7_wKGfhgU3J9CRGGg70pavdXE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/B/ZyTjeBQEqfKReLlM0qFw/enchentesms.png"
-        },
-        {
-          "clusterId": "9df5a4ce924d83f2",
-          "slug": "5d6ae956cf36d2fe",
-          "titulo": "Seca exige cuidados extras com alimentação e água para gado, alerta veterinário em RR",
-          "resumo": "O médico-veterinário Leonardo Monteiro orienta que os produtores reforcem os cuidados com a alimentação Arquivo pessoal A estiagem que atinge Roraima, intensificada pelo El Niño, exige atenção dos pecuaristas para evitar prejuízos à produção. Com a redução das chuvas e as temperaturas elevadas, as pastagens podem perder qualidade, a disponibilidade de água diminui e os animais ficam mais vulneráveis à desidratação e à perda de peso. As orientações sã tema do Amazônia Agro deste domingo (27). Entenda: O El Niño é um fenômeno meteorológico e climático caracterizado pelo aquecimento anormal das…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/27/seca-exige-cuidados-extras-com-alimentacao-e-agua-para-gado-alerta-veterinario-em-rr.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-27T09:00:00.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/3aKR7Yf67ZuiRQ5-h85kUHnNG6w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/a/Z8GgROTyyLneLz7HeN4Q/foto-g1.jpg.jpeg"
-        },
-        {
-          "clusterId": "c09685aa0a6c07aa",
-          "slug": "0d52ddb727f25b25",
-          "titulo": "Após recordes de até 38,6°C, Defesa Civil alerta para calor intenso e risco de temporais no Vale do Paraíba",
-          "resumo": "Calor LEANDRO CHEMALLE / ESTADÃO CONTEÚDO A onda de calor que atinge o estado de São Paulo deve continuar nos próximos dias e manter o Vale do Paraíba e a região bragantina sob temperaturas elevadas. A Defesa Civil estadual emitiu um alerta para a persistência do calor até quinta-feira (31), último dia do ano, e também chamou a atenção para o risco de temporais entre domingo (27) e segunda-feira (28). O aviso vem depois de um sábado de temperaturas extremas na região. Quatro cidades do Vale do Paraíba registraram novos recordes de calor no ano, com máximas que chegaram a 38,6°C. A maior…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/verao/noticia/2026/12/27/apos-recordes-de-ate-386c-defesa-civil-alerta-para-calor-intenso-e-risco-de-temporais-no-vale-do-paraiba.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-27T08:00:00.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/zfo3RjAZuYC4PXZXo7lb2dmo028=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/Y/m8j2zcQ8OsLSJFrvxQ1g/tn220261224050.jpg"
-        },
-        {
-          "clusterId": "f1392acc295470e9",
-          "slug": "c87a319fd78ed68b",
-          "titulo": "Bombeiros brasileiros saem do Paraná e percorrem cerca de 800 km para ajudar vítimas de inundações no norte do Paraguai",
-          "resumo": "Primeiro grupo de bombeiros chega a Foz para socorrer vítimas no Paraguai Os 38 bombeiros brasileiros que integram uma missão humanitária para ajudar vítimas de inundações no Paraguai vão percorrer cerca de 800 quilômetros a partir de Foz do Iguaçu, no oeste do Paraná, até Concepción, cidade paraguaia onde será instalada a base da operação. Inicialmente prevista para sábado (26), a partida dos militares ficou para as primeiras horas da manhã deste domingo (27), por volta das 6h. ✅Siga o g1 Foz do Iguaçu e região no WhatsApp Segundo a tenente-coronel Cecília Lima, responsável pela operação, a…",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/27/bombeiros-brasileiros-saem-do-parana-e-vao-paraguai.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-27T07:30:00.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/ybAZHClzea_zJ43wkp2247auvRM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/9/zlmPg2TzaQHpHWAiIKoA/g1-pr-2026-12-25t185100.049.jpg"
-        },
-        {
-          "clusterId": "3f7d47029bb298b2",
-          "slug": "8cb6bc7ae2c69bc9",
-          "titulo": "São Paulo pode enfrentar calor de 42°C nos próximos dias, enquanto frente fria aumenta risco de temporais com granizo",
-          "resumo": "Previsão é de calor intenso em quase todo o estado até o fim do ano, enquanto passagem de frente fria pode provocar tempestades, raios, granizo e ventos de até 75 km/h",
-          "porQueImporta": "Apuração em andamento — confira as fontes citadas para o panorama completo.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sao-paulo-pode-enfrentar-calor-de-42c-nos-proximos-dias-enquanto-frente-fria-aumenta-risco-de-temporais-com-granizo/"
-            }
-          ],
-          "updatedAt": "2026-12-27T06:43:55.000Z"
-        },
-        {
-          "clusterId": "cf236e8d119dc091",
-          "slug": "c90845a855d2c7e2",
-          "titulo": "Morador de Ribeirão Preto frita ovo no asfalto durante onda de calor",
-          "resumo": "Durante uma onda de calor que deve persistir até quinta-feira, um morador de Ribeirão Preto (SP) conseguiu fritar um ovo usando apenas uma panela colocada no asfalto. O vídeo mostra o ovo sendo cozido em poucos minutos, evidenciando a temperatura elevada do solo. A região está sob alerta vermelho de emergência e a frente fria pode trazer temporais e rajadas de vento de até 75 km/h.",
-          "porQueImporta": "Ilustra os efeitos extremos do calor na vida cotidiana e os riscos associados.",
-          "categoria": "Geral",
-          "categoriaSlug": "geral",
-          "sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/com-calor-intenso-morador-de-ribeirao-preto-sp-consegue-fritar-ovo-usando-apenas-a-panela-no-asfalto-veja-video/"
-            }
-          ],
-          "updatedAt": "2026-12-26T22:54:08.000Z"
+          "updatedAt": "2026-12-26T21:39:00.000Z"
         },
         {
           "clusterId": "d052ac44133bd2dd",
@@ -564,7 +640,32 @@
       "label": "Incêndio",
       "stories": [
         {
-          "clusterId": "20cfbf525570ec33",
+          "clusterId": "5922deb5fe8d24c6",
+          "slug": "18324ce1007a085e",
+          "titulo": "Homem ateia fogo em loja no Méier, dois bombeiros morrem",
+          "resumo": "Um homem entrou em uma loja de produtos domésticos no Méier, na Zona Norte do Rio de Janeiro, e ateou fogo, provocando incêndio que matou dois bombeiros e feriu outro. As imagens de câmeras de segurança mostram o suspeito tentando acessar gavetas e deixando um papel em chamas antes de fugir por uma janela. A Polícia Civil está investigando a motivação do ato, que pode ter sido um furto seguido de incêndio. O Corpo de Bombeiros tentou acessar o subsolo da loja, mas não conseguiu localizar o suspeito.",
+          "porQueImporta": "O incidente resultou em fatalidades de profissionais de emergência e destaca riscos de incêndios em estabelecimentos comerciais.",
+          "categoria": "Incêndio",
+          "categoriaSlug": "incendio",
+          "sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/bombeiro-morre-em-combate-a-incendio-em-loja-na-zona-norte-do-rio-de-janeiro/"
+            },
+            {
+              "name": "Metrópoles",
+              "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/rj-homem-invade-loja-e-e-suspeito-de-provocar-incendio-que-matou-bombeiros"
+            },
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/27/video-mostra-homem-ateando-fogo-em-loja-no-meier-incendio-matou-bombeiros.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-27T18:22:01.000Z",
+          "imageUrl": "https://images.metroimg.com/2026/12/whatsapp-image-2026-12-27-at-15-05-20-3x2-1.jpg"
+        },
+        {
+          "clusterId": "3449fd9b643000da",
           "slug": "eea7500ef1788df4",
           "titulo": "Incêndio em casa de repouso na zona leste de São Paulo",
           "resumo": "Um incêndio atingiu o Residencial Novo Amanhecer, localizado na Rua Guarapu, na Vila Curuçá, Zona Leste de São Paulo. O fogo teria sido causado por curto‑circuito em um ventilador e foi controlado na madrugada. Cinco idosos ficaram feridos com queimaduras e inalação de fumaça; uma delas morreu no Hospital de São Mateus e outra permanece internada em estado grave no Hospital do Tatuapé. O local abrigava 14 residentes.",
@@ -577,79 +678,71 @@
               "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/casa-de-repouso-pega-fogo-e-deixa-cinco-feridos-na-zona-leste-de-sao-paulo/"
             },
             {
-              "name": "Metrópoles",
-              "url": "https://www.metropoles.com/sao-paulo/morre-vitima-internada-apos-incendio-em-casa-de-repouso-na-zona-leste-de-sp"
-            },
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/27/incendio-em-casa-de-repouso-deixa-um-idoso-morto-e-quatro-feridos-na-zona-leste-de-sp.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-27T13:44:07.000Z",
-          "imageUrl": "https://images.metroimg.com/2026/12/incendio-casa-de-repouso-sao-miguel.jpg"
-        },
-        {
-          "clusterId": "4aadc467d26b9f17",
-          "slug": "5fd1dcae07588140",
-          "titulo": "Incêndio na Casa de Repouso Lírio do Campo mata 14 idosos em Porto Belo",
-          "resumo": "Um incêndio atingiu a Casa de Repouso Lírio do Campo, em Porto Belo, no Litoral Norte de Santa Catarina, matando 14 idosos e ferindo 10 pessoas. O fogo teria se iniciado por volta das 19h30 de sexta-feira (25) e pode ter sido agravado por cilindros de oxigênio. O município decretou situação de emergência e a perícia investiga a origem do fogo e as condições de segurança da estrutura. Cinco dos feridos receberam alta, enquanto dois continuam internados.",
-          "porQueImporta": "O incidente destaca a necessidade de fiscalização e segurança em estabelecimentos de cuidado a idosos.",
-          "categoria": "Incêndio",
-          "categoriaSlug": "incendio",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/27/porto-belo-decreta-situacao-de-emergencia-apos-incendio-que-matou-idosos-porto-belo.ghtml"
-            },
-            {
               "name": "Veja",
-              "url": "https://veja.abril.com.br/brasil/incendio-em-porto-belo-o-que-ainda-falta-esclarecer-sobre-a-tragedia-que-matou-14-idosos/"
+              "url": "https://veja.abril.com.br/brasil/incendio-em-casa-de-repouso-na-zona-leste-de-sp-deixa-uma-idosa-morta-e-quatro-feridos/"
             }
           ],
-          "updatedAt": "2026-12-27T13:41:47.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/NwkQw-lBUTo0R6MebCZg0i3NK9M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/s/JJBqj1SbukEAKLcQd2BQ/image-62-.png"
+          "updatedAt": "2026-12-27T18:17:29.000Z",
+          "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-28-at-14.59.49.jpeg"
         },
         {
-          "clusterId": "9ed0e2ee48f392f0",
-          "slug": "73194cf7d4c201c9",
-          "titulo": "Incêndio em casa de repouso deixa 14 mortos em Porto Belo",
-          "resumo": "Um incêndio atingiu uma casa de repouso em Porto Belo, Santa Catarina, resultando em 14 óbitos, todos idosos residentes do local. Os sobreviventes foram encaminhados à rede hospitalar regional. O Corpo de Bombeiros realizou transferência aérea de um homem gravemente queimado que estava ajudando no resgate.",
-          "porQueImporta": "O evento destaca a vulnerabilidade de idosos em estabelecimentos de cuidados e a necessidade de medidas de segurança eficazes.",
+          "clusterId": "a17794237a292abd",
+          "slug": "f2fd39fd7f089822",
+          "titulo": "Incêndio em casa de repouso em Porto Belo causa 14 mortes",
+          "resumo": "Um incêndio na Casa de Repouso Lírios do Campo, em Porto Belo, Santa Catarina, resultou na morte de 14 idosos na noite de Natal. Vizinhos arriscaram-se para resgatar sobreviventes, alguns dos quais foram levados à UPA local. A perícia ainda investiga a origem do fogo e as condições de segurança do estabelecimento.",
+          "porQueImporta": "O episódio destaca a necessidade de fiscalização e medidas de segurança em casas de repouso.",
           "categoria": "Incêndio",
           "categoriaSlug": "incendio",
           "sources": [
             {
               "name": "Veja",
-              "url": "https://veja.abril.com.br/brasil/quem-sao-as-vitimas-fatais-do-incendio-em-casa-de-repouso-de-sc/"
+              "url": "https://veja.abril.com.br/brasil/incendio-em-porto-belo-o-que-ainda-falta-esclarecer-sobre-a-tragedia-que-matou-14-idosos/"
             },
             {
-              "name": "CNN Brasil",
-              "url": "https://www.cnnbrasil.com.br/nacional/sul/sc/prefeitura-decreta-emergencia-em-area-de-incendio-com-14-mortos-em-casa-de-repouso-em-sc/"
+              "name": "G1",
+              "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/27/vizinhos-relatam-corrente-ajuda-para-salvar-idosos-incendio-sc-14-morreram.ghtml"
             }
           ],
-          "updatedAt": "2026-12-27T12:56:26.000Z",
-          "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-15.13.10.jpeg"
+          "updatedAt": "2026-12-27T16:33:05.000Z",
+          "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/google-casa-de-repouso-lirio-do-campo.jpg"
         },
         {
-          "clusterId": "bfdede7b04319718",
-          "slug": "3d79dacc7594f750",
-          "titulo": "Incêndio no Terminal São Mateus causado por queda de balão",
-          "resumo": "Um balão caiu sobre o Terminal São Mateus, na Zona Leste de São Paulo, provocando incêndio na manhã de domingo. O Corpo de Bombeiros foi acionado às 7h36 e enviou cinco viaturas ao local. O terminal, que atende 30 linhas de ônibus, foi evacuado e ainda estava em combate ao fogo. Não houve registro de vítimas.",
-          "porQueImporta": "O incidente afetou um importante ponto de transporte público na capital.",
+          "clusterId": "d8d4c098d06820e7",
+          "slug": "55944d354df937bf",
+          "titulo": "Incêndio no Terminal São Mateus após queda de balão",
+          "resumo": "Um balão caiu sobre o Terminal São Mateus, provocando incêndio que afetou cerca de 300 m² da estrutura na Zona Leste de São Paulo. O local foi evacuado e as equipes de combate ao fogo foram acionadas. O terminal, que atende 15 a 30 linhas de ônibus, passou a atender passageiros no lado externo.",
+          "porQueImporta": "O incidente interrompeu o transporte de milhares de passageiros e exigiu mobilização de equipes de emergência.",
           "categoria": "Incêndio",
           "categoriaSlug": "incendio",
           "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/27/queda-de-balao-provoca-incendio-no-terminal-sao-mateus-na-zona-leste-de-sp.ghtml"
-            },
             {
               "name": "CNN Brasil",
               "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-terminal-de-onibus-pega-fogo-apos-queda-de-balao-na-zona-leste-de-sao-paulo/"
+            },
+            {
+              "name": "Veja",
+              "url": "https://veja.abril.com.br/brasil/queda-de-balao-provoca-incendio-no-terminal-sao-mateus-veja-o-que-se-sabe/"
             }
           ],
-          "updatedAt": "2026-12-27T12:15:55.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/5CyqHONR_YNWVWl2yHze4BVF2go=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/3/JOQnytTvydgvGsPRbbRg/fotojet-2026-12-27t091049.441.jpg"
+          "updatedAt": "2026-12-27T15:31:51.000Z",
+          "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/IMG_8900.webp"
+        },
+        {
+          "clusterId": "d734fcf09c5715ca",
+          "slug": "4609365ff1c88b8f",
+          "titulo": "Carro em chamas mobiliza bombeiros no bairro Costazul em Rio das Ostras",
+          "resumo": "Um carro pegou fogo na manhã de domingo na Avenida Governador Roberto Silveira, no bairro Costazul, em Rio das Ostras. As equipes do Corpo de Bombeiros foram acionadas às 8h54 e encerraram o atendimento às 9h18. Não houve registro de vítimas. Um vídeo mostra a frente do veículo em chamas enquanto duas pessoas acessavam o interior pelas portas dianteiras.",
+          "porQueImporta": "O incidente demonstra a necessidade de vigilância e pronta resposta a incêndios automotivos em áreas urbanas.",
+          "categoria": "Incêndio",
+          "categoriaSlug": "incendio",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/27/carro-em-chamas-mobiliza-bombeiros-no-bairro-costazul-em-rio-das-ostras-video.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-27T18:09:20.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/A6vG8sBVCy1SR2PGc0toebXEZZM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/n/S3IIv7Q92qqGeGDDpZEw/carro-ficu-em-chamas-no-bairro-costazul-em-rio-das-ostras-na-manha-deste-domingo.png"
         },
         {
           "clusterId": "682f6bce8aa3542e",
@@ -675,153 +768,138 @@
       ]
     },
     {
-      "slug": "tempestade",
-      "label": "Tempestade",
-      "stories": [
-        {
-          "clusterId": "dd7e9b69b81ece8e",
-          "slug": "48cbaeee237fea90",
-          "titulo": "Treze mortes na Bolívia por onda de calor associada ao El Niño",
-          "resumo": "Treze pessoas morreram na Bolívia devido a uma onda de calor ligada ao El Niño. O presidente Rodrigo Paz relatou que o país enfrenta simultaneamente calor extremo no sul e enchentes no norte. A situação destaca a vulnerabilidade regional a eventos climáticos extremos. O número de vítimas reflete a gravidade das condições de calor intenso.",
-          "porQueImporta": "O caso evidencia os impactos diretos das mudanças climáticas na saúde pública e na infraestrutura dos países sul-americanos.",
-          "categoria": "Tempestade",
-          "categoriaSlug": "tempestade",
-          "sources": [
-            {
-              "name": "Veja",
-              "url": "https://veja.abril.com.br/mundo/treze-morrem-na-bolivia-por-onda-de-calor-associada-ao-el-nino-diz-presidente/"
-            },
-            {
-              "name": "Poder360",
-              "url": "https://www.poder360.com.br/poder-internacional/onda-de-calor-associada-ao-el-nino-deixa-13-mortos-na-bolivia/"
-            }
-          ],
-          "updatedAt": "2026-12-27T11:34:18.000Z",
-          "imageUrl": "https://veja.abril.com.br/wp-content/uploads/2026/12/bolivia-bermejo-fronteira-argentina.jpg"
-        },
-        {
-          "clusterId": "1ef63607db6b6640",
-          "slug": "dc12c5c286161d70",
-          "titulo": "Tsunami meteorológico e tempestade de areia atingem Praia do Cardoso",
-          "resumo": "Na Praia do Cardoso, em Laguna, foram registrados ventos de até 100 km/h, provocando um tsunami meteorológico e uma tempestade de areia em 48 horas. Banhistas ficaram assustados com a onda de areia e a força dos ventos. As autoridades alertaram para a atenção dos frequentadores da praia.",
-          "porQueImporta": "O evento pode causar riscos à saúde e à segurança dos banhistas e impactar o turismo local.",
-          "categoria": "Tempestade",
-          "categoriaSlug": "tempestade",
-          "sources": [
-            {
-              "name": "Metrópoles",
-              "url": "https://www.metropoles.com/brasil/praia-de-sc-registra-2o-tsunami-meteorologico-e-tempestade-de-areia-em-48h"
-            }
-          ],
-          "updatedAt": "2026-12-27T13:46:41.000Z",
-          "imageUrl": "https://images.metroimg.com/2026/12/tsunami-sc.jpeg"
-        },
-        {
-          "clusterId": "210361da1d307e5e",
-          "slug": "a16ab4930e16dc54",
-          "titulo": "Chuva e ventos fortes causam quedas de árvores e destelhamentos em Angra dos Reis",
-          "resumo": "No sábado, 26, chuva com ventos fortes provocou quedas de árvores e destelhamentos de residências nos bairros Bracuí e Ariró, em Angra dos Reis. A Defesa Civil relatou bloqueio de ruas e veículos impossibilitados de transitar. Não houve feridos.",
-          "porQueImporta": "O evento comprometeu a mobilidade urbana e a segurança das residências locais.",
-          "categoria": "Tempestade",
-          "categoriaSlug": "tempestade",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/27/chuva-e-ventos-fortes-provocam-quedas-de-arvores-e-destelhamentos-em-angra-dos-reis.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-27T13:34:50.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/rGVuGrfsrgvnYsrh6ZzvhHdX7to=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/5/B3AdSySGi1EKXV3CPicA/image-2-1-.png"
-        },
-        {
-          "clusterId": "8d71a8bc0a630243",
-          "slug": "2f6cf3ec69dd1ef5",
-          "titulo": "Tempestade em Teresina registra 19 raios em 14 minutos",
-          "resumo": "Na madrugada de domingo, Teresina foi atingida por forte chuva acompanhada de ventos intensos. A plataforma BrazilGrid registrou 19 raios em 14 minutos, entre 2h30 e 2h44, na região de uma subestação de transmissão de energia. Os dados foram obtidos a partir de satélite GOES-19 e do Instituto Nacional de Pesquisas Espaciais. Até o momento, não há informações oficiais sobre danos causados.",
-          "porQueImporta": "O evento demonstra a intensidade dos fenômenos climáticos na região, podendo afetar a infraestrutura elétrica e a segurança dos moradores.",
-          "categoria": "Tempestade",
-          "categoriaSlug": "tempestade",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/27/chuva-raios-teresina.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-27T13:15:27.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/ypnBiQtEzKQUvCk0ovFVDdVKH70=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/p/jvM9kMQLSol9vamKsbKA/design-sem-nome-2-.png"
-        },
-        {
-          "clusterId": "273d1f663c4aa52a",
-          "slug": "9b9f0062dcd667a5",
-          "titulo": "Tempestades nos EUA causam atrasos e cancelamentos de voos durante festas de fim de ano",
-          "resumo": "Tempestades de inverno nas costas Leste e Oeste dos Estados Unidos provocaram centenas de atrasos e cancelamentos de voos, além de desviar motoristas de estradas alagadas. O mau tempo não dará trégua na última semana de 2026, afetando os planos de viagem de milhares de pessoas.",
-          "porQueImporta": "Impacta a mobilidade e a economia durante a temporada de férias.",
-          "categoria": "Tempestade",
-          "categoriaSlug": "tempestade",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mundo/noticia/2026/12/25/tempestades-eua.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-25T17:46:19.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/F1F01c8K6HZ-pEoZ3chy3QKERxQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/A/fiLBS0RGyz3pL5Uh5IRw/ap26357816584764.jpg"
-        }
-      ]
-    },
-    {
       "slug": "acidente-de-transito",
       "label": "Acidente de trânsito",
       "stories": [
         {
-          "clusterId": "d7c5876fdbbf0622",
-          "slug": "80f548cfb9211ac6",
-          "titulo": "Colisão entre carros deixa veículo de luxo com a frente destruída no centro de Belém",
-          "resumo": "Na noite de sexta-feira, 26, dois veículos colidiram na avenida Assis de Vasconcelos, próximo à Praça da República, em Belém. Um dos motoristas, segundo testemunhas, trafegava em alta velocidade, perdeu o controle e bateu na frente de outro carro de luxo. A colisão deixou a parte dianteira do veículo danificada. A Polícia Militar acionou equipes do 2º Batalhão para atender ao local.",
-          "porQueImporta": "O acidente destaca o risco de colisões em áreas urbanas densamente povoadas, especialmente quando há velocidade excessiva.",
+          "clusterId": "7f2a9d4b2e111e51",
+          "slug": "be657bdcb5082b80",
+          "titulo": "Acidente entre ônibus e carro derruba poste de semáforo em BH",
+          "resumo": "Um ônibus da linha 9202 e um carro colidiram na Rua Domingos Vieira, no bairro Santa Efigênia, em Belo Horizonte. O carro teria avançado a sinalização, atingindo a lateral do coletivo. O impacto derrubou o poste do semáforo. Ninguém ficou ferido.",
+          "porQueImporta": "O acidente demonstra risco de acidentes de trânsito em áreas urbanas, afetando a infraestrutura viária.",
           "categoria": "Acidente de trânsito",
           "categoriaSlug": "acidente-de-transito",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/pa/para/noticia/2026/12/27/colisao-entre-carros-deixa-veiculo-de-luxo-com-a-frente-destruida-no-centro-de-belem.ghtml"
+              "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/27/acidente-entre-onibus-carro-bairro-santa-efigenia-bh.ghtml"
             }
           ],
-          "updatedAt": "2026-12-27T13:13:55.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/s292MeyHx98gsWXi-RbN3jGKa4A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/S/CmKNpnQXmWeUXkusWkWQ/whatsapp-image-2026-12-27-at-10.09.20.jpeg"
+          "updatedAt": "2026-12-27T18:40:17.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/zaitQzWTPC9m70WERp5fDvPSX6I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/L/oJuBihToK3gUYP5f8Vwg/captura-de-tela-2026-12-27-152744.png"
         },
         {
-          "clusterId": "78f2fed2740c76b1",
-          "slug": "f112f92e3b8870d3",
-          "titulo": "Jovem de 19 anos morre após ser atropelado por ônibus em Pindamonhangaba",
-          "resumo": "Um jovem de 19 anos morreu na noite de sábado (26) após ser atropelado por um ônibus de transporte coletivo na Estrada Jesus Antônio de Miranda, zona rural de Pindamonhangaba (SP). O acidente ocorreu por volta das 20h20. O motorista, de 51 anos, relatou que a vítima, que estava com uma bicicleta, entrou repentinamente na pista enquanto ele seguia no sentido Ribeirão Grande.",
-          "porQueImporta": "O incidente destaca a necessidade de atenção redobrada em vias rurais e a importância de medidas de segurança para ciclistas.",
+          "clusterId": "60d24fc18dc2873a",
+          "slug": "163e28ed4378bd42",
+          "titulo": "Mãe, filha e nora morrem em acidente entre caminhão e caminhonete no RS",
+          "resumo": "Um acidente envolvendo um caminhão e uma caminhonete no Rio Grande do Sul resultou na morte de uma mãe, sua filha e a nora da família. O motorista do caminhão abandonou o local sem prestar socorro. As autoridades identificaram o condutor, mas seu paradeiro permanece desconhecido.",
+          "porQueImporta": "O incidente destaca a gravidade de acidentes de trânsito e a importância da responsabilidade dos motoristas.",
           "categoria": "Acidente de trânsito",
           "categoriaSlug": "acidente-de-transito",
           "sources": [
             {
-              "name": "G1",
-              "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/27/jovem-morre-apos-ser-atropelado-por-onibus-em-pindamonhangaba.ghtml"
+              "name": "Metrópoles",
+              "url": "https://www.metropoles.com/brasil/mae-filha-e-nora-morrem-em-acidente-entre-caminhao-e-caminhonete-no-rs"
             }
           ],
-          "updatedAt": "2026-12-27T12:52:44.000Z"
+          "updatedAt": "2026-12-27T18:27:16.000Z",
+          "imageUrl": "https://images.metroimg.com/2026/12/mae-filha-e-nora-morrem-em-acidente-entre-caminhao-e-caminhonete-no-rs-2.jpg"
         },
         {
-          "clusterId": "98553e9ac67c7e59",
-          "slug": "e3219d39fdee612e",
-          "titulo": "Pedestre morre atropelado na PA-370 em Santarém",
-          "resumo": "Um homem, identificado como Antonio Santiago da Silva, foi atropelado por um carro em alta velocidade na rodovia PA-370, próximo à Serra do Diamantino, na comunidade Cristo Rei, no oeste do Pará. O acidente ocorreu na noite de sábado, 26. O Serviço de Atendimento Móvel de Urgência foi acionado, mas ao chegar ao local a vítima já havia falecido.",
-          "porQueImporta": "O incidente destaca os riscos de tráfego em áreas de queimadas, onde a visibilidade pode ser comprometida.",
+          "clusterId": "f9ef898d098eb61a",
+          "slug": "1e090ab3213d60d0",
+          "titulo": "Jovem morre em acidente envolvendo moto e caminhonete em avenida em Ribeirão Preto",
+          "resumo": "Um motociclista de 20 anos morreu após ser atingido por uma caminhonete na madrugada de domingo, 27, na Avenida Francisco Junqueira, próximo ao Viaduto Profissionais da Saúde, em Ribeirão Preto. O motorista da caminhonete, de 51 anos, foi preso e recusou o teste do etilômetro, mas exame médico legal indicou que não estava alcoolizado. A Secretaria de Segurança Pública informou o resultado do exame. O acidente foi registrado pela EPTV, afiliada da TV Globo.",
+          "porQueImporta": "O caso destaca a importância da fiscalização de condução sob influência de álcool e a necessidade de medidas de segurança viária.",
           "categoria": "Acidente de trânsito",
           "categoriaSlug": "acidente-de-transito",
           "sources": [
             {
               "name": "G1",
-              "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/27/pedestre-morre-atropelado-em-trecho-da-pa-370-tomado-por-fumaca-de-queimada-em-santarem.ghtml"
+              "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/27/jovem-morre-em-acidente-envolvendo-moto-e-caminhonete-em-avenida-em-ribeirao-preto-sp.ghtml"
             }
           ],
-          "updatedAt": "2026-12-27T12:48:05.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/cH4rcwrKzS8hNyALIWXUdVegLfM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/5/3b0j3jQTanQTax9RAj3w/unnamed.jpg"
+          "updatedAt": "2026-12-27T17:53:06.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/GwtIzlI6g00O-VVxDaMTmpkYTEk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/A/jEEfkAR5GWnfiZPLDqZQ/design-sem-nome-3-.png"
+        }
+      ]
+    },
+    {
+      "slug": "tempestade",
+      "label": "Tempestade",
+      "stories": [
+        {
+          "clusterId": "17610d61d85d613d",
+          "slug": "1699da6ef593b640",
+          "titulo": "Possível ciclone-bomba ameaça tempestades, neve e ventania nos EUA",
+          "resumo": "Um fenômeno chamado nor'easter pode gerar rajadas de vento de até 113 km/h e provocar cortes de energia no litoral. Chuvas acumuladas entre 50 e 100 milímetros devem atingir o Meio-Atlântico e a Nova Inglaterra. A tempestade pode causar neve e ventania em regiões costeiras.",
+          "porQueImporta": "O evento pode afetar a infraestrutura e a segurança de comunidades costeiras.",
+          "categoria": "Tempestade",
+          "categoriaSlug": "tempestade",
+          "sources": [
+            {
+              "name": "CNN Brasil",
+              "url": "https://www.cnnbrasil.com.br/internacional/possivel-ciclone-bomba-ameaca-tempestades-neve-e-ventania-nos-eua/"
+            }
+          ],
+          "updatedAt": "2026-12-27T18:32:21.000Z"
+        },
+        {
+          "clusterId": "74d3a7da8226fa86",
+          "slug": "f64d3e3ba9062cee",
+          "titulo": "Cantor Baitaca ajuda a desbloquear estrada durante temporal no RS",
+          "resumo": "Durante temporais que atingiram o Rio Grande do Sul, o cantor tradicionalista Baitaca foi visto auxiliando na desobstrução de uma estrada em Coronel Barros, interior do estado. A cidade tem menos de 3 mil habitantes e fica a 330 quilômetros de Porto Alegre. Baitaca afirmou que não fez nada além de ajudar, conforme entrevista ao Zero Hora.",
+          "porQueImporta": "A ação demonstra apoio comunitário em situação de emergência causada por condições climáticas adversas.",
+          "categoria": "Tempestade",
+          "categoriaSlug": "tempestade",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/rs/rio-grande-do-sul/blog/reporter-farroupilha/post/2026/12/27/baitaca-estrada-temporal-rs.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-27T18:23:04.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/aHBHvVOR9GmMFfS8q07XLvPCTGU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/j/Vq20GMQsKpZG3PxBuyjg/g1-14-.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "acidente",
+      "label": "Acidente",
+      "stories": [
+        {
+          "clusterId": "eaf731ca421d8908",
+          "slug": "67d9d30df0114004",
+          "titulo": "Abastecimento de água interrompido por 7h na busca de jovens desaparecidos na Barragem Subálvea",
+          "resumo": "O abastecimento de água em Cubatão foi interrompido por sete horas para permitir buscas de jovens que desapareceram nas proximidades da Barragem Subálvea. A busca faz parte das ações de emergência após mortes relatadas na barragem. As autoridades continuam investigando as causas dos desaparecimentos e das fatalidades.",
+          "porQueImporta": "A interrupção do fornecimento de água e a investigação de mortes e desaparecimentos destacam a gravidade da situação de segurança e saúde pública na região.",
+          "categoria": "Acidente",
+          "categoriaSlug": "acidente",
+          "sources": [
+            {
+              "name": "Metrópoles",
+              "url": "https://www.metropoles.com/sao-paulo/apos-mortes-em-barragem-baixada-deve-ter-agua-normalizada-ate-2a-feira"
+            }
+          ],
+          "updatedAt": "2026-12-27T18:19:25.000Z",
+          "imageUrl": "https://images.metroimg.com/2022/04/15114123/agua-torneira.jpg"
+        },
+        {
+          "clusterId": "86235971f168a234",
+          "slug": "17e70906429acb92",
+          "titulo": "Corpos de meninos encontrados em barragem de Cubatão",
+          "resumo": "Bombeiros localizaram os corpos de dois meninos, de 8 e 17 anos, que desapareceram em uma barragem em Cubatão, SP. O local, a Barragem Sub-Álvea no Rio Pilões, é usado pela Sabesp para captação de água. A busca envolveu oito bombeiros e três viaturas, iniciada após chamado às 13h20 de sábado. Os corpos foram encontrados após a suspeita de afogamento.",
+          "porQueImporta": "O caso destaca riscos de segurança em barragens e a necessidade de vigilância em áreas de captação de água.",
+          "categoria": "Acidente",
+          "categoriaSlug": "acidente",
+          "sources": [
+            {
+              "name": "G1",
+              "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/27/bombeiros-encontram-corpos-de-meninos-desaparecidos-em-barragem-de-cubatao.ghtml"
+            }
+          ],
+          "updatedAt": "2026-12-27T17:48:15.000Z",
+          "imageUrl": "https://s2-g1.glbimg.com/Bu5itkavaQn2WC6yDl_EVkbJ3Fk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/0/drQKh9SAa7K5JEgj6Whw/acidente-barragem-2-.jpg"
         }
       ]
     },
@@ -830,7 +908,7 @@
       "label": "Deslizamento",
       "stories": [
         {
-          "clusterId": "d83b84a867fd11c1",
+          "clusterId": "769469d5b7b51f7d",
           "slug": "0016203efde0f009",
           "titulo": "El Niño provoca deslizamentos e mortes na América do Sul",
           "resumo": "O fenômeno El Niño já causou centenas de mortos e dezenas de milhares de desabrigados na América Latina. No Equador, 17 pessoas morreram em deslizamentos de terra associados às fortes chuvas, e 20 ficaram desaparecidas. O impacto também afeta o Peru e o Paraguai.",
@@ -841,69 +919,10 @@
             {
               "name": "G1",
               "url": "https://g1.globo.com/mundo/noticia/2026/12/26/el-nino-na-america-do-sul-deslizamentos-e-chuvas-no-equador-deixam-17-mortos.ghtml"
-            },
-            {
-              "name": "DW Brasil",
-              "url": "https://www.dw.com/pt-br/el-niño-deixa-rastro-de-destruição-na-américa-latina/a-80299362?maca=bra-rss-br-all-1030-rdf"
             }
           ],
-          "updatedAt": "2026-12-26T21:39:00.000Z",
+          "updatedAt": "2026-12-27T16:38:21.000Z",
           "imageUrl": "https://s2-g1.glbimg.com/pf1RHZhVUvqssNgcxATeGsz6s8Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/c/SowmAZQMG5XmF3eK065w/2026-12-21t040139z-1324320559-rc2rbpakzqrf-rtrmadp-3-ecuador-floods.jpg"
-        },
-        {
-          "clusterId": "694985d3bda06796",
-          "slug": "6558ab9dadee7061",
-          "titulo": "Número de mortos sobe para 73 em avalanche de lama no Peru",
-          "resumo": "A avalanche de lama, causada por fortes chuvas associadas ao El Niño, ocorreu na noite de segunda-feira na rodovia perto de San Gabán, região de Puno, a sudeste de Lima. O deslizamento deixou veículos esmagados e soterrados. O prefeito Antonio Escobar informou que 73 pessoas morreram, enquanto a Defesa Civil havia relatado 61 mortos na quinta-feira.",
-          "porQueImporta": "O aumento no número de vítimas destaca a gravidade dos eventos de lama no Peru.",
-          "categoria": "Deslizamento",
-          "categoriaSlug": "deslizamento",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mundo/noticia/2026/12/25/numero-de-mortos-em-avalanche-de-lama-apos-fortes-chuvas-no-peru.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-25T18:50:56.000Z",
-          "imageUrl": "https://s2-g1.glbimg.com/VJq9r2SvxaPfF8pmz68MaW4OF4U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/6/CmMvWuSJuyqe8VB8DlJA/montagem-horizontal-1200px-2-.jpg"
-        }
-      ]
-    },
-    {
-      "slug": "explosao",
-      "label": "Explosão",
-      "stories": [
-        {
-          "clusterId": "32d32c20691e08dd",
-          "slug": "dde79a4b52968735",
-          "titulo": "Sérvia realiza eleição presidencial após explosões em fábrica",
-          "resumo": "Explosões em fábrica na Sérvia mataram 20 pessoas e levaram à realização de eleições presidenciais. Autoridades investigam possibilidade de sabotagem russa. O candidato do movimento estudantil lidera as pesquisas. A votação ocorre em meio a investigação e à crise de segurança.",
-          "porQueImporta": "A eleição presidencial ocorre em meio a uma tragédia que questiona a segurança e a estabilidade política do país.",
-          "categoria": "Explosão",
-          "categoriaSlug": "explosao",
-          "sources": [
-            {
-              "name": "Poder360",
-              "url": "https://www.poder360.com.br/poder-internacional/servia-realiza-eleicao-presidencial-apos-explosoes-em-fabrica/"
-            }
-          ],
-          "updatedAt": "2026-12-27T12:58:18.000Z"
-        },
-        {
-          "clusterId": "17e579cb35054a9a",
-          "slug": "f2fe57a87efffc98",
-          "titulo": "Explosão em mina de carvão na Índia causa cinco mortes",
-          "resumo": "Uma explosão em uma mina de carvão ilegal em Meghalaya, perto da vila de Thangsko, resultou na morte de pelo menos cinco trabalhadores migrantes de Assam. As autoridades estão tentando determinar se outros trabalhadores permanecem presos no local. Operações de resgate continuam em andamento.",
-          "porQueImporta": "O incidente destaca os riscos associados a atividades minerárias ilegais e a necessidade de fiscalização e segurança no setor.",
-          "categoria": "Explosão",
-          "categoriaSlug": "explosao",
-          "sources": [
-            {
-              "name": "G1",
-              "url": "https://g1.globo.com/mundo/noticia/2026/12/25/pelo-menos-cinco-trabalhadores-morrem-em-explosao-em-mina-de-carvao-na-india.ghtml"
-            }
-          ],
-          "updatedAt": "2026-12-25T18:35:21.000Z"
         }
       ]
     },
@@ -926,28 +945,6 @@
             }
           ],
           "updatedAt": "2026-12-27T13:20:00.000Z"
-        }
-      ]
-    },
-    {
-      "slug": "incendio-florestal",
-      "label": "Incêndio florestal",
-      "stories": [
-        {
-          "clusterId": "63759eb17fd010f3",
-          "slug": "b9f903d2695d33a6",
-          "titulo": "Santarém registra quase 1.200 atendimentos por intoxicação por fumaça",
-          "resumo": "O município de Santarém contabilizou 1.189 atendimentos de saúde relacionados à intoxicação por fumaça em 2026. O boletim de saúde aponta 64 focos de queimadas na região. A situação reflete a gravidade da poluição do ar causada pelos incêndios. A elevada demanda por serviços de saúde indica risco aumentado à população.",
-          "porQueImporta": "A alta taxa de atendimentos demonstra impacto direto na saúde pública e necessidade de medidas de controle ambiental.",
-          "categoria": "Incêndio florestal",
-          "categoriaSlug": "incendio-florestal",
-          "sources": [
-            {
-              "name": "CNN Brasil",
-              "url": "https://www.cnnbrasil.com.br/nacional/norte/pa/santarem-tem-ar-pessimo-e-quase-1-200-atendimentos-por-intoxicacao/"
-            }
-          ],
-          "updatedAt": "2026-12-26T20:02:01.000Z"
         }
       ]
     }
