@@ -1,14 +1,9 @@
 {
-  "ranAt": "2026-12-28T12:10:19.132Z",
-  "editionDate": "2026-12-28",
-  "hourUtc": 12,
-  "outcome": "generated",
-  "reason": "\"Incêndios, tempestades e acidentes de trânsito marcam o dia com riscos à vida e à infraestrutura\" (4 parágrafos)",
-  "providers": [
-    "groq",
-    "cerebras"
-  ],
-  "attempts": [
-    "groq: ok"
-  ]
+  "ranAt": "2026-12-29T04:48:56.999Z",
+  "editionDate": "2026-12-29",
+  "hourUtc": 4,
+  "outcome": "skipped",
+  "reason": "fora da janela (4h < 11h UTC)",
+  "providers": [],
+  "attempts": []
 }
