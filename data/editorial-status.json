@@ -1,14 +1,9 @@
 {
-  "ranAt": "2026-12-29T13:51:24.459Z",
-  "editionDate": "2026-12-29",
-  "hourUtc": 13,
-  "outcome": "generated",
-  "reason": "\"Acidentes de trânsito e desastres naturais dominam panorama do dia\" (3 parágrafos)",
-  "providers": [
-    "groq",
-    "cerebras"
-  ],
-  "attempts": [
-    "groq: ok"
-  ]
+  "ranAt": "2026-12-30T09:43:31.452Z",
+  "editionDate": "2026-12-30",
+  "hourUtc": 9,
+  "outcome": "skipped",
+  "reason": "fora da janela (9h < 11h UTC)",
+  "providers": [],
+  "attempts": []
 }
