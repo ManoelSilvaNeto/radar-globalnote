@@ -1,14 +1,9 @@
 {
-  "ranAt": "2026-12-30T17:53:41.800Z",
-  "editionDate": "2026-12-30",
-  "hourUtc": 17,
-  "outcome": "generated",
-  "reason": "\"Incidentes marítimos, explosões e enchentes dominam o panorama de desastres\" (4 parágrafos)",
-  "providers": [
-    "groq",
-    "cerebras"
-  ],
-  "attempts": [
-    "groq: ok"
-  ]
+  "ranAt": "2026-12-31T07:05:04.104Z",
+  "editionDate": "2026-12-31",
+  "hourUtc": 7,
+  "outcome": "skipped",
+  "reason": "fora da janela (7h < 11h UTC)",
+  "providers": [],
+  "attempts": []
 }
