@@ -1,14 +1,9 @@
 {
-  "ranAt": "2027-01-01T11:41:04.052Z",
-  "editionDate": "2027-01-01",
-  "hourUtc": 11,
-  "outcome": "generated",
-  "reason": "\"Clima extremo e acidentes urbanos marcam o dia\" (3 parágrafos)",
-  "providers": [
-    "groq",
-    "cerebras"
-  ],
-  "attempts": [
-    "groq: ok"
-  ]
+  "ranAt": "2027-01-02T08:20:44.007Z",
+  "editionDate": "2027-01-02",
+  "hourUtc": 8,
+  "outcome": "skipped",
+  "reason": "fora da janela (8h < 11h UTC)",
+  "providers": [],
+  "attempts": []
 }
